@@ -1,0 +1,4185 @@
+{
+ "regions": [
+  {
+   "key": "k_head",
+   "ru": "Области головы",
+   "la": "Regiones capitis",
+   "layer": "skin",
+   "en": "Regions of head"
+  },
+  {
+   "key": "k_neck",
+   "ru": "Области шеи",
+   "la": "Regiones cervicales",
+   "layer": "skin",
+   "en": "Regions of neck"
+  },
+  {
+   "key": "k_trunk",
+   "ru": "Области туловища",
+   "la": "Regiones trunci",
+   "layer": "skin",
+   "en": "Regions of trunk"
+  },
+  {
+   "key": "k_upper",
+   "ru": "Области верхней конечности",
+   "la": "Regiones membri superioris",
+   "layer": "skin",
+   "en": "Regions of upper limb"
+  },
+  {
+   "key": "k_lower",
+   "ru": "Области нижней конечности",
+   "la": "Regiones membri inferioris",
+   "layer": "skin",
+   "en": "Regions of lower limb"
+  }
+ ],
+ "order": [
+  "Frontal region",
+  "Eyebrow",
+  "Mastoid region",
+  "Occipital region",
+  "Parietal region",
+  "Temporal region",
+  "Cavity of concha",
+  "Concha of auricle",
+  "Cymba conchae",
+  "Anterior notch of auricle",
+  "Antihelix",
+  "Antitragus",
+  "Apex of auricle",
+  "Auricular region",
+  "Auricular tubercle",
+  "Crura of antihelix",
+  "Eminentia conchae",
+  "Eminentia fossae triangularis",
+  "Eminentia scaphae",
+  "Fossa antihelica",
+  "Helix",
+  "Intertragic incisure",
+  "Lobule of auricle",
+  "Scapha",
+  "Tragus",
+  "Triangular fossa",
+  "Posterior auricular groove",
+  "Orbital region",
+  "Nasal region",
+  "Angle of mouth",
+  "Labial commissure",
+  "Oral region",
+  "Philtrum",
+  "Buccal region",
+  "Infra-orbital region",
+  "Mental region",
+  "Mentolabial sulcus",
+  "Parotideomasseteric region",
+  "Zygomatic region",
+  "Nasolabial sulcus",
+  "Submandibular triangle",
+  "Submental triangle",
+  "Carotid triangle",
+  "Muscular triangle",
+  "Sternocleidomastoid region",
+  "Lesser supraclavicular fossa",
+  "Lateral region of neck",
+  "Greater supraclavicular fossa",
+  "Posterior region of neck",
+  "Epigastric region",
+  "Umbilical region",
+  "Umbilicus",
+  "Hypochondriac region",
+  "Hypogastric region",
+  "Inguinal region",
+  "Lateral region of abdomen",
+  "Lumbar region",
+  "Sacral region",
+  "Infrascapular region",
+  "Interscapular region",
+  "Scapular region",
+  "Vertebral region",
+  "Anal region",
+  "Urogenital region",
+  "Anterior region of arm",
+  "Lateral bicipital groove",
+  "Medial bicipital groove",
+  "Posterior region of arm",
+  "Anterior region of elbow",
+  "Cubital fossa",
+  "Posterior region of elbow",
+  "Posterior region of forearm",
+  "Lateral border of forearm",
+  "Medial border of forearm",
+  "Anterior region of forearm",
+  "Anterior region of wrist",
+  "Posterior region of wrist",
+  "Radial foveola",
+  "Palm",
+  "Palmar surfaces of digits of hand",
+  "Dorsal surfaces of digits of hand",
+  "Dorsum of hand",
+  "Deltoid region",
+  "Gluteal fold",
+  "Gluteal region",
+  "Anterior region of thigh",
+  "Femoral triangle",
+  "Posterior region of thigh",
+  "Popliteal fossa",
+  "Posterior region of knee",
+  "Anterior region of knee",
+  "Posterior region of leg",
+  "Anterior region of leg",
+  "Lateral malleolus",
+  "Lateral retromalleolar region",
+  "Medial malleolus",
+  "Medial retromalleolar region",
+  "Anterior region of ankle",
+  "Lateral part of longitudinal arch of foot",
+  "Medial part of longitudinal arch of foot",
+  "Sole",
+  "Proximal transverse arch of foot",
+  "Distal transverse arch of foot",
+  "Hallucial eminence",
+  "Metatarsal region",
+  "Dorsal surfaces of digits of foot",
+  "Plantar surfaces of digits of foot",
+  "Heel region",
+  "Dorsum of foot",
+  "Lateral border of foot",
+  "Medial border of foot",
+  "Hip region",
+  "Hairs of eyebrow",
+  "Eyelashes",
+  "Nail plate",
+  "Nail plate (foot)",
+  "Perionyx",
+  "Perionyx (foot)",
+  "Inframammary region",
+  "Mammary region",
+  "Pectoral region",
+  "Infraclavicular fossa",
+  "Presternal region",
+  "Deltopectoral triangle",
+  "Lateral region of thorax",
+  "Hairs of head"
+ ],
+ "parts": {
+  "Frontal region.r": {
+   "key": "Frontal region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.4,
+   "view": [
+    -0.623,
+    -0.025,
+    0.782
+   ],
+   "ru": "Лобная область",
+   "la": "Regio frontalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Frontal region"
+  },
+  "Eyebrow.r": {
+   "key": "Eyebrow",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.357,
+   "view": [
+    -0.256,
+    0.302,
+    0.918
+   ],
+   "ru": "Бровь",
+   "la": "Supercilium",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Eyebrow"
+  },
+  "Frontal region.l": {
+   "key": "Frontal region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.317,
+   "view": [
+    0.561,
+    -0.078,
+    0.824
+   ],
+   "ru": "Лобная область",
+   "la": "Regio frontalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Frontal region"
+  },
+  "Eyebrow.l": {
+   "key": "Eyebrow",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.357,
+   "view": [
+    0.307,
+    0.29,
+    0.907
+   ],
+   "ru": "Бровь",
+   "la": "Supercilium",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Eyebrow"
+  },
+  "Mastoid region.r": {
+   "key": "Mastoid region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.05,
+   "view": [
+    0.219,
+    0.021,
+    0.975
+   ],
+   "ru": "Сосцевидная область",
+   "la": "Regio mastoidea",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Mastoid region"
+  },
+  "Occipital region.r": {
+   "key": "Occipital region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.033,
+   "view": [
+    0.219,
+    0.021,
+    0.975
+   ],
+   "ru": "Затылочная область",
+   "la": "Regio occipitalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Occipital region"
+  },
+  "Parietal region.r": {
+   "key": "Parietal region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Теменная область",
+   "la": "Regio parietalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Parietal region"
+  },
+  "Temporal region.r": {
+   "key": "Temporal region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.133,
+   "view": [
+    -0.862,
+    -0.114,
+    0.495
+   ],
+   "ru": "Височная область",
+   "la": "Regio temporalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Temporal region"
+  },
+  "Mastoid region.l": {
+   "key": "Mastoid region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.217,
+   "view": [
+    0.891,
+    -0.433,
+    0.135
+   ],
+   "ru": "Сосцевидная область",
+   "la": "Regio mastoidea",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Mastoid region"
+  },
+  "Occipital region.l": {
+   "key": "Occipital region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.067,
+   "view": [
+    -0.374,
+    0.034,
+    0.927
+   ],
+   "ru": "Затылочная область",
+   "la": "Regio occipitalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Occipital region"
+  },
+  "Parietal region.l": {
+   "key": "Parietal region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.033,
+   "view": [
+    0.131,
+    -0.08,
+    -0.988
+   ],
+   "ru": "Теменная область",
+   "la": "Regio parietalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Parietal region"
+  },
+  "Temporal region.l": {
+   "key": "Temporal region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.1,
+   "view": [
+    0.848,
+    -0.038,
+    0.529
+   ],
+   "ru": "Височная область",
+   "la": "Regio temporalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Temporal region"
+  },
+  "Cavity of concha.l": {
+   "key": "Cavity of concha",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.967,
+   "view": [
+    0.892,
+    0.06,
+    0.449
+   ],
+   "ru": "Полость раковины",
+   "la": "Cavitas conchae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Cavity of concha"
+  },
+  "Cavity of concha.r": {
+   "key": "Cavity of concha",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.917,
+   "view": [
+    -0.873,
+    0.056,
+    0.484
+   ],
+   "ru": "Полость раковины",
+   "la": "Cavitas conchae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Cavity of concha"
+  },
+  "Concha of auricle.l": {
+   "key": "Concha of auricle",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.765,
+    -0.097,
+    0.637
+   ],
+   "ru": "Раковина ушной раковины",
+   "la": "Concha auriculae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Concha of auricle"
+  },
+  "Concha of auricle.r": {
+   "key": "Concha of auricle",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.775,
+    -0.085,
+    0.626
+   ],
+   "ru": "Раковина ушной раковины",
+   "la": "Concha auriculae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Concha of auricle"
+  },
+  "Cymba conchae.l": {
+   "key": "Cymba conchae",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.636,
+    -0.32,
+    0.703
+   ],
+   "ru": "Челнок раковины",
+   "la": "Cymba conchae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Cymba conchae"
+  },
+  "Cymba conchae.r": {
+   "key": "Cymba conchae",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.642,
+    -0.255,
+    0.723
+   ],
+   "ru": "Челнок раковины",
+   "la": "Cymba conchae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Cymba conchae"
+  },
+  "Anterior notch of auricle.r": {
+   "key": "Anterior notch of auricle",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.939,
+    -0.128,
+    0.319
+   ],
+   "ru": "Передняя вырезка ушной раковины",
+   "la": "Incisura anterior auriculae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Anterior notch of auricle"
+  },
+  "Antihelix.r": {
+   "key": "Antihelix",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.705,
+    -0.065,
+    0.706
+   ],
+   "ru": "Противозавиток",
+   "la": "Antihelix",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Antihelix"
+  },
+  "Antitragus.r": {
+   "key": "Antitragus",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.803,
+    0.121,
+    0.584
+   ],
+   "ru": "Противокозелок",
+   "la": "Antitragus",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Antitragus"
+  },
+  "Apex of auricle.r": {
+   "key": "Apex of auricle",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.887,
+    0.107,
+    0.449
+   ],
+   "ru": "Верхушка ушной раковины",
+   "la": "Apex auriculae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Apex of auricle"
+  },
+  "Auricular region.r": {
+   "key": "Auricular region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.4,
+   "view": [
+    -0.968,
+    -0.241,
+    0.074
+   ],
+   "ru": "Ушная область",
+   "la": "Regio auricularis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Auricular region"
+  },
+  "Auricular tubercle.r": {
+   "key": "Auricular tubercle",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.754,
+    -0.192,
+    0.628
+   ],
+   "ru": "Бугорок ушной раковины",
+   "la": "Tuberculum auriculae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Auricular tubercle"
+  },
+  "Crura of antihelix.r": {
+   "key": "Crura of antihelix",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.784,
+    -0.355,
+    0.509
+   ],
+   "ru": "Ножки противозавитка",
+   "la": "Crura antihelicis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Crura of antihelix"
+  },
+  "Eminentia conchae.r": {
+   "key": "Eminentia conchae",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.911,
+   "view": [
+    -0.58,
+    -0.296,
+    -0.759
+   ],
+   "ru": "Возвышение раковины",
+   "la": "Eminentia conchae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Eminentia conchae"
+  },
+  "Eminentia fossae triangularis.r": {
+   "key": "Eminentia fossae triangularis",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.795,
+   "view": [
+    -0.712,
+    0.304,
+    0.633
+   ],
+   "ru": "Возвышение треугольной ямки",
+   "la": "Eminentia fossae triangularis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Eminentia fossae triangularis"
+  },
+  "Eminentia scaphae.r": {
+   "key": "Eminentia scaphae",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.867,
+   "view": [
+    -0.488,
+    0.109,
+    -0.866
+   ],
+   "ru": "Возвышение ладьи",
+   "la": "Eminentia scaphae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Eminentia scaphae"
+  },
+  "Fossa antihelica.r": {
+   "key": "Fossa antihelica",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.43,
+    -0.1,
+    -0.897
+   ],
+   "ru": "Ямка противозавитка",
+   "la": "Fossa antihelica",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Fossa antihelica"
+  },
+  "Helix.r": {
+   "key": "Helix",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.98,
+    -0.099,
+    0.173
+   ],
+   "ru": "Завиток",
+   "la": "Helix",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Helix"
+  },
+  "Intertragic incisure.r": {
+   "key": "Intertragic incisure",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.914,
+    0.065,
+    0.401
+   ],
+   "ru": "Межкозелковая вырезка",
+   "la": "Incisura intertragica",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Intertragic incisure"
+  },
+  "Lobule of auricle.r": {
+   "key": "Lobule of auricle",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.895,
+    -0.424,
+    0.139
+   ],
+   "ru": "Мочка ушной раковины",
+   "la": "Lobulus auriculae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Lobule of auricle"
+  },
+  "Scapha.r": {
+   "key": "Scapha",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.671,
+    -0.198,
+    0.715
+   ],
+   "ru": "Ладья",
+   "la": "Scapha",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Scapha"
+  },
+  "Tragus.r": {
+   "key": "Tragus",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.98,
+   "view": [
+    -0.971,
+    -0.033,
+    0.238
+   ],
+   "ru": "Козелок",
+   "la": "Tragus",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Tragus"
+  },
+  "Triangular fossa.r": {
+   "key": "Triangular fossa",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    -0.827,
+    -0.417,
+    0.378
+   ],
+   "ru": "Треугольная ямка",
+   "la": "Fossa triangularis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Triangular fossa"
+  },
+  "Posterior auricular groove.r": {
+   "key": "Posterior auricular groove",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.35,
+   "view": [
+    -0.875,
+    -0.16,
+    -0.457
+   ],
+   "ru": "Задняя ушная борозда",
+   "la": "Sulcus auricularis posterior",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Posterior auricular groove"
+  },
+  "Anterior notch of auricle.l": {
+   "key": "Anterior notch of auricle",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.936,
+    -0.192,
+    0.294
+   ],
+   "ru": "Передняя вырезка ушной раковины",
+   "la": "Incisura anterior auriculae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Anterior notch of auricle"
+  },
+  "Antihelix.l": {
+   "key": "Antihelix",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.719,
+    -0.091,
+    0.689
+   ],
+   "ru": "Противозавиток",
+   "la": "Antihelix",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Antihelix"
+  },
+  "Antitragus.l": {
+   "key": "Antitragus",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.805,
+    0.162,
+    0.571
+   ],
+   "ru": "Противокозелок",
+   "la": "Antitragus",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Antitragus"
+  },
+  "Apex of auricle.l": {
+   "key": "Apex of auricle",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.875,
+    0.217,
+    0.432
+   ],
+   "ru": "Верхушка ушной раковины",
+   "la": "Apex auriculae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Apex of auricle"
+  },
+  "Auricular region.l": {
+   "key": "Auricular region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.333,
+   "view": [
+    0.969,
+    -0.246,
+    -0.031
+   ],
+   "ru": "Ушная область",
+   "la": "Regio auricularis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Auricular region"
+  },
+  "Auricular tubercle.l": {
+   "key": "Auricular tubercle",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.706,
+    -0.194,
+    0.681
+   ],
+   "ru": "Бугорок ушной раковины",
+   "la": "Tuberculum auriculae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Auricular tubercle"
+  },
+  "Crura of antihelix.l": {
+   "key": "Crura of antihelix",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.82,
+    -0.318,
+    0.475
+   ],
+   "ru": "Ножки противозавитка",
+   "la": "Crura antihelicis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Crura of antihelix"
+  },
+  "Eminentia conchae.l": {
+   "key": "Eminentia conchae",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.911,
+   "view": [
+    0.483,
+    -0.261,
+    -0.836
+   ],
+   "ru": "Возвышение раковины",
+   "la": "Eminentia conchae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Eminentia conchae"
+  },
+  "Eminentia fossae triangularis.l": {
+   "key": "Eminentia fossae triangularis",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.821,
+   "view": [
+    0.86,
+    0.406,
+    0.308
+   ],
+   "ru": "Возвышение треугольной ямки",
+   "la": "Eminentia fossae triangularis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Eminentia fossae triangularis"
+  },
+  "Eminentia scaphae.l": {
+   "key": "Eminentia scaphae",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.933,
+   "view": [
+    0.455,
+    0.256,
+    -0.853
+   ],
+   "ru": "Возвышение ладьи",
+   "la": "Eminentia scaphae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Eminentia scaphae"
+  },
+  "Fossa antihelica.l": {
+   "key": "Fossa antihelica",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.408,
+    0.016,
+    -0.913
+   ],
+   "ru": "Ямка противозавитка",
+   "la": "Fossa antihelica",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Fossa antihelica"
+  },
+  "Helix.l": {
+   "key": "Helix",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.995,
+    -0.065,
+    0.075
+   ],
+   "ru": "Завиток",
+   "la": "Helix",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Helix"
+  },
+  "Intertragic incisure.l": {
+   "key": "Intertragic incisure",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.895,
+    0.054,
+    0.442
+   ],
+   "ru": "Межкозелковая вырезка",
+   "la": "Incisura intertragica",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Intertragic incisure"
+  },
+  "Lobule of auricle.l": {
+   "key": "Lobule of auricle",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.913,
+    -0.405,
+    0.053
+   ],
+   "ru": "Мочка ушной раковины",
+   "la": "Lobulus auriculae",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Lobule of auricle"
+  },
+  "Scapha.l": {
+   "key": "Scapha",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.698,
+    -0.172,
+    0.696
+   ],
+   "ru": "Ладья",
+   "la": "Scapha",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Scapha"
+  },
+  "Tragus.l": {
+   "key": "Tragus",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.98,
+   "view": [
+    0.978,
+    -0.047,
+    0.204
+   ],
+   "ru": "Козелок",
+   "la": "Tragus",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Tragus"
+  },
+  "Triangular fossa.l": {
+   "key": "Triangular fossa",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 1.0,
+   "view": [
+    0.873,
+    -0.35,
+    0.339
+   ],
+   "ru": "Треугольная ямка",
+   "la": "Fossa triangularis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Triangular fossa"
+  },
+  "Posterior auricular groove.l": {
+   "key": "Posterior auricular groove",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.217,
+   "view": [
+    0.842,
+    -0.212,
+    -0.496
+   ],
+   "ru": "Задняя ушная борозда",
+   "la": "Sulcus auricularis posterior",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Posterior auricular groove"
+  },
+  "Orbital region.r": {
+   "key": "Orbital region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.414,
+    -0.103,
+    0.904
+   ],
+   "ru": "Глазничная область",
+   "la": "Regio orbitalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Orbital region"
+  },
+  "Orbital region.l": {
+   "key": "Orbital region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    0.478,
+    -0.116,
+    0.871
+   ],
+   "ru": "Глазничная область",
+   "la": "Regio orbitalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Orbital region"
+  },
+  "Nasal region.r": {
+   "key": "Nasal region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.567,
+   "view": [
+    -0.546,
+    -0.276,
+    0.791
+   ],
+   "ru": "Носовая область",
+   "la": "Regio nasalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Nasal region"
+  },
+  "Nasal region.l": {
+   "key": "Nasal region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.583,
+   "view": [
+    0.443,
+    -0.158,
+    0.883
+   ],
+   "ru": "Носовая область",
+   "la": "Regio nasalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Nasal region"
+  },
+  "Angle of mouth.r": {
+   "key": "Angle of mouth",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.476,
+   "view": [
+    -0.244,
+    -0.328,
+    0.913
+   ],
+   "ru": "Угол рта",
+   "la": "Angulus oris",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Angle of mouth"
+  },
+  "Labial commissure.r": {
+   "key": "Labial commissure",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    -0.348,
+    -0.264,
+    0.899
+   ],
+   "ru": "Спайка губ",
+   "la": "Commissura labiorum",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Labial commissure"
+  },
+  "Oral region.r": {
+   "key": "Oral region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    -0.363,
+    -0.2,
+    0.91
+   ],
+   "ru": "Ротовая область",
+   "la": "Regio oralis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Oral region"
+  },
+  "Philtrum.r": {
+   "key": "Philtrum",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.018,
+    -0.25,
+    0.968
+   ],
+   "ru": "Губной желобок",
+   "la": "Philtrum",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Philtrum"
+  },
+  "Angle of mouth.l": {
+   "key": "Angle of mouth",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.476,
+   "view": [
+    0.22,
+    -0.272,
+    0.937
+   ],
+   "ru": "Угол рта",
+   "la": "Angulus oris",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Angle of mouth"
+  },
+  "Labial commissure.l": {
+   "key": "Labial commissure",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    0.353,
+    -0.241,
+    0.904
+   ],
+   "ru": "Спайка губ",
+   "la": "Commissura labiorum",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Labial commissure"
+  },
+  "Oral region.l": {
+   "key": "Oral region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.567,
+   "view": [
+    0.324,
+    -0.193,
+    0.926
+   ],
+   "ru": "Ротовая область",
+   "la": "Regio oralis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Oral region"
+  },
+  "Philtrum.l": {
+   "key": "Philtrum",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    -0.017,
+    -0.214,
+    0.977
+   ],
+   "ru": "Губной желобок",
+   "la": "Philtrum",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Philtrum"
+  },
+  "Buccal region.r": {
+   "key": "Buccal region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    -0.78,
+    -0.033,
+    0.625
+   ],
+   "ru": "Щёчная область",
+   "la": "Regio buccalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Buccal region"
+  },
+  "Infra-orbital region.r": {
+   "key": "Infra-orbital region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.55,
+   "view": [
+    -0.497,
+    0.191,
+    0.846
+   ],
+   "ru": "Подглазничная область",
+   "la": "Regio infraorbitalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Infra-orbital region"
+  },
+  "Mental region.r": {
+   "key": "Mental region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    -0.287,
+    -0.177,
+    0.941
+   ],
+   "ru": "Подбородочная область",
+   "la": "Regio mentalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Mental region"
+  },
+  "Mentolabial sulcus.r": {
+   "key": "Mentolabial sulcus",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.205,
+    -0.392,
+    0.897
+   ],
+   "ru": "Подбородочно-губная борозда",
+   "la": "Sulcus mentolabialis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Mentolabial sulcus"
+  },
+  "Parotideomasseteric region.r": {
+   "key": "Parotideomasseteric region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    -0.982,
+    -0.103,
+    0.161
+   ],
+   "ru": "Околоушно-жевательная область",
+   "la": "Regio parotideomasseterica",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Parotideomasseteric region"
+  },
+  "Zygomatic region.r": {
+   "key": "Zygomatic region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    -0.849,
+    0.06,
+    0.525
+   ],
+   "ru": "Скуловая область",
+   "la": "Regio zygomatica",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Zygomatic region"
+  },
+  "Nasolabial sulcus.r": {
+   "key": "Nasolabial sulcus",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.46,
+   "view": [
+    -0.597,
+    -0.02,
+    0.802
+   ],
+   "ru": "Носогубная борозда",
+   "la": "Sulcus nasolabialis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Nasolabial sulcus"
+  },
+  "Buccal region.l": {
+   "key": "Buccal region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    0.688,
+    -0.109,
+    0.717
+   ],
+   "ru": "Щёчная область",
+   "la": "Regio buccalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Buccal region"
+  },
+  "Infra-orbital region.l": {
+   "key": "Infra-orbital region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    0.518,
+    0.145,
+    0.843
+   ],
+   "ru": "Подглазничная область",
+   "la": "Regio infraorbitalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Infra-orbital region"
+  },
+  "Mental region.l": {
+   "key": "Mental region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    0.256,
+    -0.171,
+    0.951
+   ],
+   "ru": "Подбородочная область",
+   "la": "Regio mentalis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Mental region"
+  },
+  "Mentolabial sulcus.l": {
+   "key": "Mentolabial sulcus",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.18,
+    -0.356,
+    0.917
+   ],
+   "ru": "Подбородочно-губная борозда",
+   "la": "Sulcus mentolabialis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Mentolabial sulcus"
+  },
+  "Parotideomasseteric region.l": {
+   "key": "Parotideomasseteric region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    0.985,
+    -0.077,
+    0.156
+   ],
+   "ru": "Околоушно-жевательная область",
+   "la": "Regio parotideomasseterica",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Parotideomasseteric region"
+  },
+  "Zygomatic region.l": {
+   "key": "Zygomatic region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.804,
+    0.035,
+    0.593
+   ],
+   "ru": "Скуловая область",
+   "la": "Regio zygomatica",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Zygomatic region"
+  },
+  "Nasolabial sulcus.l": {
+   "key": "Nasolabial sulcus",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.42,
+   "view": [
+    0.58,
+    0.003,
+    0.815
+   ],
+   "ru": "Носогубная борозда",
+   "la": "Sulcus nasolabialis",
+   "kind": "r",
+   "region": "k_head",
+   "en": "Nasolabial sulcus"
+  },
+  "Submandibular triangle.r": {
+   "key": "Submandibular triangle",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    -0.876,
+    -0.316,
+    0.366
+   ],
+   "ru": "Поднижнечелюстной треугольник",
+   "la": "Trigonum submandibulare",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Submandibular triangle"
+  },
+  "Submental triangle.r": {
+   "key": "Submental triangle",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    -0.381,
+    -0.51,
+    0.771
+   ],
+   "ru": "Подподбородочный треугольник",
+   "la": "Trigonum submentale",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Submental triangle"
+  },
+  "Submandibular triangle.l": {
+   "key": "Submandibular triangle",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    0.869,
+    -0.304,
+    0.391
+   ],
+   "ru": "Поднижнечелюстной треугольник",
+   "la": "Trigonum submandibulare",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Submandibular triangle"
+  },
+  "Submental triangle.l": {
+   "key": "Submental triangle",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    0.445,
+    -0.493,
+    0.748
+   ],
+   "ru": "Подподбородочный треугольник",
+   "la": "Trigonum submentale",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Submental triangle"
+  },
+  "Carotid triangle.r": {
+   "key": "Carotid triangle",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.523,
+   "view": [
+    -0.824,
+    -0.256,
+    0.506
+   ],
+   "ru": "Сонный треугольник",
+   "la": "Trigonum caroticum",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Carotid triangle"
+  },
+  "Muscular triangle.r": {
+   "key": "Muscular triangle",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    -0.215,
+    -0.163,
+    0.963
+   ],
+   "ru": "Лопаточно-трахеальный (мышечный) треугольник",
+   "la": "Trigonum musculare",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Muscular triangle"
+  },
+  "Carotid triangle.l": {
+   "key": "Carotid triangle",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.792,
+    -0.268,
+    0.549
+   ],
+   "ru": "Сонный треугольник",
+   "la": "Trigonum caroticum",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Carotid triangle"
+  },
+  "Muscular triangle.l": {
+   "key": "Muscular triangle",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    0.276,
+    -0.079,
+    0.958
+   ],
+   "ru": "Лопаточно-трахеальный (мышечный) треугольник",
+   "la": "Trigonum musculare",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Muscular triangle"
+  },
+  "Sternocleidomastoid region.r": {
+   "key": "Sternocleidomastoid region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    -0.676,
+    0.146,
+    0.722
+   ],
+   "ru": "Грудино-ключично-сосцевидная область",
+   "la": "Regio sternocleidomastoidea",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Sternocleidomastoid region"
+  },
+  "Lesser supraclavicular fossa.r": {
+   "key": "Lesser supraclavicular fossa",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.394,
+    0.523,
+    0.756
+   ],
+   "ru": "Малая надключичная ямка",
+   "la": "Fossa supraclavicularis minor",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Lesser supraclavicular fossa"
+  },
+  "Sternocleidomastoid region.l": {
+   "key": "Sternocleidomastoid region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.55,
+   "view": [
+    0.758,
+    0.232,
+    0.609
+   ],
+   "ru": "Грудино-ключично-сосцевидная область",
+   "la": "Regio sternocleidomastoidea",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Sternocleidomastoid region"
+  },
+  "Lesser supraclavicular fossa.l": {
+   "key": "Lesser supraclavicular fossa",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.462,
+   "view": [
+    0.396,
+    0.58,
+    0.711
+   ],
+   "ru": "Малая надключичная ямка",
+   "la": "Fossa supraclavicularis minor",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Lesser supraclavicular fossa"
+  },
+  "Lateral region of neck.r": {
+   "key": "Lateral region of neck",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    -0.903,
+    0.407,
+    0.138
+   ],
+   "ru": "Латеральная область шеи",
+   "la": "Regio cervicalis lateralis",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Lateral region of neck"
+  },
+  "Greater supraclavicular fossa.r": {
+   "key": "Greater supraclavicular fossa",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    -0.672,
+    0.534,
+    0.513
+   ],
+   "ru": "Большая надключичная ямка",
+   "la": "Fossa supraclavicularis major",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Greater supraclavicular fossa"
+  },
+  "Lateral region of neck.l": {
+   "key": "Lateral region of neck",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.55,
+   "view": [
+    0.891,
+    0.427,
+    0.155
+   ],
+   "ru": "Латеральная область шеи",
+   "la": "Regio cervicalis lateralis",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Lateral region of neck"
+  },
+  "Greater supraclavicular fossa.l": {
+   "key": "Greater supraclavicular fossa",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    0.67,
+    0.521,
+    0.528
+   ],
+   "ru": "Большая надключичная ямка",
+   "la": "Fossa supraclavicularis major",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Greater supraclavicular fossa"
+  },
+  "Posterior region of neck.r": {
+   "key": "Posterior region of neck",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    -0.492,
+    0.591,
+    -0.639
+   ],
+   "ru": "Задняя область шеи",
+   "la": "Regio cervicalis posterior",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Posterior region of neck"
+  },
+  "Posterior region of neck.l": {
+   "key": "Posterior region of neck",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.3,
+   "view": [
+    0.55,
+    0.528,
+    -0.647
+   ],
+   "ru": "Задняя область шеи",
+   "la": "Regio cervicalis posterior",
+   "kind": "r",
+   "region": "k_neck",
+   "en": "Posterior region of neck"
+  },
+  "Epigastric region.r": {
+   "key": "Epigastric region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.55,
+   "view": [
+    -0.147,
+    -0.068,
+    0.987
+   ],
+   "ru": "Надчревная область",
+   "la": "Regio epigastrica",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Epigastric region"
+  },
+  "Epigastric region.l": {
+   "key": "Epigastric region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    0.181,
+    -0.093,
+    0.979
+   ],
+   "ru": "Надчревная область",
+   "la": "Regio epigastrica",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Epigastric region"
+  },
+  "Umbilical region.r": {
+   "key": "Umbilical region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.55,
+   "view": [
+    -0.165,
+    -0.082,
+    0.983
+   ],
+   "ru": "Пупочная область",
+   "la": "Regio umbilicalis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Umbilical region"
+  },
+  "Umbilicus.r": {
+   "key": "Umbilicus",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.364,
+   "view": [
+    0.103,
+    0.115,
+    0.988
+   ],
+   "ru": "Пупок",
+   "la": "Umbilicus",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Umbilicus"
+  },
+  "Umbilical region.l": {
+   "key": "Umbilical region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    0.09,
+    -0.113,
+    0.99
+   ],
+   "ru": "Пупочная область",
+   "la": "Regio umbilicalis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Umbilical region"
+  },
+  "Umbilicus.l": {
+   "key": "Umbilicus",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.409,
+   "view": [
+    -0.057,
+    0.127,
+    0.99
+   ],
+   "ru": "Пупок",
+   "la": "Umbilicus",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Umbilicus"
+  },
+  "Hypochondriac region.r": {
+   "key": "Hypochondriac region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.76,
+    -0.103,
+    0.642
+   ],
+   "ru": "Подреберная область",
+   "la": "Regio hypochondriaca",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Hypochondriac region"
+  },
+  "Hypogastric region.r": {
+   "key": "Hypogastric region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    -0.144,
+    -0.232,
+    0.962
+   ],
+   "ru": "Лобковая (подчревная) область",
+   "la": "Regio pubica",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Hypogastric region"
+  },
+  "Inguinal region.r": {
+   "key": "Inguinal region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    -0.235,
+    -0.192,
+    0.953
+   ],
+   "ru": "Паховая область",
+   "la": "Regio inguinalis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Inguinal region"
+  },
+  "Lateral region of abdomen.r": {
+   "key": "Lateral region of abdomen",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.818,
+    -0.04,
+    0.573
+   ],
+   "ru": "Боковая область живота",
+   "la": "Regio lateralis abdominis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Lateral region of abdomen"
+  },
+  "Hypochondriac region.l": {
+   "key": "Hypochondriac region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.567,
+   "view": [
+    0.74,
+    -0.225,
+    0.634
+   ],
+   "ru": "Подреберная область",
+   "la": "Regio hypochondriaca",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Hypochondriac region"
+  },
+  "Hypogastric region.l": {
+   "key": "Hypogastric region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.203,
+    -0.236,
+    0.95
+   ],
+   "ru": "Лобковая (подчревная) область",
+   "la": "Regio pubica",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Hypogastric region"
+  },
+  "Inguinal region.l": {
+   "key": "Inguinal region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    0.241,
+    -0.196,
+    0.951
+   ],
+   "ru": "Паховая область",
+   "la": "Regio inguinalis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Inguinal region"
+  },
+  "Lateral region of abdomen.l": {
+   "key": "Lateral region of abdomen",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.567,
+   "view": [
+    0.806,
+    -0.077,
+    0.587
+   ],
+   "ru": "Боковая область живота",
+   "la": "Regio lateralis abdominis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Lateral region of abdomen"
+  },
+  "Lumbar region.r": {
+   "key": "Lumbar region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.55,
+   "view": [
+    -0.24,
+    0.037,
+    -0.97
+   ],
+   "ru": "Поясничная область",
+   "la": "Regio lumbalis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Lumbar region"
+  },
+  "Lumbar region.l": {
+   "key": "Lumbar region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    0.267,
+    0.029,
+    -0.963
+   ],
+   "ru": "Поясничная область",
+   "la": "Regio lumbalis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Lumbar region"
+  },
+  "Sacral region.r": {
+   "key": "Sacral region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    0.102,
+    0.295,
+    -0.95
+   ],
+   "ru": "Крестцовая область",
+   "la": "Regio sacralis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Sacral region"
+  },
+  "Sacral region.l": {
+   "key": "Sacral region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    -0.099,
+    0.305,
+    -0.947
+   ],
+   "ru": "Крестцовая область",
+   "la": "Regio sacralis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Sacral region"
+  },
+  "Infrascapular region.r": {
+   "key": "Infrascapular region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    -0.163,
+    -0.18,
+    -0.97
+   ],
+   "ru": "Подлопаточная область",
+   "la": "Regio infrascapularis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Infrascapular region"
+  },
+  "Interscapular region.r": {
+   "key": "Interscapular region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    -0.065,
+    0.207,
+    -0.976
+   ],
+   "ru": "Межлопаточная область",
+   "la": "Regio interscapularis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Interscapular region"
+  },
+  "Scapular region.r": {
+   "key": "Scapular region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    -0.188,
+    0.23,
+    -0.955
+   ],
+   "ru": "Лопаточная область",
+   "la": "Regio scapularis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Scapular region"
+  },
+  "Vertebral region.r": {
+   "key": "Vertebral region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    0.126,
+    -0.001,
+    -0.992
+   ],
+   "ru": "Позвоночная область",
+   "la": "Regio vertebralis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Vertebral region"
+  },
+  "Infrascapular region.l": {
+   "key": "Infrascapular region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.567,
+   "view": [
+    0.166,
+    -0.164,
+    -0.972
+   ],
+   "ru": "Подлопаточная область",
+   "la": "Regio infrascapularis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Infrascapular region"
+  },
+  "Interscapular region.l": {
+   "key": "Interscapular region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    -0.011,
+    0.235,
+    -0.972
+   ],
+   "ru": "Межлопаточная область",
+   "la": "Regio interscapularis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Interscapular region"
+  },
+  "Scapular region.l": {
+   "key": "Scapular region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    0.209,
+    0.236,
+    -0.949
+   ],
+   "ru": "Лопаточная область",
+   "la": "Regio scapularis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Scapular region"
+  },
+  "Vertebral region.l": {
+   "key": "Vertebral region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    -0.149,
+    0.028,
+    -0.989
+   ],
+   "ru": "Позвоночная область",
+   "la": "Regio vertebralis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Vertebral region"
+  },
+  "Anal region.r": {
+   "key": "Anal region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.423,
+   "view": [
+    0.184,
+    -0.548,
+    -0.816
+   ],
+   "ru": "Заднепроходная область",
+   "la": "Regio analis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Anal region"
+  },
+  "Anal region.l": {
+   "key": "Anal region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.462,
+   "view": [
+    -0.159,
+    -0.6,
+    -0.784
+   ],
+   "ru": "Заднепроходная область",
+   "la": "Regio analis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Anal region"
+  },
+  "Urogenital region.r": {
+   "key": "Urogenital region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.383,
+   "view": [
+    -0.259,
+    -0.266,
+    0.929
+   ],
+   "ru": "Мочеполовая область",
+   "la": "Regio urogenitalis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Urogenital region"
+  },
+  "Urogenital region.l": {
+   "key": "Urogenital region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.4,
+   "view": [
+    0.35,
+    -0.224,
+    0.91
+   ],
+   "ru": "Мочеполовая область",
+   "la": "Regio urogenitalis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Urogenital region"
+  },
+  "Anterior region of arm.r": {
+   "key": "Anterior region of arm",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    -0.682,
+    -0.015,
+    0.731
+   ],
+   "ru": "Передняя область плеча",
+   "la": "Regio brachii anterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Anterior region of arm"
+  },
+  "Lateral bicipital groove.r": {
+   "key": "Lateral bicipital groove",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.846,
+    0.08,
+    0.527
+   ],
+   "ru": "Латеральная борозда двуглавой мышцы плеча",
+   "la": "Sulcus bicipitalis lateralis",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Lateral bicipital groove"
+  },
+  "Medial bicipital groove.r": {
+   "key": "Medial bicipital groove",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    0.058,
+    -0.427,
+    0.902
+   ],
+   "ru": "Медиальная борозда двуглавой мышцы плеча",
+   "la": "Sulcus bicipitalis medialis",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Medial bicipital groove"
+  },
+  "Anterior region of arm.l": {
+   "key": "Anterior region of arm",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    0.654,
+    -0.054,
+    0.755
+   ],
+   "ru": "Передняя область плеча",
+   "la": "Regio brachii anterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Anterior region of arm"
+  },
+  "Lateral bicipital groove.l": {
+   "key": "Lateral bicipital groove",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.834,
+    0.14,
+    0.534
+   ],
+   "ru": "Латеральная борозда двуглавой мышцы плеча",
+   "la": "Sulcus bicipitalis lateralis",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Lateral bicipital groove"
+  },
+  "Medial bicipital groove.l": {
+   "key": "Medial bicipital groove",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.475,
+   "view": [
+    -0.051,
+    -0.387,
+    0.92
+   ],
+   "ru": "Медиальная борозда двуглавой мышцы плеча",
+   "la": "Sulcus bicipitalis medialis",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Medial bicipital groove"
+  },
+  "Posterior region of arm.r": {
+   "key": "Posterior region of arm",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    -0.498,
+    0.036,
+    -0.866
+   ],
+   "ru": "Задняя область плеча",
+   "la": "Regio brachii posterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Posterior region of arm"
+  },
+  "Posterior region of arm.l": {
+   "key": "Posterior region of arm",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.567,
+   "view": [
+    0.539,
+    -0.097,
+    -0.837
+   ],
+   "ru": "Задняя область плеча",
+   "la": "Regio brachii posterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Posterior region of arm"
+  },
+  "Anterior region of elbow.r": {
+   "key": "Anterior region of elbow",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    -0.431,
+    0.144,
+    0.891
+   ],
+   "ru": "Передняя локтевая область",
+   "la": "Regio cubitalis anterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Anterior region of elbow"
+  },
+  "Anterior region of elbow.l": {
+   "key": "Anterior region of elbow",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    0.387,
+    0.071,
+    0.919
+   ],
+   "ru": "Передняя локтевая область",
+   "la": "Regio cubitalis anterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Anterior region of elbow"
+  },
+  "Cubital fossa.r": {
+   "key": "Cubital fossa",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    -0.319,
+    0.026,
+    0.947
+   ],
+   "ru": "Локтевая ямка",
+   "la": "Fossa cubitalis",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Cubital fossa"
+  },
+  "Cubital fossa.l": {
+   "key": "Cubital fossa",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.318,
+    0.003,
+    0.948
+   ],
+   "ru": "Локтевая ямка",
+   "la": "Fossa cubitalis",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Cubital fossa"
+  },
+  "Posterior region of elbow.r": {
+   "key": "Posterior region of elbow",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    -0.455,
+    -0.017,
+    -0.89
+   ],
+   "ru": "Задняя локтевая область",
+   "la": "Regio cubitalis posterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Posterior region of elbow"
+  },
+  "Posterior region of elbow.l": {
+   "key": "Posterior region of elbow",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    0.413,
+    -0.067,
+    -0.908
+   ],
+   "ru": "Задняя локтевая область",
+   "la": "Regio cubitalis posterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Posterior region of elbow"
+  },
+  "Posterior region of forearm.r": {
+   "key": "Posterior region of forearm",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.667,
+   "view": [
+    -0.427,
+    -0.223,
+    -0.876
+   ],
+   "ru": "Задняя область предплечья",
+   "la": "Regio antebrachii posterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Posterior region of forearm"
+  },
+  "Lateral border of forearm.r": {
+   "key": "Lateral border of forearm",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    -0.97,
+    0.162,
+    0.181
+   ],
+   "ru": "Латеральный край предплечья",
+   "la": "Margo lateralis antebrachii",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Lateral border of forearm"
+  },
+  "Medial border of forearm.r": {
+   "key": "Medial border of forearm",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    0.727,
+    -0.295,
+    -0.62
+   ],
+   "ru": "Медиальный край предплечья",
+   "la": "Margo medialis antebrachii",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Medial border of forearm"
+  },
+  "Anterior region of forearm.r": {
+   "key": "Anterior region of forearm",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    -0.269,
+    0.081,
+    0.96
+   ],
+   "ru": "Передняя область предплечья",
+   "la": "Regio antebrachii anterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Anterior region of forearm"
+  },
+  "Posterior region of forearm.l": {
+   "key": "Posterior region of forearm",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    0.489,
+    -0.188,
+    -0.852
+   ],
+   "ru": "Задняя область предплечья",
+   "la": "Regio antebrachii posterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Posterior region of forearm"
+  },
+  "Lateral border of forearm.l": {
+   "key": "Lateral border of forearm",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    0.987,
+    0.125,
+    0.104
+   ],
+   "ru": "Латеральный край предплечья",
+   "la": "Margo lateralis antebrachii",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Lateral border of forearm"
+  },
+  "Medial border of forearm.l": {
+   "key": "Medial border of forearm",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    -0.829,
+    -0.481,
+    -0.286
+   ],
+   "ru": "Медиальный край предплечья",
+   "la": "Margo medialis antebrachii",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Medial border of forearm"
+  },
+  "Anterior region of forearm.l": {
+   "key": "Anterior region of forearm",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.4,
+   "view": [
+    0.303,
+    0.129,
+    0.944
+   ],
+   "ru": "Передняя область предплечья",
+   "la": "Regio antebrachii anterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Anterior region of forearm"
+  },
+  "Anterior region of wrist.r": {
+   "key": "Anterior region of wrist",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    -0.085,
+    0.506,
+    0.858
+   ],
+   "ru": "Передняя область запястья",
+   "la": "Regio carpalis anterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Anterior region of wrist"
+  },
+  "Posterior region of wrist.r": {
+   "key": "Posterior region of wrist",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    -0.268,
+    -0.021,
+    -0.963
+   ],
+   "ru": "Задняя область запястья",
+   "la": "Regio carpalis posterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Posterior region of wrist"
+  },
+  "Radial foveola.r": {
+   "key": "Radial foveola",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.716,
+    0.085,
+    -0.693
+   ],
+   "ru": "Лучевая ямка («анатомическая табакерка»)",
+   "la": "Foveola radialis",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Radial foveola"
+  },
+  "Anterior region of wrist.l": {
+   "key": "Anterior region of wrist",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    0.174,
+    0.511,
+    0.842
+   ],
+   "ru": "Передняя область запястья",
+   "la": "Regio carpalis anterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Anterior region of wrist"
+  },
+  "Posterior region of wrist.l": {
+   "key": "Posterior region of wrist",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    0.331,
+    -0.093,
+    -0.939
+   ],
+   "ru": "Задняя область запястья",
+   "la": "Regio carpalis posterior",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Posterior region of wrist"
+  },
+  "Radial foveola.l": {
+   "key": "Radial foveola",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.712,
+    0.1,
+    -0.695
+   ],
+   "ru": "Лучевая ямка («анатомическая табакерка»)",
+   "la": "Foveola radialis",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Radial foveola"
+  },
+  "Palm.r": {
+   "key": "Palm",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    -0.241,
+    0.076,
+    0.968
+   ],
+   "ru": "Ладонь",
+   "la": "Palma",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Palm"
+  },
+  "Palm.l": {
+   "key": "Palm",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.55,
+   "view": [
+    0.096,
+    -0.011,
+    0.995
+   ],
+   "ru": "Ладонь",
+   "la": "Palma",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Palm"
+  },
+  "Palmar surfaces of digits of hand.r": {
+   "key": "Palmar surfaces of digits of hand",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.6,
+   "view": [
+    -0.075,
+    0.241,
+    0.968
+   ],
+   "ru": "Ладонные поверхности пальцев кисти",
+   "la": "Facies palmares digitorum manus",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Palmar surfaces of digits of hand"
+  },
+  "Dorsal surfaces of digits of hand.r": {
+   "key": "Dorsal surfaces of digits of hand",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.55,
+   "view": [
+    -0.54,
+    -0.759,
+    -0.362
+   ],
+   "ru": "Тыльные поверхности пальцев кисти",
+   "la": "Facies dorsales digitorum manus",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Dorsal surfaces of digits of hand"
+  },
+  "Palmar surfaces of digits of hand.l": {
+   "key": "Palmar surfaces of digits of hand",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.55,
+   "view": [
+    0.281,
+    0.239,
+    0.929
+   ],
+   "ru": "Ладонные поверхности пальцев кисти",
+   "la": "Facies palmares digitorum manus",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Palmar surfaces of digits of hand"
+  },
+  "Dorsal surfaces of digits of hand.l": {
+   "key": "Dorsal surfaces of digits of hand",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    0.467,
+    -0.871,
+    -0.15
+   ],
+   "ru": "Тыльные поверхности пальцев кисти",
+   "la": "Facies dorsales digitorum manus",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Dorsal surfaces of digits of hand"
+  },
+  "Dorsum of hand.r": {
+   "key": "Dorsum of hand",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.485,
+    -0.145,
+    -0.862
+   ],
+   "ru": "Тыл кисти",
+   "la": "Dorsum manus",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Dorsum of hand"
+  },
+  "Dorsum of hand.l": {
+   "key": "Dorsum of hand",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    0.544,
+    -0.325,
+    -0.773
+   ],
+   "ru": "Тыл кисти",
+   "la": "Dorsum manus",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Dorsum of hand"
+  },
+  "Deltoid region.r": {
+   "key": "Deltoid region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.883,
+    0.375,
+    0.282
+   ],
+   "ru": "Дельтовидная область",
+   "la": "Regio deltoidea",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Deltoid region"
+  },
+  "Deltoid region.l": {
+   "key": "Deltoid region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    0.829,
+    0.546,
+    0.121
+   ],
+   "ru": "Дельтовидная область",
+   "la": "Regio deltoidea",
+   "kind": "r",
+   "region": "k_upper",
+   "en": "Deltoid region"
+  },
+  "Gluteal fold.r": {
+   "key": "Gluteal fold",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.464,
+   "view": [
+    0.101,
+    -0.382,
+    -0.919
+   ],
+   "ru": "Ягодичная борозда",
+   "la": "Sulcus glutealis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Gluteal fold"
+  },
+  "Gluteal region.r": {
+   "key": "Gluteal region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.4,
+   "view": [
+    -0.345,
+    0.097,
+    -0.934
+   ],
+   "ru": "Ягодичная область",
+   "la": "Regio glutealis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Gluteal region"
+  },
+  "Gluteal fold.l": {
+   "key": "Gluteal fold",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.464,
+   "view": [
+    -0.087,
+    -0.373,
+    -0.924
+   ],
+   "ru": "Ягодичная борозда",
+   "la": "Sulcus glutealis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Gluteal fold"
+  },
+  "Gluteal region.l": {
+   "key": "Gluteal region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    0.391,
+    0.007,
+    -0.92
+   ],
+   "ru": "Ягодичная область",
+   "la": "Regio glutealis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Gluteal region"
+  },
+  "Anterior region of thigh.r": {
+   "key": "Anterior region of thigh",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    -0.445,
+    -0.142,
+    0.884
+   ],
+   "ru": "Передняя область бедра",
+   "la": "Regio femoris anterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Anterior region of thigh"
+  },
+  "Femoral triangle.r": {
+   "key": "Femoral triangle",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    -0.062,
+    -0.096,
+    0.993
+   ],
+   "ru": "Бедренный треугольник",
+   "la": "Trigonum femorale",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Femoral triangle"
+  },
+  "Anterior region of thigh.l": {
+   "key": "Anterior region of thigh",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    0.56,
+    -0.112,
+    0.821
+   ],
+   "ru": "Передняя область бедра",
+   "la": "Regio femoris anterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Anterior region of thigh"
+  },
+  "Femoral triangle.l": {
+   "key": "Femoral triangle",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    0.035,
+    -0.167,
+    0.985
+   ],
+   "ru": "Бедренный треугольник",
+   "la": "Trigonum femorale",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Femoral triangle"
+  },
+  "Posterior region of thigh.r": {
+   "key": "Posterior region of thigh",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.6,
+   "view": [
+    -0.361,
+    -0.191,
+    -0.913
+   ],
+   "ru": "Задняя область бедра",
+   "la": "Regio femoris posterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Posterior region of thigh"
+  },
+  "Posterior region of thigh.l": {
+   "key": "Posterior region of thigh",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    0.378,
+    -0.19,
+    -0.906
+   ],
+   "ru": "Задняя область бедра",
+   "la": "Regio femoris posterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Posterior region of thigh"
+  },
+  "Popliteal fossa.r": {
+   "key": "Popliteal fossa",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    -0.242,
+    0.081,
+    -0.967
+   ],
+   "ru": "Подколенная ямка",
+   "la": "Fossa poplitea",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Popliteal fossa"
+  },
+  "Posterior region of knee.r": {
+   "key": "Posterior region of knee",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    -0.589,
+    0.183,
+    -0.787
+   ],
+   "ru": "Задняя область колена",
+   "la": "Regio genus posterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Posterior region of knee"
+  },
+  "Popliteal fossa.l": {
+   "key": "Popliteal fossa",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    0.24,
+    0.014,
+    -0.971
+   ],
+   "ru": "Подколенная ямка",
+   "la": "Fossa poplitea",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Popliteal fossa"
+  },
+  "Posterior region of knee.l": {
+   "key": "Posterior region of knee",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.373,
+    0.071,
+    -0.925
+   ],
+   "ru": "Задняя область колена",
+   "la": "Regio genus posterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Posterior region of knee"
+  },
+  "Anterior region of knee.r": {
+   "key": "Anterior region of knee",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    -0.18,
+    -0.262,
+    0.948
+   ],
+   "ru": "Передняя область колена",
+   "la": "Regio genus anterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Anterior region of knee"
+  },
+  "Anterior region of knee.l": {
+   "key": "Anterior region of knee",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    0.191,
+    -0.251,
+    0.949
+   ],
+   "ru": "Передняя область колена",
+   "la": "Regio genus anterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Anterior region of knee"
+  },
+  "Posterior region of leg.r": {
+   "key": "Posterior region of leg",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.4,
+   "view": [
+    -0.452,
+    -0.049,
+    -0.891
+   ],
+   "ru": "Задняя область голени",
+   "la": "Regio cruris posterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Posterior region of leg"
+  },
+  "Posterior region of leg.l": {
+   "key": "Posterior region of leg",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    0.108,
+    -0.154,
+    -0.982
+   ],
+   "ru": "Задняя область голени",
+   "la": "Regio cruris posterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Posterior region of leg"
+  },
+  "Anterior region of leg.r": {
+   "key": "Anterior region of leg",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    -0.311,
+    -0.101,
+    0.945
+   ],
+   "ru": "Передняя область голени",
+   "la": "Regio cruris anterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Anterior region of leg"
+  },
+  "Anterior region of leg.l": {
+   "key": "Anterior region of leg",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    0.344,
+    -0.127,
+    0.93
+   ],
+   "ru": "Передняя область голени",
+   "la": "Regio cruris anterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Anterior region of leg"
+  },
+  "Lateral malleolus.r": {
+   "key": "Lateral malleolus",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    -0.949,
+    0.048,
+    -0.31
+   ],
+   "ru": "Латеральная лодыжка",
+   "la": "Malleolus lateralis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Lateral malleolus"
+  },
+  "Lateral retromalleolar region.r": {
+   "key": "Lateral retromalleolar region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    -0.611,
+    0.044,
+    -0.791
+   ],
+   "ru": "Латеральная позадилодыжковая область",
+   "la": "Regio retromalleolaris lateralis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Lateral retromalleolar region"
+  },
+  "Medial malleolus.r": {
+   "key": "Medial malleolus",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    0.98,
+    0.116,
+    0.164
+   ],
+   "ru": "Медиальная лодыжка",
+   "la": "Malleolus medialis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Medial malleolus"
+  },
+  "Lateral malleolus.l": {
+   "key": "Lateral malleolus",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    0.895,
+    -0.054,
+    -0.442
+   ],
+   "ru": "Латеральная лодыжка",
+   "la": "Malleolus lateralis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Lateral malleolus"
+  },
+  "Lateral retromalleolar region.l": {
+   "key": "Lateral retromalleolar region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    0.673,
+    -0.002,
+    -0.74
+   ],
+   "ru": "Латеральная позадилодыжковая область",
+   "la": "Regio retromalleolaris lateralis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Lateral retromalleolar region"
+  },
+  "Medial malleolus.l": {
+   "key": "Medial malleolus",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.417,
+   "view": [
+    -0.981,
+    0.134,
+    -0.143
+   ],
+   "ru": "Медиальная лодыжка",
+   "la": "Malleolus medialis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Medial malleolus"
+  },
+  "Medial retromalleolar region.r": {
+   "key": "Medial retromalleolar region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    0.681,
+    0.114,
+    -0.724
+   ],
+   "ru": "Медиальная позадилодыжковая область",
+   "la": "Regio retromalleolaris medialis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Medial retromalleolar region"
+  },
+  "Medial retromalleolar region.l": {
+   "key": "Medial retromalleolar region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    -0.711,
+    0.175,
+    -0.681
+   ],
+   "ru": "Медиальная позадилодыжковая область",
+   "la": "Regio retromalleolaris medialis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Medial retromalleolar region"
+  },
+  "Anterior region of ankle.r": {
+   "key": "Anterior region of ankle",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    -0.189,
+    0.446,
+    0.875
+   ],
+   "ru": "Передняя область голеностопного сустава",
+   "la": "Regio talocruralis anterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Anterior region of ankle"
+  },
+  "Anterior region of ankle.l": {
+   "key": "Anterior region of ankle",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    0.441,
+    0.395,
+    0.806
+   ],
+   "ru": "Передняя область голеностопного сустава",
+   "la": "Regio talocruralis anterior",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Anterior region of ankle"
+  },
+  "Lateral part of longitudinal arch of foot.r": {
+   "key": "Lateral part of longitudinal arch of foot",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    -0.388,
+    -0.9,
+    -0.197
+   ],
+   "ru": "Латеральная часть продольного свода стопы",
+   "la": "Pars lateralis arcus pedis longitudinalis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Lateral part of longitudinal arch of foot"
+  },
+  "Medial part of longitudinal arch of foot.r": {
+   "key": "Medial part of longitudinal arch of foot",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.348,
+    -0.937,
+    -0.028
+   ],
+   "ru": "Медиальная часть продольного свода стопы",
+   "la": "Pars medialis arcus pedis longitudinalis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Medial part of longitudinal arch of foot"
+  },
+  "Lateral part of longitudinal arch of foot.l": {
+   "key": "Lateral part of longitudinal arch of foot",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    0.376,
+    -0.91,
+    -0.178
+   ],
+   "ru": "Латеральная часть продольного свода стопы",
+   "la": "Pars lateralis arcus pedis longitudinalis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Lateral part of longitudinal arch of foot"
+  },
+  "Medial part of longitudinal arch of foot.l": {
+   "key": "Medial part of longitudinal arch of foot",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.299,
+    -0.954,
+    -0.016
+   ],
+   "ru": "Медиальная часть продольного свода стопы",
+   "la": "Pars medialis arcus pedis longitudinalis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Medial part of longitudinal arch of foot"
+  },
+  "Sole.r": {
+   "key": "Sole",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    0.051,
+    -0.997,
+    -0.061
+   ],
+   "ru": "Подошва",
+   "la": "Planta",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Sole"
+  },
+  "Sole.l": {
+   "key": "Sole",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.014,
+    -1.0,
+    -0.026
+   ],
+   "ru": "Подошва",
+   "la": "Planta",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Sole"
+  },
+  "Proximal transverse arch of foot.r": {
+   "key": "Proximal transverse arch of foot",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.065,
+    -0.996,
+    0.055
+   ],
+   "ru": "Проксимальный поперечный свод стопы",
+   "la": "Arcus pedis transversus proximalis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Proximal transverse arch of foot"
+  },
+  "Distal transverse arch of foot.r": {
+   "key": "Distal transverse arch of foot",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.039,
+    -0.997,
+    -0.072
+   ],
+   "ru": "Дистальный поперечный свод стопы",
+   "la": "Arcus pedis transversus distalis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Distal transverse arch of foot"
+  },
+  "Proximal transverse arch of foot.l": {
+   "key": "Proximal transverse arch of foot",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.069,
+    -0.997,
+    0.035
+   ],
+   "ru": "Проксимальный поперечный свод стопы",
+   "la": "Arcus pedis transversus proximalis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Proximal transverse arch of foot"
+  },
+  "Distal transverse arch of foot.l": {
+   "key": "Distal transverse arch of foot",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.081,
+    -0.996,
+    -0.043
+   ],
+   "ru": "Дистальный поперечный свод стопы",
+   "la": "Arcus pedis transversus distalis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Distal transverse arch of foot"
+  },
+  "Hallucial eminence.r": {
+   "key": "Hallucial eminence",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.55,
+   "view": [
+    0.659,
+    -0.659,
+    0.362
+   ],
+   "ru": "Возвышение большого пальца стопы",
+   "la": "Eminentia hallucis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Hallucial eminence"
+  },
+  "Metatarsal region.r": {
+   "key": "Metatarsal region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.567,
+   "view": [
+    -0.358,
+    0.79,
+    0.497
+   ],
+   "ru": "Плюсневая область",
+   "la": "Regio metatarsalis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Metatarsal region"
+  },
+  "Hallucial eminence.l": {
+   "key": "Hallucial eminence",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.637,
+    -0.675,
+    0.373
+   ],
+   "ru": "Возвышение большого пальца стопы",
+   "la": "Eminentia hallucis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Hallucial eminence"
+  },
+  "Metatarsal region.l": {
+   "key": "Metatarsal region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    0.35,
+    0.79,
+    0.504
+   ],
+   "ru": "Плюсневая область",
+   "la": "Regio metatarsalis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Metatarsal region"
+  },
+  "Dorsal surfaces of digits of foot.l": {
+   "key": "Dorsal surfaces of digits of foot",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.85,
+   "view": [
+    0.224,
+    0.836,
+    0.501
+   ],
+   "ru": "Тыльные поверхности пальцев стопы",
+   "la": "Facies dorsales digitorum pedis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Dorsal surfaces of digits of foot"
+  },
+  "Dorsal surfaces of digits of foot.r": {
+   "key": "Dorsal surfaces of digits of foot",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.883,
+   "view": [
+    -0.184,
+    0.882,
+    0.434
+   ],
+   "ru": "Тыльные поверхности пальцев стопы",
+   "la": "Facies dorsales digitorum pedis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Dorsal surfaces of digits of foot"
+  },
+  "Plantar surfaces of digits of foot.l": {
+   "key": "Plantar surfaces of digits of foot",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.079,
+    -0.904,
+    0.42
+   ],
+   "ru": "Подошвенные поверхности пальцев стопы",
+   "la": "Facies plantares digitorum pedis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Plantar surfaces of digits of foot"
+  },
+  "Plantar surfaces of digits of foot.r": {
+   "key": "Plantar surfaces of digits of foot",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.45,
+   "view": [
+    -0.234,
+    -0.874,
+    0.425
+   ],
+   "ru": "Подошвенные поверхности пальцев стопы",
+   "la": "Facies plantares digitorum pedis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Plantar surfaces of digits of foot"
+  },
+  "Heel region.r": {
+   "key": "Heel region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.617,
+   "view": [
+    0.155,
+    -0.564,
+    -0.811
+   ],
+   "ru": "Пяточная область",
+   "la": "Regio calcanea",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Heel region"
+  },
+  "Dorsum of foot.r": {
+   "key": "Dorsum of foot",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    -0.495,
+    0.572,
+    0.655
+   ],
+   "ru": "Тыл стопы",
+   "la": "Dorsum pedis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Dorsum of foot"
+  },
+  "Heel region.l": {
+   "key": "Heel region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    0.121,
+    -0.61,
+    -0.783
+   ],
+   "ru": "Пяточная область",
+   "la": "Regio calcanea",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Heel region"
+  },
+  "Dorsum of foot.l": {
+   "key": "Dorsum of foot",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    0.806,
+    0.384,
+    0.451
+   ],
+   "ru": "Тыл стопы",
+   "la": "Dorsum pedis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Dorsum of foot"
+  },
+  "Lateral border of foot.l": {
+   "key": "Lateral border of foot",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.923,
+    -0.197,
+    -0.33
+   ],
+   "ru": "Латеральный край стопы",
+   "la": "Margo lateralis pedis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Lateral border of foot"
+  },
+  "Lateral border of foot.r": {
+   "key": "Lateral border of foot",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.383,
+   "view": [
+    -0.954,
+    -0.073,
+    -0.29
+   ],
+   "ru": "Латеральный край стопы",
+   "la": "Margo lateralis pedis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Lateral border of foot"
+  },
+  "Medial border of foot.l": {
+   "key": "Medial border of foot",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.467,
+   "view": [
+    -0.937,
+    -0.33,
+    0.113
+   ],
+   "ru": "Медиальный край стопы",
+   "la": "Margo medialis pedis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Medial border of foot"
+  },
+  "Medial border of foot.r": {
+   "key": "Medial border of foot",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.948,
+    -0.245,
+    0.201
+   ],
+   "ru": "Медиальный край стопы",
+   "la": "Margo medialis pedis",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Medial border of foot"
+  },
+  "Hip region.r": {
+   "key": "Hip region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.985,
+    -0.018,
+    -0.174
+   ],
+   "ru": "Область тазобедренного сустава",
+   "la": "Regio coxae",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Hip region"
+  },
+  "Hip region.l": {
+   "key": "Hip region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.55,
+   "view": [
+    0.975,
+    0.099,
+    -0.2
+   ],
+   "ru": "Область тазобедренного сустава",
+   "la": "Regio coxae",
+   "kind": "r",
+   "region": "k_lower",
+   "en": "Hip region"
+  },
+  "Hairs of eyebrow.r": {
+   "key": "Hairs of eyebrow",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.567,
+   "view": [
+    -0.473,
+    -0.181,
+    0.862
+   ],
+   "ru": "Волосы бровей",
+   "la": "Supercilia",
+   "kind": "h",
+   "region": "k_head",
+   "en": "Hairs of eyebrow"
+  },
+  "Hairs of eyebrow.l": {
+   "key": "Hairs of eyebrow",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    0.364,
+    -0.155,
+    0.918
+   ],
+   "ru": "Волосы бровей",
+   "la": "Supercilia",
+   "kind": "h",
+   "region": "k_head",
+   "en": "Hairs of eyebrow"
+  },
+  "Eyelashes.l": {
+   "key": "Eyelashes",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.767,
+   "view": [
+    -0.536,
+    0.008,
+    0.844
+   ],
+   "ru": "Ресницы",
+   "la": "Cilia",
+   "kind": "h",
+   "region": "k_head",
+   "en": "Eyelashes"
+  },
+  "Eyelashes.r": {
+   "key": "Eyelashes",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.783,
+   "view": [
+    0.431,
+    0.065,
+    0.9
+   ],
+   "ru": "Ресницы",
+   "la": "Cilia",
+   "kind": "h",
+   "region": "k_head",
+   "en": "Eyelashes"
+  },
+  "Nail plate.l": {
+   "key": "Nail plate",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.533,
+   "view": [
+    0.541,
+    -0.832,
+    -0.12
+   ],
+   "ru": "Ногтевая пластинка (кисть)",
+   "la": "Lamina unguis",
+   "kind": "n",
+   "region": "k_upper",
+   "en": "Nail plate"
+  },
+  "Nail plate (foot).r": {
+   "key": "Nail plate (foot)",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    -0.352,
+    0.832,
+    0.429
+   ],
+   "ru": "Ногтевая пластинка (стопа)",
+   "la": "Lamina unguis",
+   "kind": "n",
+   "region": "k_lower",
+   "en": "Nail plate (foot"
+  },
+  "Nail plate (foot).l": {
+   "key": "Nail plate (foot)",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.617,
+   "view": [
+    0.379,
+    0.808,
+    0.451
+   ],
+   "ru": "Ногтевая пластинка (стопа)",
+   "la": "Lamina unguis",
+   "kind": "n",
+   "region": "k_lower",
+   "en": "Nail plate (foot"
+  },
+  "Nail plate.r": {
+   "key": "Nail plate",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.433,
+   "view": [
+    -0.501,
+    -0.804,
+    -0.322
+   ],
+   "ru": "Ногтевая пластинка (кисть)",
+   "la": "Lamina unguis",
+   "kind": "n",
+   "region": "k_upper",
+   "en": "Nail plate"
+  },
+  "Perionyx.l": {
+   "key": "Perionyx",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.4,
+   "view": [
+    0.585,
+    -0.794,
+    0.165
+   ],
+   "ru": "Околоногтевая кожица (кисть)",
+   "la": "Perionyx",
+   "kind": "n",
+   "region": "k_upper",
+   "en": "Perionyx"
+  },
+  "Perionyx.r": {
+   "key": "Perionyx",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.333,
+   "view": [
+    -0.498,
+    -0.862,
+    -0.095
+   ],
+   "ru": "Околоногтевая кожица (кисть)",
+   "la": "Perionyx",
+   "kind": "n",
+   "region": "k_upper",
+   "en": "Perionyx"
+  },
+  "Perionyx (foot).l": {
+   "key": "Perionyx (foot)",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    0.397,
+    0.791,
+    0.466
+   ],
+   "ru": "Околоногтевая кожица (стопа)",
+   "la": "Perionyx",
+   "kind": "n",
+   "region": "k_lower",
+   "en": "Perionyx (foot"
+  },
+  "Perionyx (foot).r": {
+   "key": "Perionyx (foot)",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.333,
+   "view": [
+    -0.244,
+    0.818,
+    0.521
+   ],
+   "ru": "Околоногтевая кожица (стопа)",
+   "la": "Perionyx",
+   "kind": "n",
+   "region": "k_lower",
+   "en": "Perionyx (foot"
+  },
+  "Inframammary region.r": {
+   "key": "Inframammary region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.521,
+   "view": [
+    -0.073,
+    0.053,
+    0.996
+   ],
+   "ru": "Подмолочная область",
+   "la": "Regio inframammaria",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Inframammary region"
+  },
+  "Mammary region.r": {
+   "key": "Mammary region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.55,
+   "view": [
+    -0.419,
+    0.223,
+    0.88
+   ],
+   "ru": "Молочная область",
+   "la": "Regio mammaria",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Mammary region"
+  },
+  "Pectoral region.r": {
+   "key": "Pectoral region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.5,
+   "view": [
+    -0.287,
+    0.255,
+    0.923
+   ],
+   "ru": "Грудная область",
+   "la": "Regio pectoralis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Pectoral region"
+  },
+  "Inframammary region.l": {
+   "key": "Inframammary region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.458,
+   "view": [
+    0.067,
+    0.039,
+    0.997
+   ],
+   "ru": "Подмолочная область",
+   "la": "Regio inframammaria",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Inframammary region"
+  },
+  "Mammary region.l": {
+   "key": "Mammary region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.517,
+   "view": [
+    0.406,
+    0.061,
+    0.912
+   ],
+   "ru": "Молочная область",
+   "la": "Regio mammaria",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Mammary region"
+  },
+  "Pectoral region.l": {
+   "key": "Pectoral region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.55,
+   "view": [
+    0.41,
+    0.16,
+    0.898
+   ],
+   "ru": "Грудная область",
+   "la": "Regio pectoralis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Pectoral region"
+  },
+  "Infraclavicular fossa.r": {
+   "key": "Infraclavicular fossa",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.567,
+   "view": [
+    -0.387,
+    0.484,
+    0.785
+   ],
+   "ru": "Подключичная ямка",
+   "la": "Fossa infraclavicularis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Infraclavicular fossa"
+  },
+  "Presternal region.r": {
+   "key": "Presternal region",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    0.08,
+    0.215,
+    0.973
+   ],
+   "ru": "Предгрудинная область",
+   "la": "Regio presternalis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Presternal region"
+  },
+  "Deltopectoral triangle.r": {
+   "key": "Deltopectoral triangle",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.478,
+   "view": [
+    -0.375,
+    0.519,
+    0.768
+   ],
+   "ru": "Дельтовидно-грудной треугольник",
+   "la": "Trigonum deltopectorale",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Deltopectoral triangle"
+  },
+  "Infraclavicular fossa.l": {
+   "key": "Infraclavicular fossa",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    0.363,
+    0.579,
+    0.73
+   ],
+   "ru": "Подключичная ямка",
+   "la": "Fossa infraclavicularis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Infraclavicular fossa"
+  },
+  "Presternal region.l": {
+   "key": "Presternal region",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.483,
+   "view": [
+    -0.042,
+    0.235,
+    0.971
+   ],
+   "ru": "Предгрудинная область",
+   "la": "Regio presternalis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Presternal region"
+  },
+  "Deltopectoral triangle.l": {
+   "key": "Deltopectoral triangle",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.478,
+   "view": [
+    0.382,
+    0.54,
+    0.749
+   ],
+   "ru": "Дельтовидно-грудной треугольник",
+   "la": "Trigonum deltopectorale",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Deltopectoral triangle"
+  },
+  "Lateral region of thorax.r": {
+   "key": "Lateral region of thorax",
+   "side": "r",
+   "layer": "skin",
+   "exposure": 0.4,
+   "view": [
+    -0.941,
+    -0.273,
+    0.199
+   ],
+   "ru": "Латеральная грудная область",
+   "la": "Regio pectoralis lateralis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Lateral region of thorax"
+  },
+  "Lateral region of thorax.l": {
+   "key": "Lateral region of thorax",
+   "side": "l",
+   "layer": "skin",
+   "exposure": 0.4,
+   "view": [
+    0.771,
+    -0.207,
+    0.603
+   ],
+   "ru": "Латеральная грудная область",
+   "la": "Regio pectoralis lateralis",
+   "kind": "r",
+   "region": "k_trunk",
+   "en": "Lateral region of thorax"
+  },
+  "Hairs of head": {
+   "key": "Hairs of head",
+   "side": null,
+   "layer": "skin",
+   "exposure": 0.917,
+   "view": [
+    0.324,
+    0.733,
+    -0.599
+   ],
+   "ru": "Волосы головы",
+   "la": "Capilli",
+   "kind": "h",
+   "region": "k_head",
+   "en": "Hairs of head"
+  }
+ }
+}

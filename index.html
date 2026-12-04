@@ -17,7 +17,7 @@
 <header class="top">
   <div class="brand">
     <span class="brand-la" data-i18n="brand">Тренажёр для студентов</span>
-    <span class="brand-ru" data-i18n="brandSub">анатомия 3D: кости, мышцы, сосуды, нервы, латынь</span>
+    <span class="brand-ru" data-i18n="brandSub">анатомия 3D: всё тело, латынь</span>
   </div>
   <nav class="tabs" role="tablist">
     <button role="tab" class="tab" data-mode="atlas" aria-selected="true" data-i18n="tabAtlas">Атлас</button>
@@ -75,6 +75,30 @@
       <div class="layer-row" data-layer="nerves">
         <span class="layer-name" data-i18n="L_nerves">Нервы</span>
         <span class="seg" role="group" data-i18n-aria="L_nerves">
+          <button data-mode="off" aria-pressed="true" data-i18n="off">Нет</button><button data-mode="ghost" aria-pressed="false" data-i18n="ghost">Прозрачные</button><button data-mode="on" aria-pressed="false" data-i18n="on">Да</button>
+        </span>
+      </div>
+      <div class="layer-row" data-layer="organs">
+        <span class="layer-name" data-i18n="L_organs">Внутренние органы</span>
+        <span class="seg" role="group" data-i18n-aria="L_organs">
+          <button data-mode="off" aria-pressed="true" data-i18n="off">Нет</button><button data-mode="ghost" aria-pressed="false" data-i18n="ghost">Прозрачные</button><button data-mode="on" aria-pressed="false" data-i18n="on">Да</button>
+        </span>
+      </div>
+      <div class="layer-row" data-layer="brain">
+        <span class="layer-name" data-i18n="L_brain">Головной мозг</span>
+        <span class="seg" role="group" data-i18n-aria="L_brain">
+          <button data-mode="off" aria-pressed="true" data-i18n="off">Нет</button><button data-mode="ghost" aria-pressed="false" data-i18n="ghost">Прозрачные</button><button data-mode="on" aria-pressed="false" data-i18n="on">Да</button>
+        </span>
+      </div>
+      <div class="layer-row" data-layer="sense">
+        <span class="layer-name" data-i18n="L_sense">Глаз и ухо</span>
+        <span class="seg" role="group" data-i18n-aria="L_sense">
+          <button data-mode="off" aria-pressed="true" data-i18n="off">Нет</button><button data-mode="ghost" aria-pressed="false" data-i18n="ghost">Прозрачные</button><button data-mode="on" aria-pressed="false" data-i18n="on">Да</button>
+        </span>
+      </div>
+      <div class="layer-row" data-layer="skin">
+        <span class="layer-name" data-i18n="L_skin">Кожа</span>
+        <span class="seg" role="group" data-i18n-aria="L_skin">
           <button data-mode="off" aria-pressed="true" data-i18n="off">Нет</button><button data-mode="ghost" aria-pressed="false" data-i18n="ghost">Прозрачные</button><button data-mode="on" aria-pressed="false" data-i18n="on">Да</button>
         </span>
       </div>
@@ -191,6 +215,8 @@
       масштаб подобран по тазу и грудным позвонкам, поэтому положение органов <b>схематичное</b>.</p>
     <p>Сосуды и нервы — из той же модели Z-Anatomy, построены как трубки. Тонкие сосуды и нервы для наглядности утолщены,
       поэтому их толщина <b>схематичная</b>. Названия сосудов и нервов составлены заново и ждут проверки преподавателем.</p>
+    <p>Внутренние органы, лимфатические узлы, головной мозг, глаз, ухо и кожа (области тела) — тоже из Z-Anatomy (CC BY-SA 4.0),
+      модели упрощены для быстрой загрузки. Их названия составлены заново и ждут проверки преподавателем.</p>
     <p>Учебный сайт. 3D-движок: three.js (MIT).</p>
   </div>
   <div lang="en" hidden>
@@ -206,6 +232,8 @@
       (scaled by the pelvis and thoracic vertebrae), so the position of the organs is <b>schematic</b>.</p>
     <p>Vessels and nerves come from the same Z-Anatomy model and are drawn as tubes. Thin vessels and nerves are thickened
       to be visible, so their thickness is <b>schematic</b>. Their names are awaiting review by a teacher.</p>
+    <p>Internal organs, lymph nodes, brain, eye, ear and skin (body regions) also come from Z-Anatomy (CC BY-SA 4.0),
+      simplified for fast loading. Their names are awaiting review by a teacher.</p>
     <p>Educational site. 3D engine: three.js (MIT).</p>
   </div>
   <form method="dialog"><button class="primary" data-i18n="close">Закрыть</button></form>

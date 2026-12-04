@@ -1,0 +1,649 @@
+{
+ "regions": [
+  {
+   "key": "s_eye",
+   "ru": "Глаз",
+   "la": "Oculus",
+   "layer": "sense",
+   "en": "Eye"
+  },
+  {
+   "key": "s_ear",
+   "ru": "Ухо",
+   "la": "Auris",
+   "layer": "sense",
+   "en": "Ear"
+  }
+ ],
+ "order": [
+  "Lacrimal gland",
+  "Ampulla of lacrimal canaliculus",
+  "Lacrimal canaliculus",
+  "Lacrimal sac",
+  "Nasolacrimal duct",
+  "Suspensory ligament of eyeball",
+  "Tympanic membrane",
+  "Vestibule",
+  "Cochlea",
+  "Auditory tube",
+  "Vitreous body",
+  "Retina",
+  "Sclera",
+  "Posterior segment of eyeball",
+  "Lens",
+  "Iris",
+  "Cornea",
+  "Anterior segment of eyeball",
+  "Anterior chamber of eyeball"
+ ],
+ "parts": {
+  "Lacrimal gland.r": {
+   "key": "Lacrimal gland",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 1.0,
+   "view": [
+    -0.484,
+    0.814,
+    0.322
+   ],
+   "ru": "Слёзная железа",
+   "la": "Glandula lacrimalis",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Lacrimal gland"
+  },
+  "Lacrimal gland.l": {
+   "key": "Lacrimal gland",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 1.0,
+   "view": [
+    0.721,
+    0.666,
+    0.192
+   ],
+   "ru": "Слёзная железа",
+   "la": "Glandula lacrimalis",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Lacrimal gland"
+  },
+  "Ampulla of lacrimal canaliculus.r": {
+   "key": "Ampulla of lacrimal canaliculus",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.967,
+   "view": [
+    0.256,
+    -0.204,
+    0.945
+   ],
+   "ru": "Ампула слёзного канальца",
+   "la": "Ampulla canaliculi lacrimalis",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Ampulla of lacrimal canaliculus"
+  },
+  "Lacrimal canaliculus.r": {
+   "key": "Lacrimal canaliculus",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.8,
+   "view": [
+    0.041,
+    -0.165,
+    0.985
+   ],
+   "ru": "Слёзный каналец",
+   "la": "Canaliculus lacrimalis",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Lacrimal canaliculus"
+  },
+  "Ampulla of lacrimal canaliculus.l": {
+   "key": "Ampulla of lacrimal canaliculus",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.967,
+   "view": [
+    0.022,
+    -0.006,
+    1.0
+   ],
+   "ru": "Ампула слёзного канальца",
+   "la": "Ampulla canaliculi lacrimalis",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Ampulla of lacrimal canaliculus"
+  },
+  "Lacrimal canaliculus.l": {
+   "key": "Lacrimal canaliculus",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.733,
+   "view": [
+    -0.062,
+    0.129,
+    0.99
+   ],
+   "ru": "Слёзный каналец",
+   "la": "Canaliculus lacrimalis",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Lacrimal canaliculus"
+  },
+  "Lacrimal sac.r": {
+   "key": "Lacrimal sac",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.883,
+   "view": [
+    0.586,
+    0.508,
+    0.632
+   ],
+   "ru": "Слёзный мешок",
+   "la": "Saccus lacrimalis",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Lacrimal sac"
+  },
+  "Lacrimal sac.l": {
+   "key": "Lacrimal sac",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.95,
+   "view": [
+    -0.786,
+    0.522,
+    0.332
+   ],
+   "ru": "Слёзный мешок",
+   "la": "Saccus lacrimalis",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Lacrimal sac"
+  },
+  "Nasolacrimal duct.r": {
+   "key": "Nasolacrimal duct",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.933,
+   "view": [
+    0.63,
+    -0.476,
+    -0.614
+   ],
+   "ru": "Носослёзный проток",
+   "la": "Ductus nasolacrimalis",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Nasolacrimal duct"
+  },
+  "Nasolacrimal duct.l": {
+   "key": "Nasolacrimal duct",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.967,
+   "view": [
+    -0.479,
+    -0.242,
+    -0.844
+   ],
+   "ru": "Носослёзный проток",
+   "la": "Ductus nasolacrimalis",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Nasolacrimal duct"
+  },
+  "Suspensory ligament of eyeball.r": {
+   "key": "Suspensory ligament of eyeball",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.833,
+   "view": [
+    -0.594,
+    -0.342,
+    -0.728
+   ],
+   "ru": "Подвешивающая связка глазного яблока",
+   "la": "Ligamentum suspensorium bulbi",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Suspensory ligament of eyeball"
+  },
+  "Suspensory ligament of eyeball.l": {
+   "key": "Suspensory ligament of eyeball",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.917,
+   "view": [
+    -0.231,
+    0.562,
+    -0.794
+   ],
+   "ru": "Подвешивающая связка глазного яблока",
+   "la": "Ligamentum suspensorium bulbi",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Suspensory ligament of eyeball"
+  },
+  "Tympanic membrane.r": {
+   "key": "Tympanic membrane",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 1.0,
+   "view": [
+    -0.967,
+    -0.246,
+    -0.064
+   ],
+   "ru": "Барабанная перепонка",
+   "la": "Membrana tympanica",
+   "kind": "e",
+   "region": "s_ear",
+   "en": "Tympanic membrane"
+  },
+  "Tympanic membrane.l": {
+   "key": "Tympanic membrane",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 1.0,
+   "view": [
+    0.77,
+    -0.63,
+    -0.099
+   ],
+   "ru": "Барабанная перепонка",
+   "la": "Membrana tympanica",
+   "kind": "e",
+   "region": "s_ear",
+   "en": "Tympanic membrane"
+  },
+  "Vestibule.r": {
+   "key": "Vestibule",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.083,
+   "view": [
+    -0.874,
+    0.13,
+    0.468
+   ],
+   "ru": "Преддверие (внутреннего уха)",
+   "la": "Vestibulum",
+   "kind": "e",
+   "region": "s_ear",
+   "en": "Vestibule"
+  },
+  "Vestibule.l": {
+   "key": "Vestibule",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.117,
+   "view": [
+    0.993,
+    0.033,
+    -0.111
+   ],
+   "ru": "Преддверие (внутреннего уха)",
+   "la": "Vestibulum",
+   "kind": "e",
+   "region": "s_ear",
+   "en": "Vestibule"
+  },
+  "Cochlea.r": {
+   "key": "Cochlea",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Улитка",
+   "la": "Cochlea",
+   "kind": "e",
+   "region": "s_ear",
+   "en": "Cochlea"
+  },
+  "Cochlea.l": {
+   "key": "Cochlea",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.033,
+   "view": [
+    0.255,
+    0.521,
+    -0.815
+   ],
+   "ru": "Улитка",
+   "la": "Cochlea",
+   "kind": "e",
+   "region": "s_ear",
+   "en": "Cochlea"
+  },
+  "Auditory tube.r": {
+   "key": "Auditory tube",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 1.0,
+   "view": [
+    0.541,
+    -0.823,
+    0.17
+   ],
+   "ru": "Слуховая труба",
+   "la": "Tuba auditiva",
+   "kind": "e",
+   "region": "s_ear",
+   "en": "Auditory tube"
+  },
+  "Auditory tube.l": {
+   "key": "Auditory tube",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.967,
+   "view": [
+    -0.608,
+    -0.684,
+    -0.403
+   ],
+   "ru": "Слуховая труба",
+   "la": "Tuba auditiva",
+   "kind": "e",
+   "region": "s_ear",
+   "en": "Auditory tube"
+  },
+  "Vitreous body.r": {
+   "key": "Vitreous body",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Стекловидное тело",
+   "la": "Corpus vitreum",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Vitreous body"
+  },
+  "Vitreous body.l": {
+   "key": "Vitreous body",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Стекловидное тело",
+   "la": "Corpus vitreum",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Vitreous body"
+  },
+  "Retina.r": {
+   "key": "Retina",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Сетчатка",
+   "la": "Retina",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Retina"
+  },
+  "Retina.l": {
+   "key": "Retina",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Сетчатка",
+   "la": "Retina",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Retina"
+  },
+  "Sclera.r": {
+   "key": "Sclera",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.883,
+   "view": [
+    -0.404,
+    -0.299,
+    -0.865
+   ],
+   "ru": "Склера",
+   "la": "Sclera",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Sclera"
+  },
+  "Sclera.l": {
+   "key": "Sclera",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.917,
+   "view": [
+    -0.05,
+    -0.441,
+    -0.896
+   ],
+   "ru": "Склера",
+   "la": "Sclera",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Sclera"
+  },
+  "Posterior segment of eyeball.r": {
+   "key": "Posterior segment of eyeball",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Задний сегмент глазного яблока",
+   "la": "Segmentum posterius bulbi oculi",
+   "kind": "p",
+   "region": "s_eye",
+   "en": "Posterior segment of eyeball"
+  },
+  "Posterior segment of eyeball.l": {
+   "key": "Posterior segment of eyeball",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Задний сегмент глазного яблока",
+   "la": "Segmentum posterius bulbi oculi",
+   "kind": "p",
+   "region": "s_eye",
+   "en": "Posterior segment of eyeball"
+  },
+  "Lens.r": {
+   "key": "Lens",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Хрусталик",
+   "la": "Lens",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Lens"
+  },
+  "Lens.l": {
+   "key": "Lens",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Хрусталик",
+   "la": "Lens",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Lens"
+  },
+  "Iris.r": {
+   "key": "Iris",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Радужка",
+   "la": "Iris",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Iris"
+  },
+  "Iris.l": {
+   "key": "Iris",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Радужка",
+   "la": "Iris",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Iris"
+  },
+  "Cornea.r": {
+   "key": "Cornea",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.383,
+   "view": [
+    -0.164,
+    0.197,
+    0.967
+   ],
+   "ru": "Роговица",
+   "la": "Cornea",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Cornea"
+  },
+  "Cornea.l": {
+   "key": "Cornea",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.65,
+   "view": [
+    0.207,
+    -0.012,
+    0.978
+   ],
+   "ru": "Роговица",
+   "la": "Cornea",
+   "kind": "e",
+   "region": "s_eye",
+   "en": "Cornea"
+  },
+  "Anterior segment of eyeball.r": {
+   "key": "Anterior segment of eyeball",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Передний сегмент глазного яблока",
+   "la": "Segmentum anterius bulbi oculi",
+   "kind": "p",
+   "region": "s_eye",
+   "en": "Anterior segment of eyeball"
+  },
+  "Anterior segment of eyeball.l": {
+   "key": "Anterior segment of eyeball",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Передний сегмент глазного яблока",
+   "la": "Segmentum anterius bulbi oculi",
+   "kind": "p",
+   "region": "s_eye",
+   "en": "Anterior segment of eyeball"
+  },
+  "Anterior chamber of eyeball.r": {
+   "key": "Anterior chamber of eyeball",
+   "side": "r",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Передняя камера глазного яблока",
+   "la": "Camera anterior bulbi oculi",
+   "kind": "p",
+   "region": "s_eye",
+   "en": "Anterior chamber of eyeball"
+  },
+  "Anterior chamber of eyeball.l": {
+   "key": "Anterior chamber of eyeball",
+   "side": "l",
+   "layer": "sense",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Передняя камера глазного яблока",
+   "la": "Camera anterior bulbi oculi",
+   "kind": "p",
+   "region": "s_eye",
+   "en": "Anterior chamber of eyeball"
+  }
+ }
+}

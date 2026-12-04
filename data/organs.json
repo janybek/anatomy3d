@@ -1,0 +1,4253 @@
+{
+ "regions": [
+  {
+   "key": "o_resp",
+   "ru": "Дыхательная система",
+   "la": "Systema respiratorium",
+   "layer": "organs",
+   "en": "Respiratory system"
+  },
+  {
+   "key": "o_digest",
+   "ru": "Пищеварительная система",
+   "la": "Systema digestorium",
+   "layer": "organs",
+   "en": "Digestive system"
+  },
+  {
+   "key": "o_urinary",
+   "ru": "Мочевая система",
+   "la": "Systema urinarium",
+   "layer": "organs",
+   "en": "Urinary system"
+  },
+  {
+   "key": "o_endo",
+   "ru": "Эндокринные железы",
+   "la": "Glandulae endocrinae",
+   "layer": "organs",
+   "en": "Endocrine glands"
+  },
+  {
+   "key": "o_lymph",
+   "ru": "Лимфоидные органы",
+   "la": "Organa lymphoidea",
+   "layer": "organs",
+   "en": "Lymphoid organs"
+  },
+  {
+   "key": "o_nodes",
+   "ru": "Лимфатические узлы",
+   "la": "Nodi lymphoidei",
+   "layer": "organs",
+   "en": "Lymph nodes"
+  }
+ ],
+ "order": [
+  "Uvula of palate",
+  "Gingiva",
+  "Parotid gland",
+  "(Accessory parotid gland)",
+  "Sublingual gland",
+  "Submandibular gland",
+  "Tongue",
+  "Stomach",
+  "Duodenum",
+  "Vermiform appendix",
+  "Sigmoid colon",
+  "Ascending colon",
+  "Descending colon",
+  "Transverse colon",
+  "Liver",
+  "Gallbladder",
+  "Pancreas",
+  "Epiglottis",
+  "Trachea",
+  "Superior lobe of right lung",
+  "Middle lobe of right lung",
+  "Inferior lobe of right lung",
+  "Superior lobe of left lung",
+  "Inferior lobe of left lung",
+  "Kidney",
+  "Urinary bladder",
+  "Renal pelvis",
+  "Mesocolon",
+  "Meso-appendix",
+  "Greater omentum",
+  "Lesser omentum",
+  "Adenohypophysis",
+  "Neurohypophysis",
+  "Thyroid gland",
+  "Inferior parathyroid gland",
+  "Superior parathyroid gland",
+  "Suprarenal gland",
+  "Pineal gland",
+  "Pleura",
+  "Oropharynx",
+  "Nasopharynx",
+  "Mucosa of nasal cavity",
+  "Laryngopharynx",
+  "Soft palate",
+  "Parotid duct",
+  "Submandibular duct",
+  "Oesophagus",
+  "Jejunum",
+  "Bile duct",
+  "Pancreatic duct",
+  "Accessory pancreatic duct",
+  "Urethra",
+  "Ureter",
+  "Superior segmental bronchus of right lung (BVI)",
+  "Lateral segmental bronchus of right lung (BIV)",
+  "Right inferior lobar bronchus",
+  "Posterior basal segmental bronchus of right lung (BX)",
+  "Medial basal segmental bronchus of right lung (BVII)",
+  "Lateral basal segmental bronchus of right lung (BIX)",
+  "Anterior basal segmental bronchus of right lung (BVIII)",
+  "Left superior lobar bronchus",
+  "Apicoposterior segmental bronchus of left lung (BI+BII)",
+  "Anterior segmental bronchus of left lung (BIII)",
+  "Superior lingular segmental bronchus of left lung (BIV)",
+  "Inferior lingular segmental bronchus of left lung (BV)",
+  "Superior segmental bronchus of left lung (BVI)",
+  "Medial basal segmental bronchus of left lung (BVII)",
+  "Anterior basal segmental bronchus of left lung (BVIII)",
+  "Left inferior lobar bronchus",
+  "Lateral basal segmental bronchus of left lung (BIX)",
+  "Left main bronchus",
+  "Anterior segmental bronchus of right lung (BIII)",
+  "Apical segmental bronchus of right lung (BI)",
+  "Posterior segmental bronchus of right lung (BII)",
+  "Right superior lobar bronchus",
+  "Right main bronchus",
+  "Middle lobar bronchus",
+  "Intermediate bronchus",
+  "Medial segmental bronchus of right lung (BV)",
+  "Posterior basal segmental bronchus of left lung (BX)",
+  "(Anteromedial basal segmental bronchus of left lung)",
+  "Pretracheal nodes",
+  "Thyroid nodes",
+  "Anterior inferior jugular nodes",
+  "Supraclavicular nodes",
+  "Paratracheal cervical nodes",
+  "Retropharyngeal nodes",
+  "Superficial lateral cervical nodes",
+  "Jugulodigastric node",
+  "Lateral superior jugular node",
+  "Inferior deep lateral cervical nodes",
+  "Posterior axillary nodes",
+  "Brachial nodes",
+  "Inferior diaphragmatic nodes",
+  "Anterior axillary nodes",
+  "Precaval nodes",
+  "Lateral caval nodes",
+  "Retrocaval nodes",
+  "Occipital nodes",
+  "Nasolabial node",
+  "Bucinator node",
+  "Mandibular node",
+  "Submental nodes",
+  "Mastoid nodes",
+  "Palatine tonsil",
+  "Superficial anterior cervical nodes",
+  "Interpectoral nodes",
+  "Infraclavicular nodes",
+  "Cubital nodes",
+  "Supratrochlear nodes",
+  "Intermediate lumbar nodes",
+  "Pre-aortic nodes",
+  "Lateral aortic nodes",
+  "Retro-aortic nodes",
+  "Inferior epigastric nodes",
+  "Coeliac nodes",
+  "Right gastric nodes",
+  "Right gastro-omental nodes",
+  "(Suprapyloric node)",
+  "(Subpyloric nodes)",
+  "(Retropyloric nodes)",
+  "Superior pancreatic nodes",
+  "Inferior pancreatic nodes",
+  "Splenic nodes",
+  "Superior pancreaticoduodenal nodes",
+  "Cystic node",
+  "Paracolic superior mesenteric nodes",
+  "Central superior mesenteric nodes",
+  "Ileocolic nodes",
+  "Left lobe of thymus",
+  "Right lobe of thymus",
+  "Spleen",
+  "Precaecal nodes",
+  "Retrocaecal nodes",
+  "Appendicular nodes",
+  "Juxta-intestinal mesenteric nodes",
+  "Middle colic nodes",
+  "Right colic nodes",
+  "Left colic nodes",
+  "Sigmoid nodes",
+  "Subaortic nodes",
+  "Medial common iliac nodes",
+  "Lateral common iliac nodes",
+  "Intermediate common iliac nodes",
+  "Intermediate external iliac nodes",
+  "Medial external iliac nodes",
+  "(Lateral lacunar node)",
+  "Obturator nodes",
+  "Inferior gluteal nodes",
+  "Superior gluteal nodes",
+  "Lateral sacral nodes",
+  "Prevesical nodes",
+  "Postvesical nodes",
+  "Lateral vesical nodes",
+  "Pararectal nodes",
+  "Inferior superficial inguinal nodes",
+  "Superolateral superficial inguinal nodes",
+  "Superomedial superficial inguinal nodes",
+  "(Proximal deep inguinal node)",
+  "(Intermediate deep inguinal node)",
+  "Superficial popliteal nodes",
+  "Deep popliteal nodes",
+  "(Anterior tibial node)",
+  "(Fibular node)",
+  "(Posterior tibial node)",
+  "Pre-auricular nodes",
+  "Intraglandular parotid nodes",
+  "Infra-auricular nodes",
+  "Apical axillary nodes",
+  "Central axillary nodes",
+  "Lateral axillary nodes",
+  "Superficial parotid nodes",
+  "Submandibular nodes",
+  "Superior tracheobronchial nodes",
+  "Superior diaphragmatic nodes",
+  "Prevertebral nodes",
+  "Prepericardial nodes",
+  "Paratracheal thoracic nodes",
+  "Parasternal nodes",
+  "Node of ligamentum arteriosum",
+  "Node of arch of azygos vein",
+  "Lateral pericardial nodes",
+  "Juxta-oesophageal nodes",
+  "Intrapulmonary nodes",
+  "Intercostal nodes",
+  "Inferior tracheobronchial nodes",
+  "Brachiocephalic nodes"
+ ],
+ "parts": {
+  "Uvula of palate": {
+   "key": "Uvula of palate",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.183,
+   "view": [
+    -0.287,
+    -0.195,
+    0.938
+   ],
+   "ru": "Нёбный язычок",
+   "la": "Uvula palatina",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Uvula of palate"
+  },
+  "Gingiva": {
+   "key": "Gingiva",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.9,
+   "view": [
+    0.051,
+    0.169,
+    0.984
+   ],
+   "ru": "Десна",
+   "la": "Gingiva",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Gingiva"
+  },
+  "Parotid gland.r": {
+   "key": "Parotid gland",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.49,
+    0.836,
+    -0.249
+   ],
+   "ru": "Околоушная железа",
+   "la": "Glandula parotidea",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Parotid gland"
+  },
+  "(Accessory parotid gland).r": {
+   "key": "(Accessory parotid gland)",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.983,
+   "view": [
+    -0.774,
+    0.577,
+    0.259
+   ],
+   "ru": "Добавочная околоушная железа",
+   "la": "Glandula parotidea accessoria",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Accessory parotid gland"
+  },
+  "Parotid gland.l": {
+   "key": "Parotid gland",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.784,
+    0.62,
+    0.045
+   ],
+   "ru": "Околоушная железа",
+   "la": "Glandula parotidea",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Parotid gland"
+  },
+  "(Accessory parotid gland).l": {
+   "key": "(Accessory parotid gland)",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.983,
+   "view": [
+    0.794,
+    0.509,
+    0.333
+   ],
+   "ru": "Добавочная околоушная железа",
+   "la": "Glandula parotidea accessoria",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Accessory parotid gland"
+  },
+  "Parotid duct.l": {
+   "key": "Parotid duct",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.683,
+   "view": [
+    0.989,
+    0.107,
+    0.099
+   ],
+   "ru": "Проток околоушной железы",
+   "la": "Ductus parotideus",
+   "kind": "d",
+   "region": "o_digest",
+   "en": "Parotid duct"
+  },
+  "Parotid duct.r": {
+   "key": "Parotid duct",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.7,
+   "view": [
+    -0.925,
+    -0.032,
+    0.378
+   ],
+   "ru": "Проток околоушной железы",
+   "la": "Ductus parotideus",
+   "kind": "d",
+   "region": "o_digest",
+   "en": "Parotid duct"
+  },
+  "Sublingual gland.l": {
+   "key": "Sublingual gland",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.5,
+   "view": [
+    -0.042,
+    -0.955,
+    0.293
+   ],
+   "ru": "Подъязычная железа",
+   "la": "Glandula sublingualis",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Sublingual gland"
+  },
+  "Sublingual gland.r": {
+   "key": "Sublingual gland",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.433,
+   "view": [
+    0.014,
+    -1.0,
+    -0.014
+   ],
+   "ru": "Подъязычная железа",
+   "la": "Glandula sublingualis",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Sublingual gland"
+  },
+  "Submandibular gland.l": {
+   "key": "Submandibular gland",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.633,
+   "view": [
+    0.869,
+    -0.422,
+    -0.26
+   ],
+   "ru": "Поднижнечелюстная железа",
+   "la": "Glandula submandibularis",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Submandibular gland"
+  },
+  "Submandibular gland.r": {
+   "key": "Submandibular gland",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.7,
+   "view": [
+    -0.67,
+    -0.61,
+    -0.423
+   ],
+   "ru": "Поднижнечелюстная железа",
+   "la": "Glandula submandibularis",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Submandibular gland"
+  },
+  "Submandibular duct.l": {
+   "key": "Submandibular duct",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.45,
+   "view": [
+    0.588,
+    -0.799,
+    0.129
+   ],
+   "ru": "Проток поднижнечелюстной железы",
+   "la": "Ductus submandibularis",
+   "kind": "d",
+   "region": "o_digest",
+   "en": "Submandibular duct"
+  },
+  "Submandibular duct.r": {
+   "key": "Submandibular duct",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.517,
+   "view": [
+    -0.633,
+    -0.769,
+    0.091
+   ],
+   "ru": "Проток поднижнечелюстной железы",
+   "la": "Ductus submandibularis",
+   "kind": "d",
+   "region": "o_digest",
+   "en": "Submandibular duct"
+  },
+  "Tongue": {
+   "key": "Tongue",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.617,
+   "view": [
+    -0.039,
+    -0.735,
+    0.677
+   ],
+   "ru": "Язык",
+   "la": "Lingua",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Tongue"
+  },
+  "Oesophagus": {
+   "key": "Oesophagus",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.433,
+   "view": [
+    -0.076,
+    0.218,
+    -0.973
+   ],
+   "ru": "Пищевод",
+   "la": "Oesophagus",
+   "kind": "d",
+   "region": "o_digest",
+   "en": "Oesophagus"
+  },
+  "Stomach": {
+   "key": "Stomach",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.45,
+   "view": [
+    0.196,
+    -0.532,
+    0.824
+   ],
+   "ru": "Желудок",
+   "la": "Gaster",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Stomach"
+  },
+  "Duodenum": {
+   "key": "Duodenum",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.533,
+   "view": [
+    0.264,
+    -0.134,
+    -0.955
+   ],
+   "ru": "Двенадцатиперстная кишка",
+   "la": "Duodenum",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Duodenum"
+  },
+  "Jejunum": {
+   "key": "Jejunum",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.65,
+   "view": [
+    -0.016,
+    -0.318,
+    -0.948
+   ],
+   "ru": "Тощая кишка",
+   "la": "Jejunum",
+   "kind": "d",
+   "region": "o_digest",
+   "en": "Jejunum"
+  },
+  "Vermiform appendix": {
+   "key": "Vermiform appendix",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.567,
+   "view": [
+    -0.057,
+    -0.153,
+    -0.987
+   ],
+   "ru": "Червеобразный отросток",
+   "la": "Appendix vermiformis",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Vermiform appendix"
+  },
+  "Sigmoid colon": {
+   "key": "Sigmoid colon",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.583,
+   "view": [
+    -0.307,
+    -0.332,
+    -0.892
+   ],
+   "ru": "Сигмовидная ободочная кишка",
+   "la": "Colon sigmoideum",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Sigmoid colon"
+  },
+  "Ascending colon": {
+   "key": "Ascending colon",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.35,
+   "view": [
+    -0.443,
+    -0.068,
+    -0.894
+   ],
+   "ru": "Восходящая ободочная кишка",
+   "la": "Colon ascendens",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Ascending colon"
+  },
+  "Descending colon": {
+   "key": "Descending colon",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.533,
+   "view": [
+    0.219,
+    -0.344,
+    -0.913
+   ],
+   "ru": "Нисходящая ободочная кишка",
+   "la": "Colon descendens",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Descending colon"
+  },
+  "Transverse colon": {
+   "key": "Transverse colon",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.283,
+   "view": [
+    -0.763,
+    -0.133,
+    -0.633
+   ],
+   "ru": "Поперечная ободочная кишка",
+   "la": "Colon transversum",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Transverse colon"
+  },
+  "Liver": {
+   "key": "Liver",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.633,
+   "view": [
+    -0.614,
+    -0.79,
+    0.006
+   ],
+   "ru": "Печень",
+   "la": "Hepar",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Liver"
+  },
+  "Gallbladder": {
+   "key": "Gallbladder",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.533,
+   "view": [
+    0.397,
+    -0.822,
+    0.408
+   ],
+   "ru": "Жёлчный пузырь",
+   "la": "Vesica biliaris (fellea)",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Gallbladder"
+  },
+  "Bile duct": {
+   "key": "Bile duct",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.167,
+   "view": [
+    0.249,
+    -0.156,
+    -0.956
+   ],
+   "ru": "Общий жёлчный проток",
+   "la": "Ductus choledochus (biliaris)",
+   "kind": "d",
+   "region": "o_digest",
+   "en": "Bile duct"
+  },
+  "Pancreatic duct": {
+   "key": "Pancreatic duct",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Проток поджелудочной железы",
+   "la": "Ductus pancreaticus",
+   "kind": "d",
+   "region": "o_digest",
+   "en": "Pancreatic duct"
+  },
+  "Accessory pancreatic duct": {
+   "key": "Accessory pancreatic duct",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Добавочный проток поджелудочной железы",
+   "la": "Ductus pancreaticus accessorius",
+   "kind": "d",
+   "region": "o_digest",
+   "en": "Accessory pancreatic duct"
+  },
+  "Pancreas": {
+   "key": "Pancreas",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.633,
+   "view": [
+    0.016,
+    -0.288,
+    -0.958
+   ],
+   "ru": "Поджелудочная железа",
+   "la": "Pancreas",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Pancreas"
+  },
+  "Epiglottis": {
+   "key": "Epiglottis",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.017,
+   "view": [
+    -0.726,
+    -0.396,
+    0.562
+   ],
+   "ru": "Надгортанник",
+   "la": "Epiglottis",
+   "kind": "o",
+   "region": "o_resp",
+   "en": "Epiglottis"
+  },
+  "Trachea": {
+   "key": "Trachea",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.917,
+   "view": [
+    0.173,
+    0.389,
+    0.905
+   ],
+   "ru": "Трахея",
+   "la": "Trachea",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Trachea"
+  },
+  "Superior segmental bronchus of right lung (BVI)": {
+   "key": "Superior segmental bronchus of right lung (BVI)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхний сегментарный бронх правого лёгкого (BVI)",
+   "la": "Bronchus segmentalis superior pulmonis dextri (BVI)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Superior segmental bronchus of right lung (BVI"
+  },
+  "Lateral segmental bronchus of right lung (BIV)": {
+   "key": "Lateral segmental bronchus of right lung (BIV)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Латеральный сегментарный бронх правого лёгкого (BIV)",
+   "la": "Bronchus segmentalis lateralis pulmonis dextri (BIV)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Lateral segmental bronchus of right lung (BIV"
+  },
+  "Right inferior lobar bronchus": {
+   "key": "Right inferior lobar bronchus",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Правый нижний долевой бронх",
+   "la": "Bronchus lobaris inferior dexter",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Right inferior lobar bronchus"
+  },
+  "Posterior basal segmental bronchus of right lung (BX)": {
+   "key": "Posterior basal segmental bronchus of right lung (BX)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Задний базальный сегментарный бронх правого лёгкого (BX)",
+   "la": "Bronchus segmentalis basalis posterior pulmonis dextri (BX)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Posterior basal segmental bronchus of right lung (BX"
+  },
+  "Medial basal segmental bronchus of right lung (BVII)": {
+   "key": "Medial basal segmental bronchus of right lung (BVII)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Медиальный базальный сегментарный бронх правого лёгкого (BVII)",
+   "la": "Bronchus segmentalis basalis medialis pulmonis dextri (BVII)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Medial basal segmental bronchus of right lung (BVII"
+  },
+  "Lateral basal segmental bronchus of right lung (BIX)": {
+   "key": "Lateral basal segmental bronchus of right lung (BIX)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Латеральный базальный сегментарный бронх правого лёгкого (BIX)",
+   "la": "Bronchus segmentalis basalis lateralis pulmonis dextri (BIX)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Lateral basal segmental bronchus of right lung (BIX"
+  },
+  "Anterior basal segmental bronchus of right lung (BVIII)": {
+   "key": "Anterior basal segmental bronchus of right lung (BVIII)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Передний базальный сегментарный бронх правого лёгкого (BVIII)",
+   "la": "Bronchus segmentalis basalis anterior pulmonis dextri (BVIII)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Anterior basal segmental bronchus of right lung (BVIII"
+  },
+  "Left superior lobar bronchus": {
+   "key": "Left superior lobar bronchus",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Левый верхний долевой бронх",
+   "la": "Bronchus lobaris superior sinister",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Left superior lobar bronchus"
+  },
+  "Apicoposterior segmental bronchus of left lung (BI+BII)": {
+   "key": "Apicoposterior segmental bronchus of left lung (BI+BII)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхушечно-задний сегментарный бронх левого лёгкого (BI+BII)",
+   "la": "Bronchus segmentalis apicoposterior pulmonis sinistri (BI+BII)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Apicoposterior segmental bronchus of left lung (BI+BII"
+  },
+  "Anterior segmental bronchus of left lung (BIII)": {
+   "key": "Anterior segmental bronchus of left lung (BIII)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Передний сегментарный бронх левого лёгкого (BIII)",
+   "la": "Bronchus segmentalis anterior pulmonis sinistri (BIII)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Anterior segmental bronchus of left lung (BIII"
+  },
+  "Superior lingular segmental bronchus of left lung (BIV)": {
+   "key": "Superior lingular segmental bronchus of left lung (BIV)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхний язычковый сегментарный бронх левого лёгкого (BIV)",
+   "la": "Bronchus segmentalis lingularis superior pulmonis sinistri (BIV)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Superior lingular segmental bronchus of left lung (BIV"
+  },
+  "Inferior lingular segmental bronchus of left lung (BV)": {
+   "key": "Inferior lingular segmental bronchus of left lung (BV)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Нижний язычковый сегментарный бронх левого лёгкого (BV)",
+   "la": "Bronchus segmentalis lingularis inferior pulmonis sinistri (BV)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Inferior lingular segmental bronchus of left lung (BV"
+  },
+  "Superior segmental bronchus of left lung (BVI)": {
+   "key": "Superior segmental bronchus of left lung (BVI)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхний сегментарный бронх левого лёгкого (BVI)",
+   "la": "Bronchus segmentalis superior pulmonis sinistri (BVI)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Superior segmental bronchus of left lung (BVI"
+  },
+  "Medial basal segmental bronchus of left lung (BVII)": {
+   "key": "Medial basal segmental bronchus of left lung (BVII)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Медиальный базальный сегментарный бронх левого лёгкого (BVII)",
+   "la": "Bronchus segmentalis basalis medialis pulmonis sinistri (BVII)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Medial basal segmental bronchus of left lung (BVII"
+  },
+  "Anterior basal segmental bronchus of left lung (BVIII)": {
+   "key": "Anterior basal segmental bronchus of left lung (BVIII)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Передний базальный сегментарный бронх левого лёгкого (BVIII)",
+   "la": "Bronchus segmentalis basalis anterior pulmonis sinistri (BVIII)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Anterior basal segmental bronchus of left lung (BVIII"
+  },
+  "Left inferior lobar bronchus": {
+   "key": "Left inferior lobar bronchus",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.033,
+   "view": [
+    -0.314,
+    0.113,
+    0.943
+   ],
+   "ru": "Левый нижний долевой бронх",
+   "la": "Bronchus lobaris inferior sinister",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Left inferior lobar bronchus"
+  },
+  "Lateral basal segmental bronchus of left lung (BIX)": {
+   "key": "Lateral basal segmental bronchus of left lung (BIX)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Латеральный базальный сегментарный бронх левого лёгкого (BIX)",
+   "la": "Bronchus segmentalis basalis lateralis pulmonis sinistri (BIX)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Lateral basal segmental bronchus of left lung (BIX"
+  },
+  "Left main bronchus": {
+   "key": "Left main bronchus",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.583,
+   "view": [
+    -0.835,
+    0.309,
+    0.456
+   ],
+   "ru": "Левый главный бронх",
+   "la": "Bronchus principalis sinister",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Left main bronchus"
+  },
+  "Anterior segmental bronchus of right lung (BIII)": {
+   "key": "Anterior segmental bronchus of right lung (BIII)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.033,
+   "view": [
+    0.651,
+    -0.156,
+    0.743
+   ],
+   "ru": "Передний сегментарный бронх правого лёгкого (BIII)",
+   "la": "Bronchus segmentalis anterior pulmonis dextri (BIII)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Anterior segmental bronchus of right lung (BIII"
+  },
+  "Apical segmental bronchus of right lung (BI)": {
+   "key": "Apical segmental bronchus of right lung (BI)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхушечный сегментарный бронх правого лёгкого (BI)",
+   "la": "Bronchus segmentalis apicalis pulmonis dextri (BI)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Apical segmental bronchus of right lung (BI"
+  },
+  "Posterior segmental bronchus of right lung (BII)": {
+   "key": "Posterior segmental bronchus of right lung (BII)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.017,
+   "view": [
+    -0.442,
+    0.135,
+    -0.887
+   ],
+   "ru": "Задний сегментарный бронх правого лёгкого (BII)",
+   "la": "Bronchus segmentalis posterior pulmonis dextri (BII)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Posterior segmental bronchus of right lung (BII"
+  },
+  "Right superior lobar bronchus": {
+   "key": "Right superior lobar bronchus",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.054,
+   "view": [
+    0.641,
+    0.301,
+    -0.706
+   ],
+   "ru": "Правый верхний долевой бронх",
+   "la": "Bronchus lobaris superior dexter",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Right superior lobar bronchus"
+  },
+  "Right main bronchus": {
+   "key": "Right main bronchus",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.5,
+   "view": [
+    0.506,
+    0.784,
+    -0.359
+   ],
+   "ru": "Правый главный бронх",
+   "la": "Bronchus principalis dexter",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Right main bronchus"
+  },
+  "Superior lobe of right lung": {
+   "key": "Superior lobe of right lung",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхняя доля правого лёгкого",
+   "la": "Lobus superior pulmonis dextri",
+   "kind": "o",
+   "region": "o_resp",
+   "en": "Superior lobe of right lung"
+  },
+  "Middle lobe of right lung": {
+   "key": "Middle lobe of right lung",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Средняя доля правого лёгкого",
+   "la": "Lobus medius pulmonis dextri",
+   "kind": "o",
+   "region": "o_resp",
+   "en": "Middle lobe of right lung"
+  },
+  "Inferior lobe of right lung": {
+   "key": "Inferior lobe of right lung",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.067,
+   "view": [
+    -0.618,
+    0.082,
+    0.782
+   ],
+   "ru": "Нижняя доля правого лёгкого",
+   "la": "Lobus inferior pulmonis dextri",
+   "kind": "o",
+   "region": "o_resp",
+   "en": "Inferior lobe of right lung"
+  },
+  "Superior lobe of left lung": {
+   "key": "Superior lobe of left lung",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхняя доля левого лёгкого",
+   "la": "Lobus superior pulmonis sinistri",
+   "kind": "o",
+   "region": "o_resp",
+   "en": "Superior lobe of left lung"
+  },
+  "Inferior lobe of left lung": {
+   "key": "Inferior lobe of left lung",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.1,
+   "view": [
+    0.47,
+    -0.564,
+    0.68
+   ],
+   "ru": "Нижняя доля левого лёгкого",
+   "la": "Lobus inferior pulmonis sinistri",
+   "kind": "o",
+   "region": "o_resp",
+   "en": "Inferior lobe of left lung"
+  },
+  "Kidney.l": {
+   "key": "Kidney",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.583,
+   "view": [
+    0.154,
+    -0.404,
+    -0.902
+   ],
+   "ru": "Почка",
+   "la": "Ren",
+   "kind": "o",
+   "region": "o_urinary",
+   "en": "Kidney"
+  },
+  "Kidney.r": {
+   "key": "Kidney",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.417,
+   "view": [
+    -0.236,
+    -0.334,
+    -0.912
+   ],
+   "ru": "Почка",
+   "la": "Ren",
+   "kind": "o",
+   "region": "o_urinary",
+   "en": "Kidney"
+  },
+  "Urinary bladder": {
+   "key": "Urinary bladder",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.5,
+   "view": [
+    -0.459,
+    -0.876,
+    0.146
+   ],
+   "ru": "Мочевой пузырь",
+   "la": "Vesica urinaria",
+   "kind": "o",
+   "region": "o_urinary",
+   "en": "Urinary bladder"
+  },
+  "Urethra": {
+   "key": "Urethra",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.933,
+   "view": [
+    0.4,
+    -0.727,
+    0.558
+   ],
+   "ru": "Мочеиспускательный канал",
+   "la": "Urethra",
+   "kind": "d",
+   "region": "o_urinary",
+   "en": "Urethra"
+  },
+  "Renal pelvis.l": {
+   "key": "Renal pelvis",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.067,
+   "view": [
+    -0.586,
+    -0.124,
+    -0.8
+   ],
+   "ru": "Почечная лоханка",
+   "la": "Pelvis renalis",
+   "kind": "o",
+   "region": "o_urinary",
+   "en": "Renal pelvis"
+  },
+  "Renal pelvis.r": {
+   "key": "Renal pelvis",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.033,
+   "view": [
+    0.215,
+    -0.04,
+    -0.976
+   ],
+   "ru": "Почечная лоханка",
+   "la": "Pelvis renalis",
+   "kind": "o",
+   "region": "o_urinary",
+   "en": "Renal pelvis"
+  },
+  "Ureter.l": {
+   "key": "Ureter",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.767,
+   "view": [
+    0.092,
+    -0.251,
+    -0.964
+   ],
+   "ru": "Мочеточник",
+   "la": "Ureter",
+   "kind": "d",
+   "region": "o_urinary",
+   "en": "Ureter"
+  },
+  "Ureter.r": {
+   "key": "Ureter",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.683,
+   "view": [
+    -0.476,
+    -0.271,
+    -0.837
+   ],
+   "ru": "Мочеточник",
+   "la": "Ureter",
+   "kind": "d",
+   "region": "o_urinary",
+   "en": "Ureter"
+  },
+  "Mesocolon": {
+   "key": "Mesocolon",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.317,
+   "view": [
+    -0.125,
+    -0.988,
+    0.088
+   ],
+   "ru": "Брыжейка ободочной кишки",
+   "la": "Mesocolon",
+   "kind": "p",
+   "region": "o_digest",
+   "en": "Mesocolon"
+  },
+  "Meso-appendix": {
+   "key": "Meso-appendix",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.533,
+   "view": [
+    0.305,
+    0.283,
+    -0.909
+   ],
+   "ru": "Брыжейка червеобразного отростка",
+   "la": "Mesoappendix",
+   "kind": "p",
+   "region": "o_digest",
+   "en": "Meso-appendix"
+  },
+  "Greater omentum": {
+   "key": "Greater omentum",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.683,
+   "view": [
+    0.337,
+    -0.198,
+    0.92
+   ],
+   "ru": "Большой сальник",
+   "la": "Omentum majus",
+   "kind": "p",
+   "region": "o_digest",
+   "en": "Greater omentum"
+  },
+  "Lesser omentum": {
+   "key": "Lesser omentum",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.617,
+   "view": [
+    -0.132,
+    -0.405,
+    -0.905
+   ],
+   "ru": "Малый сальник",
+   "la": "Omentum minus",
+   "kind": "p",
+   "region": "o_digest",
+   "en": "Lesser omentum"
+  },
+  "Adenohypophysis": {
+   "key": "Adenohypophysis",
+   "side": null,
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.183,
+    0.672,
+    0.717
+   ],
+   "ru": "Аденогипофиз (передняя доля гипофиза)",
+   "la": "Adenohypophysis (lobus anterior)",
+   "kind": "o",
+   "region": "o_endo",
+   "en": "Adenohypophysis"
+  },
+  "Neurohypophysis": {
+   "key": "Neurohypophysis",
+   "side": null,
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.003,
+    0.116,
+    -0.993
+   ],
+   "ru": "Нейрогипофиз (задняя доля гипофиза)",
+   "la": "Neurohypophysis (lobus posterior)",
+   "kind": "o",
+   "region": "o_endo",
+   "en": "Neurohypophysis"
+  },
+  "Thyroid gland": {
+   "key": "Thyroid gland",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.933,
+   "view": [
+    -0.344,
+    0.637,
+    0.69
+   ],
+   "ru": "Щитовидная железа",
+   "la": "Glandula thyroidea",
+   "kind": "o",
+   "region": "o_endo",
+   "en": "Thyroid gland"
+  },
+  "Inferior parathyroid gland.r": {
+   "key": "Inferior parathyroid gland",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.817,
+   "view": [
+    -0.224,
+    -0.106,
+    -0.969
+   ],
+   "ru": "Нижняя паращитовидная железа",
+   "la": "Glandula parathyroidea inferior",
+   "kind": "o",
+   "region": "o_endo",
+   "en": "Inferior parathyroid gland"
+  },
+  "Superior parathyroid gland.r": {
+   "key": "Superior parathyroid gland",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.867,
+   "view": [
+    -0.092,
+    0.558,
+    -0.825
+   ],
+   "ru": "Верхняя паращитовидная железа",
+   "la": "Glandula parathyroidea superior",
+   "kind": "o",
+   "region": "o_endo",
+   "en": "Superior parathyroid gland"
+  },
+  "Inferior parathyroid gland.l": {
+   "key": "Inferior parathyroid gland",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.817,
+   "view": [
+    0.264,
+    0.068,
+    -0.962
+   ],
+   "ru": "Нижняя паращитовидная железа",
+   "la": "Glandula parathyroidea inferior",
+   "kind": "o",
+   "region": "o_endo",
+   "en": "Inferior parathyroid gland"
+  },
+  "Superior parathyroid gland.l": {
+   "key": "Superior parathyroid gland",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.867,
+   "view": [
+    0.051,
+    0.485,
+    -0.873
+   ],
+   "ru": "Верхняя паращитовидная железа",
+   "la": "Glandula parathyroidea superior",
+   "kind": "o",
+   "region": "o_endo",
+   "en": "Superior parathyroid gland"
+  },
+  "Suprarenal gland.l": {
+   "key": "Suprarenal gland",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.367,
+   "view": [
+    -0.409,
+    -0.396,
+    -0.822
+   ],
+   "ru": "Надпочечник",
+   "la": "Glandula suprarenalis",
+   "kind": "o",
+   "region": "o_endo",
+   "en": "Suprarenal gland"
+  },
+  "Suprarenal gland.r": {
+   "key": "Suprarenal gland",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.267,
+   "view": [
+    0.409,
+    -0.216,
+    -0.886
+   ],
+   "ru": "Надпочечник",
+   "la": "Glandula suprarenalis",
+   "kind": "o",
+   "region": "o_endo",
+   "en": "Suprarenal gland"
+  },
+  "Pineal gland": {
+   "key": "Pineal gland",
+   "side": null,
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.258,
+    0.823,
+    -0.507
+   ],
+   "ru": "Шишковидная железа (эпифиз)",
+   "la": "Glandula pinealis",
+   "kind": "o",
+   "region": "o_endo",
+   "en": "Pineal gland"
+  },
+  "Middle lobar bronchus.r": {
+   "key": "Middle lobar bronchus",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Средний долевой бронх правого лёгкого",
+   "la": "Bronchus lobaris medius",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Middle lobar bronchus"
+  },
+  "Intermediate bronchus.r": {
+   "key": "Intermediate bronchus",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.375,
+   "view": [
+    0.535,
+    0.307,
+    -0.787
+   ],
+   "ru": "Промежуточный бронх",
+   "la": "Bronchus intermedius",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Intermediate bronchus"
+  },
+  "Medial segmental bronchus of right lung (BV)": {
+   "key": "Medial segmental bronchus of right lung (BV)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Медиальный сегментарный бронх правого лёгкого (BV)",
+   "la": "Bronchus segmentalis medialis pulmonis dextri (BV)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Medial segmental bronchus of right lung (BV"
+  },
+  "Posterior basal segmental bronchus of left lung (BX)": {
+   "key": "Posterior basal segmental bronchus of left lung (BX)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Задний базальный сегментарный бронх левого лёгкого (BX)",
+   "la": "Bronchus segmentalis basalis posterior pulmonis sinistri (BX)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Posterior basal segmental bronchus of left lung (BX"
+  },
+  "(Anteromedial basal segmental bronchus of left lung)": {
+   "key": "(Anteromedial basal segmental bronchus of left lung)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Передне-медиальный базальный сегментарный бронх левого лёгкого (BVII+BVIII)",
+   "la": "Bronchus segmentalis basalis anteromedialis pulmonis sinistri (BVII+BVIII)",
+   "kind": "d",
+   "region": "o_resp",
+   "en": "Anteromedial basal segmental bronchus of left lung"
+  },
+  "Pleura": {
+   "key": "Pleura",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.25,
+   "view": [
+    -0.651,
+    0.603,
+    0.461
+   ],
+   "ru": "Плевра",
+   "la": "Pleura",
+   "kind": "p",
+   "region": "o_resp",
+   "en": "Pleura"
+  },
+  "Oropharynx": {
+   "key": "Oropharynx",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.65,
+   "view": [
+    0.432,
+    0.106,
+    -0.896
+   ],
+   "ru": "Ротовая часть глотки",
+   "la": "Pars oralis pharyngis",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Oropharynx"
+  },
+  "Nasopharynx": {
+   "key": "Nasopharynx",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.567,
+   "view": [
+    -0.14,
+    0.814,
+    -0.563
+   ],
+   "ru": "Носовая часть глотки",
+   "la": "Pars nasalis pharyngis",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Nasopharynx"
+  },
+  "Mucosa of nasal cavity": {
+   "key": "Mucosa of nasal cavity",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.633,
+   "view": [
+    -0.403,
+    0.377,
+    0.834
+   ],
+   "ru": "Слизистая оболочка полости носа",
+   "la": "Tunica mucosa nasi",
+   "kind": "o",
+   "region": "o_resp",
+   "en": "Mucosa of nasal cavity"
+  },
+  "Laryngopharynx": {
+   "key": "Laryngopharynx",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.467,
+   "view": [
+    -0.015,
+    0.35,
+    -0.937
+   ],
+   "ru": "Гортанная часть глотки",
+   "la": "Pars laryngea pharyngis",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Laryngopharynx"
+  },
+  "Soft palate": {
+   "key": "Soft palate",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.517,
+   "view": [
+    0.487,
+    0.8,
+    0.349
+   ],
+   "ru": "Мягкое нёбо",
+   "la": "Palatum molle",
+   "kind": "o",
+   "region": "o_digest",
+   "en": "Soft palate"
+  },
+  "Pretracheal nodes.r": {
+   "key": "Pretracheal nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.344,
+    0.247,
+    0.906
+   ],
+   "ru": "Предтрахеальные лимфатические узлы",
+   "la": "Nodi lymphoidei pretracheales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Pretracheal nodes"
+  },
+  "Thyroid nodes.r": {
+   "key": "Thyroid nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.967,
+   "view": [
+    -0.796,
+    0.233,
+    0.559
+   ],
+   "ru": "Щитовидные лимфатические узлы",
+   "la": "Nodi lymphoidei thyroidei",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Thyroid nodes"
+  },
+  "Anterior inferior jugular nodes.r": {
+   "key": "Anterior inferior jugular nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.772,
+    0.491,
+    0.403
+   ],
+   "ru": "Передние нижние яремные лимфатические узлы",
+   "la": "Nodi lymphoidei jugulares anteriores inferiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Anterior inferior jugular nodes"
+  },
+  "Supraclavicular nodes.r": {
+   "key": "Supraclavicular nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.45,
+    0.468,
+    0.761
+   ],
+   "ru": "Надключичные лимфатические узлы",
+   "la": "Nodi lymphoidei supraclaviculares",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Supraclavicular nodes"
+  },
+  "Paratracheal cervical nodes": {
+   "key": "Paratracheal cervical nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.85,
+   "view": [
+    0.417,
+    0.774,
+    0.477
+   ],
+   "ru": "Паратрахеальные шейные лимфатические узлы",
+   "la": "Nodi lymphoidei paratracheales colli",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Paratracheal cervical nodes"
+  },
+  "Retropharyngeal nodes.r": {
+   "key": "Retropharyngeal nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.7,
+   "view": [
+    -0.524,
+    -0.039,
+    -0.851
+   ],
+   "ru": "Заглоточные лимфатические узлы",
+   "la": "Nodi lymphoidei retropharyngeales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Retropharyngeal nodes"
+  },
+  "Superficial lateral cervical nodes.r": {
+   "key": "Superficial lateral cervical nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.904,
+    0.402,
+    0.145
+   ],
+   "ru": "Поверхностные латеральные шейные лимфатические узлы",
+   "la": "Nodi lymphoidei cervicales laterales superficiales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superficial lateral cervical nodes"
+  },
+  "Jugulodigastric node.r": {
+   "key": "Jugulodigastric node",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.434,
+    0.229,
+    -0.872
+   ],
+   "ru": "Яремно-двубрюшный лимфатический узел",
+   "la": "Nodus lymphoideus jugulodigastricus",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Jugulodigastric node"
+  },
+  "Lateral superior jugular node.r": {
+   "key": "Lateral superior jugular node",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.808,
+    -0.096,
+    -0.582
+   ],
+   "ru": "Латеральный верхний яремный лимфатический узел",
+   "la": "Nodus lymphoideus jugularis lateralis superior",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral superior jugular node"
+  },
+  "Inferior deep lateral cervical nodes.r": {
+   "key": "Inferior deep lateral cervical nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.393,
+    0.627,
+    0.672
+   ],
+   "ru": "Нижние глубокие латеральные шейные лимфатические узлы",
+   "la": "Nodi lymphoidei cervicales laterales profundi inferiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Inferior deep lateral cervical nodes"
+  },
+  "Posterior axillary nodes.r": {
+   "key": "Posterior axillary nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.794,
+    0.592,
+    -0.138
+   ],
+   "ru": "Задние подмышечные (подлопаточные) лимфатические узлы",
+   "la": "Nodi lymphoidei axillares posteriores (subscapulares)",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Posterior axillary nodes"
+  },
+  "Brachial nodes.r": {
+   "key": "Brachial nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.537,
+    0.794,
+    0.286
+   ],
+   "ru": "Плечевые лимфатические узлы",
+   "la": "Nodi lymphoidei brachiales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Brachial nodes"
+  },
+  "Inferior diaphragmatic nodes": {
+   "key": "Inferior diaphragmatic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.583,
+   "view": [
+    -0.048,
+    -0.372,
+    -0.927
+   ],
+   "ru": "Нижние диафрагмальные лимфатические узлы",
+   "la": "Nodi lymphoidei phrenici inferiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Inferior diaphragmatic nodes"
+  },
+  "Anterior axillary nodes.r": {
+   "key": "Anterior axillary nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.804,
+    0.284,
+    0.523
+   ],
+   "ru": "Передние подмышечные (грудные) лимфатические узлы",
+   "la": "Nodi lymphoidei axillares anteriores (pectorales)",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Anterior axillary nodes"
+  },
+  "Precaval nodes": {
+   "key": "Precaval nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.433,
+   "view": [
+    0.104,
+    -0.161,
+    -0.982
+   ],
+   "ru": "Предкавальные лимфатические узлы",
+   "la": "Nodi lymphoidei precavales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Precaval nodes"
+  },
+  "Lateral caval nodes": {
+   "key": "Lateral caval nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.367,
+   "view": [
+    0.094,
+    -0.117,
+    -0.989
+   ],
+   "ru": "Латеральные кавальные лимфатические узлы",
+   "la": "Nodi lymphoidei cavales laterales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral caval nodes"
+  },
+  "Retrocaval nodes": {
+   "key": "Retrocaval nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.883,
+   "view": [
+    0.04,
+    -0.305,
+    -0.952
+   ],
+   "ru": "Посткавальные лимфатические узлы",
+   "la": "Nodi lymphoidei retrocavales (postcavales)",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Retrocaval nodes"
+  },
+  "Occipital nodes.l": {
+   "key": "Occipital nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.344,
+    0.397,
+    -0.851
+   ],
+   "ru": "Затылочные лимфатические узлы",
+   "la": "Nodi lymphoidei occipitales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Occipital nodes"
+  },
+  "Nasolabial node.l": {
+   "key": "Nasolabial node",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.864,
+    0.381,
+    0.331
+   ],
+   "ru": "Носогубный лимфатический узел",
+   "la": "Nodus lymphoideus nasolabialis",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Nasolabial node"
+  },
+  "Bucinator node.l": {
+   "key": "Bucinator node",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.683,
+   "view": [
+    0.782,
+    0.156,
+    0.604
+   ],
+   "ru": "Щёчный лимфатический узел",
+   "la": "Nodus lymphoideus buccinatorius",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Bucinator node"
+  },
+  "Mandibular node.l": {
+   "key": "Mandibular node",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.506,
+    -0.132,
+    0.852
+   ],
+   "ru": "Нижнечелюстной лимфатический узел",
+   "la": "Nodus lymphoideus mandibularis",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Mandibular node"
+  },
+  "Submental nodes.l": {
+   "key": "Submental nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.574,
+    -0.19,
+    0.796
+   ],
+   "ru": "Подподбородочные лимфатические узлы",
+   "la": "Nodi lymphoidei submentales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Submental nodes"
+  },
+  "Mastoid nodes.l": {
+   "key": "Mastoid nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.732,
+    0.156,
+    -0.663
+   ],
+   "ru": "Сосцевидные лимфатические узлы",
+   "la": "Nodi lymphoidei mastoidei",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Mastoid nodes"
+  },
+  "Palatine tonsil.l": {
+   "key": "Palatine tonsil",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.61,
+    0.744,
+    -0.272
+   ],
+   "ru": "Нёбная миндалина",
+   "la": "Tonsilla palatina",
+   "kind": "o",
+   "region": "o_lymph",
+   "en": "Palatine tonsil"
+  },
+  "Pretracheal nodes.l": {
+   "key": "Pretracheal nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.427,
+    0.181,
+    0.886
+   ],
+   "ru": "Предтрахеальные лимфатические узлы",
+   "la": "Nodi lymphoidei pretracheales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Pretracheal nodes"
+  },
+  "Thyroid nodes.l": {
+   "key": "Thyroid nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.983,
+   "view": [
+    0.696,
+    0.215,
+    0.685
+   ],
+   "ru": "Щитовидные лимфатические узлы",
+   "la": "Nodi lymphoidei thyroidei",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Thyroid nodes"
+  },
+  "Anterior inferior jugular nodes.l": {
+   "key": "Anterior inferior jugular nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.748,
+    -0.037,
+    0.662
+   ],
+   "ru": "Передние нижние яремные лимфатические узлы",
+   "la": "Nodi lymphoidei jugulares anteriores inferiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Anterior inferior jugular nodes"
+  },
+  "Supraclavicular nodes.l": {
+   "key": "Supraclavicular nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.416,
+    0.467,
+    0.78
+   ],
+   "ru": "Надключичные лимфатические узлы",
+   "la": "Nodi lymphoidei supraclaviculares",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Supraclavicular nodes"
+  },
+  "Retropharyngeal nodes.l": {
+   "key": "Retropharyngeal nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.733,
+   "view": [
+    0.371,
+    0.022,
+    -0.928
+   ],
+   "ru": "Заглоточные лимфатические узлы",
+   "la": "Nodi lymphoidei retropharyngeales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Retropharyngeal nodes"
+  },
+  "Superficial lateral cervical nodes.l": {
+   "key": "Superficial lateral cervical nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.649,
+    0.488,
+    -0.584
+   ],
+   "ru": "Поверхностные латеральные шейные лимфатические узлы",
+   "la": "Nodi lymphoidei cervicales laterales superficiales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superficial lateral cervical nodes"
+  },
+  "Superficial anterior cervical nodes": {
+   "key": "Superficial anterior cervical nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.066,
+    0.248,
+    0.967
+   ],
+   "ru": "Поверхностные передние шейные лимфатические узлы",
+   "la": "Nodi lymphoidei cervicales anteriores superficiales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superficial anterior cervical nodes"
+  },
+  "Jugulodigastric node.l": {
+   "key": "Jugulodigastric node",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.45,
+    -0.187,
+    -0.873
+   ],
+   "ru": "Яремно-двубрюшный лимфатический узел",
+   "la": "Nodus lymphoideus jugulodigastricus",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Jugulodigastric node"
+  },
+  "Lateral superior jugular node.l": {
+   "key": "Lateral superior jugular node",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.738,
+    0.056,
+    -0.672
+   ],
+   "ru": "Латеральный верхний яремный лимфатический узел",
+   "la": "Nodus lymphoideus jugularis lateralis superior",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral superior jugular node"
+  },
+  "Inferior deep lateral cervical nodes.l": {
+   "key": "Inferior deep lateral cervical nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.317,
+   "view": [
+    0.445,
+    0.658,
+    0.608
+   ],
+   "ru": "Нижние глубокие латеральные шейные лимфатические узлы",
+   "la": "Nodi lymphoidei cervicales laterales profundi inferiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Inferior deep lateral cervical nodes"
+  },
+  "Posterior axillary nodes.l": {
+   "key": "Posterior axillary nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.686,
+    0.725,
+    -0.066
+   ],
+   "ru": "Задние подмышечные (подлопаточные) лимфатические узлы",
+   "la": "Nodi lymphoidei axillares posteriores (subscapulares)",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Posterior axillary nodes"
+  },
+  "Brachial nodes.l": {
+   "key": "Brachial nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.958,
+    0.085,
+    0.272
+   ],
+   "ru": "Плечевые лимфатические узлы",
+   "la": "Nodi lymphoidei brachiales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Brachial nodes"
+  },
+  "Interpectoral nodes.l": {
+   "key": "Interpectoral nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.853,
+    0.147,
+    0.5
+   ],
+   "ru": "Межгрудные лимфатические узлы",
+   "la": "Nodi lymphoidei interpectorales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Interpectoral nodes"
+  },
+  "Infraclavicular nodes.l": {
+   "key": "Infraclavicular nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.861,
+    0.506,
+    0.038
+   ],
+   "ru": "Подключичные (дельтовидно-грудные) лимфатические узлы",
+   "la": "Nodi lymphoidei infraclaviculares (deltopectorales)",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Infraclavicular nodes"
+  },
+  "Cubital nodes.l": {
+   "key": "Cubital nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.74,
+    -0.652,
+    -0.165
+   ],
+   "ru": "Локтевые лимфатические узлы",
+   "la": "Nodi lymphoidei cubitales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Cubital nodes"
+  },
+  "Supratrochlear nodes.l": {
+   "key": "Supratrochlear nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.868,
+    -0.393,
+    -0.303
+   ],
+   "ru": "Надблоковые лимфатические узлы",
+   "la": "Nodi lymphoidei supratrochleares",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Supratrochlear nodes"
+  },
+  "Anterior axillary nodes.l": {
+   "key": "Anterior axillary nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.801,
+    0.289,
+    0.524
+   ],
+   "ru": "Передние подмышечные (грудные) лимфатические узлы",
+   "la": "Nodi lymphoidei axillares anteriores (pectorales)",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Anterior axillary nodes"
+  },
+  "Intermediate lumbar nodes": {
+   "key": "Intermediate lumbar nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.767,
+   "view": [
+    0.014,
+    -0.161,
+    -0.987
+   ],
+   "ru": "Промежуточные поясничные лимфатические узлы",
+   "la": "Nodi lymphoidei lumbales intermedii",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Intermediate lumbar nodes"
+  },
+  "Pre-aortic nodes": {
+   "key": "Pre-aortic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.367,
+   "view": [
+    0.081,
+    -0.184,
+    -0.98
+   ],
+   "ru": "Предаортальные лимфатические узлы",
+   "la": "Nodi lymphoidei preaortici",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Pre-aortic nodes"
+  },
+  "Lateral aortic nodes": {
+   "key": "Lateral aortic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.383,
+   "view": [
+    0.204,
+    -0.229,
+    -0.952
+   ],
+   "ru": "Латеральные аортальные лимфатические узлы",
+   "la": "Nodi lymphoidei aortici laterales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral aortic nodes"
+  },
+  "Retro-aortic nodes": {
+   "key": "Retro-aortic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.883,
+   "view": [
+    -0.116,
+    -0.192,
+    -0.975
+   ],
+   "ru": "Постаортальные лимфатические узлы",
+   "la": "Nodi lymphoidei retroaortici (postaortici)",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Retro-aortic nodes"
+  },
+  "Inferior epigastric nodes.l": {
+   "key": "Inferior epigastric nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.207,
+    -0.664,
+    0.719
+   ],
+   "ru": "Нижние надчревные лимфатические узлы",
+   "la": "Nodi lymphoidei epigastrici inferiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Inferior epigastric nodes"
+  },
+  "Coeliac nodes": {
+   "key": "Coeliac nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.533,
+   "view": [
+    -0.17,
+    -0.272,
+    -0.947
+   ],
+   "ru": "Чревные лимфатические узлы",
+   "la": "Nodi lymphoidei coeliaci",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Coeliac nodes"
+  },
+  "Right gastric nodes": {
+   "key": "Right gastric nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.4,
+   "view": [
+    0.259,
+    -0.69,
+    0.676
+   ],
+   "ru": "Правые желудочные лимфатические узлы",
+   "la": "Nodi lymphoidei gastrici dextri",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Right gastric nodes"
+  },
+  "Right gastro-omental nodes": {
+   "key": "Right gastro-omental nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.15,
+   "view": [
+    -0.325,
+    -0.602,
+    0.729
+   ],
+   "ru": "Правые желудочно-сальниковые лимфатические узлы",
+   "la": "Nodi lymphoidei gastroomentales dextri",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Right gastro-omental nodes"
+  },
+  "(Suprapyloric node)": {
+   "key": "(Suprapyloric node)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.433,
+   "view": [
+    0.097,
+    0.409,
+    -0.908
+   ],
+   "ru": "Надпривратниковый лимфатический узел",
+   "la": "Nodus lymphoideus suprapyloricus",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Suprapyloric node"
+  },
+  "(Subpyloric nodes)": {
+   "key": "(Subpyloric nodes)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.3,
+   "view": [
+    0.926,
+    0.359,
+    0.114
+   ],
+   "ru": "Подпривратниковые лимфатические узлы",
+   "la": "Nodi lymphoidei subpylorici",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Subpyloric nodes"
+  },
+  "(Retropyloric nodes)": {
+   "key": "(Retropyloric nodes)",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.583,
+   "view": [
+    0.461,
+    0.346,
+    -0.817
+   ],
+   "ru": "Позадипривратниковые лимфатические узлы",
+   "la": "Nodi lymphoidei retropylorici",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Retropyloric nodes"
+  },
+  "Superior pancreatic nodes": {
+   "key": "Superior pancreatic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.483,
+   "view": [
+    -0.25,
+    0.094,
+    -0.964
+   ],
+   "ru": "Верхние поджелудочные лимфатические узлы",
+   "la": "Nodi lymphoidei pancreatici superiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superior pancreatic nodes"
+  },
+  "Inferior pancreatic nodes": {
+   "key": "Inferior pancreatic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.617,
+   "view": [
+    -0.182,
+    -0.412,
+    -0.893
+   ],
+   "ru": "Нижние поджелудочные лимфатические узлы",
+   "la": "Nodi lymphoidei pancreatici inferiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Inferior pancreatic nodes"
+  },
+  "Splenic nodes": {
+   "key": "Splenic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.317,
+   "view": [
+    -0.332,
+    -0.188,
+    0.924
+   ],
+   "ru": "Селезёночные лимфатические узлы",
+   "la": "Nodi lymphoidei splenici (lienales)",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Splenic nodes"
+  },
+  "Superior pancreaticoduodenal nodes": {
+   "key": "Superior pancreaticoduodenal nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхние поджелудочно-двенадцатиперстные лимфатические узлы",
+   "la": "Nodi lymphoidei pancreaticoduodenales superiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superior pancreaticoduodenal nodes"
+  },
+  "Cystic node": {
+   "key": "Cystic node",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.6,
+   "view": [
+    0.233,
+    -0.222,
+    -0.947
+   ],
+   "ru": "Пузырный лимфатический узел",
+   "la": "Nodus lymphoideus cysticus",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Cystic node"
+  },
+  "Paracolic superior mesenteric nodes": {
+   "key": "Paracolic superior mesenteric nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.45,
+   "view": [
+    -0.611,
+    -0.48,
+    -0.63
+   ],
+   "ru": "Околоободочные верхние брыжеечные лимфатические узлы",
+   "la": "Nodi lymphoidei mesenterici superiores paracolici",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Paracolic superior mesenteric nodes"
+  },
+  "Central superior mesenteric nodes": {
+   "key": "Central superior mesenteric nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.283,
+   "view": [
+    0.124,
+    -0.391,
+    -0.912
+   ],
+   "ru": "Центральные верхние брыжеечные лимфатические узлы",
+   "la": "Nodi lymphoidei mesenterici superiores centrales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Central superior mesenteric nodes"
+  },
+  "Ileocolic nodes": {
+   "key": "Ileocolic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.867,
+   "view": [
+    0.073,
+    -0.107,
+    -0.992
+   ],
+   "ru": "Подвздошно-ободочные лимфатические узлы",
+   "la": "Nodi lymphoidei ileocolici",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Ileocolic nodes"
+  },
+  "Left lobe of thymus": {
+   "key": "Left lobe of thymus",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.65,
+   "view": [
+    -0.472,
+    0.449,
+    0.759
+   ],
+   "ru": "Левая доля вилочковой железы",
+   "la": "Lobus sinister thymi",
+   "kind": "o",
+   "region": "o_lymph",
+   "en": "Left lobe of thymus"
+  },
+  "Right lobe of thymus": {
+   "key": "Right lobe of thymus",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.717,
+   "view": [
+    -0.144,
+    0.388,
+    0.91
+   ],
+   "ru": "Правая доля вилочковой железы",
+   "la": "Lobus dexter thymi",
+   "kind": "o",
+   "region": "o_lymph",
+   "en": "Right lobe of thymus"
+  },
+  "Spleen": {
+   "key": "Spleen",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.667,
+   "view": [
+    0.428,
+    -0.768,
+    -0.477
+   ],
+   "ru": "Селезёнка",
+   "la": "Splen (Lien)",
+   "kind": "o",
+   "region": "o_lymph",
+   "en": "Spleen"
+  },
+  "Precaecal nodes": {
+   "key": "Precaecal nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.617,
+   "view": [
+    -0.814,
+    -0.519,
+    0.261
+   ],
+   "ru": "Предслепокишечные лимфатические узлы",
+   "la": "Nodi lymphoidei precaecales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Precaecal nodes"
+  },
+  "Retrocaecal nodes": {
+   "key": "Retrocaecal nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.867,
+   "view": [
+    0.2,
+    -0.021,
+    -0.98
+   ],
+   "ru": "Позадислепокишечные лимфатические узлы",
+   "la": "Nodi lymphoidei retrocaecales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Retrocaecal nodes"
+  },
+  "Appendicular nodes": {
+   "key": "Appendicular nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.6,
+   "view": [
+    0.184,
+    0.111,
+    -0.977
+   ],
+   "ru": "Аппендикулярные лимфатические узлы",
+   "la": "Nodi lymphoidei appendiculares",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Appendicular nodes"
+  },
+  "Juxta-intestinal mesenteric nodes": {
+   "key": "Juxta-intestinal mesenteric nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.65,
+   "view": [
+    -0.009,
+    -0.237,
+    -0.971
+   ],
+   "ru": "Околокишечные брыжеечные лимфатические узлы",
+   "la": "Nodi lymphoidei juxtaintestinales mesenterici",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Juxta-intestinal mesenteric nodes"
+  },
+  "Middle colic nodes": {
+   "key": "Middle colic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Средние ободочные лимфатические узлы",
+   "la": "Nodi lymphoidei colici medii",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Middle colic nodes"
+  },
+  "Right colic nodes": {
+   "key": "Right colic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Правые ободочные лимфатические узлы",
+   "la": "Nodi lymphoidei colici dextri",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Right colic nodes"
+  },
+  "Left colic nodes": {
+   "key": "Left colic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.817,
+   "view": [
+    -0.323,
+    -0.383,
+    -0.865
+   ],
+   "ru": "Левые ободочные лимфатические узлы",
+   "la": "Nodi lymphoidei colici sinistri",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Left colic nodes"
+  },
+  "Sigmoid nodes": {
+   "key": "Sigmoid nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.917,
+   "view": [
+    -0.179,
+    0.008,
+    -0.984
+   ],
+   "ru": "Сигмовидные лимфатические узлы",
+   "la": "Nodi lymphoidei sigmoidei",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Sigmoid nodes"
+  },
+  "Subaortic nodes": {
+   "key": "Subaortic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.85,
+   "view": [
+    -0.115,
+    -0.1,
+    -0.988
+   ],
+   "ru": "Субаортальные лимфатические узлы",
+   "la": "Nodi lymphoidei subaortici",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Subaortic nodes"
+  },
+  "Medial common iliac nodes": {
+   "key": "Medial common iliac nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.9,
+   "view": [
+    0.064,
+    -0.083,
+    -0.994
+   ],
+   "ru": "Медиальные общие подвздошные лимфатические узлы",
+   "la": "Nodi lymphoidei iliaci communes mediales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Medial common iliac nodes"
+  },
+  "Lateral common iliac nodes": {
+   "key": "Lateral common iliac nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.833,
+   "view": [
+    0.007,
+    -0.148,
+    -0.989
+   ],
+   "ru": "Латеральные общие подвздошные лимфатические узлы",
+   "la": "Nodi lymphoidei iliaci communes laterales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral common iliac nodes"
+  },
+  "Intermediate common iliac nodes": {
+   "key": "Intermediate common iliac nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.917,
+   "view": [
+    0.083,
+    -0.141,
+    -0.986
+   ],
+   "ru": "Промежуточные общие подвздошные лимфатические узлы",
+   "la": "Nodi lymphoidei iliaci communes intermedii",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Intermediate common iliac nodes"
+  },
+  "Intermediate external iliac nodes.r": {
+   "key": "Intermediate external iliac nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.883,
+   "view": [
+    -0.459,
+    -0.571,
+    -0.68
+   ],
+   "ru": "Промежуточные наружные подвздошные лимфатические узлы",
+   "la": "Nodi lymphoidei iliaci externi intermedii",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Intermediate external iliac nodes"
+  },
+  "Intermediate external iliac nodes.l": {
+   "key": "Intermediate external iliac nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.583,
+   "view": [
+    0.397,
+    -0.663,
+    -0.635
+   ],
+   "ru": "Промежуточные наружные подвздошные лимфатические узлы",
+   "la": "Nodi lymphoidei iliaci externi intermedii",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Intermediate external iliac nodes"
+  },
+  "Medial external iliac nodes.r": {
+   "key": "Medial external iliac nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.883,
+   "view": [
+    -0.368,
+    -0.224,
+    -0.903
+   ],
+   "ru": "Медиальные наружные подвздошные лимфатические узлы",
+   "la": "Nodi lymphoidei iliaci externi mediales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Medial external iliac nodes"
+  },
+  "Medial external iliac nodes.l": {
+   "key": "Medial external iliac nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.633,
+   "view": [
+    0.224,
+    -0.603,
+    -0.765
+   ],
+   "ru": "Медиальные наружные подвздошные лимфатические узлы",
+   "la": "Nodi lymphoidei iliaci externi mediales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Medial external iliac nodes"
+  },
+  "(Lateral lacunar node).r": {
+   "key": "(Lateral lacunar node)",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.639,
+    -0.507,
+    0.578
+   ],
+   "ru": "Латеральный лакунарный лимфатический узел",
+   "la": "Nodus lymphoideus lacunaris lateralis",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral lacunar node"
+  },
+  "Obturator nodes.r": {
+   "key": "Obturator nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.898,
+    -0.269,
+    -0.347
+   ],
+   "ru": "Запирательные лимфатические узлы",
+   "la": "Nodi lymphoidei obturatorii",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Obturator nodes"
+  },
+  "Obturator nodes.l": {
+   "key": "Obturator nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.858,
+    -0.497,
+    -0.133
+   ],
+   "ru": "Запирательные лимфатические узлы",
+   "la": "Nodi lymphoidei obturatorii",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Obturator nodes"
+  },
+  "Inferior gluteal nodes.r": {
+   "key": "Inferior gluteal nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.983,
+   "view": [
+    -0.814,
+    -0.078,
+    -0.575
+   ],
+   "ru": "Нижние ягодичные лимфатические узлы",
+   "la": "Nodi lymphoidei gluteales inferiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Inferior gluteal nodes"
+  },
+  "Superior gluteal nodes.r": {
+   "key": "Superior gluteal nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.714,
+    -0.165,
+    -0.68
+   ],
+   "ru": "Верхние ягодичные лимфатические узлы",
+   "la": "Nodi lymphoidei gluteales superiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superior gluteal nodes"
+  },
+  "Inferior gluteal nodes.l": {
+   "key": "Inferior gluteal nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.017,
+   "view": [
+    -0.793,
+    -0.604,
+    0.074
+   ],
+   "ru": "Нижние ягодичные лимфатические узлы",
+   "la": "Nodi lymphoidei gluteales inferiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Inferior gluteal nodes"
+  },
+  "Superior gluteal nodes.l": {
+   "key": "Superior gluteal nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.65,
+   "view": [
+    0.582,
+    0.138,
+    -0.801
+   ],
+   "ru": "Верхние ягодичные лимфатические узлы",
+   "la": "Nodi lymphoidei gluteales superiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superior gluteal nodes"
+  },
+  "Lateral sacral nodes.r": {
+   "key": "Lateral sacral nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.502,
+    0.08,
+    -0.861
+   ],
+   "ru": "Латеральные крестцовые лимфатические узлы",
+   "la": "Nodi lymphoidei sacrales laterales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral sacral nodes"
+  },
+  "Lateral sacral nodes.l": {
+   "key": "Lateral sacral nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.427,
+    0.015,
+    -0.904
+   ],
+   "ru": "Латеральные крестцовые лимфатические узлы",
+   "la": "Nodi lymphoidei sacrales laterales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral sacral nodes"
+  },
+  "Prevesical nodes": {
+   "key": "Prevesical nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.95,
+   "view": [
+    0.054,
+    -0.788,
+    0.613
+   ],
+   "ru": "Предпузырные лимфатические узлы",
+   "la": "Nodi lymphoidei prevesicales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Prevesical nodes"
+  },
+  "Postvesical nodes": {
+   "key": "Postvesical nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.517,
+   "view": [
+    0.252,
+    -0.101,
+    -0.962
+   ],
+   "ru": "Позадипузырные лимфатические узлы",
+   "la": "Nodi lymphoidei postvesicales (retrovesicales)",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Postvesical nodes"
+  },
+  "Lateral vesical nodes.r": {
+   "key": "Lateral vesical nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.883,
+   "view": [
+    -0.924,
+    -0.288,
+    0.251
+   ],
+   "ru": "Латеральные пузырные лимфатические узлы",
+   "la": "Nodi lymphoidei vesicales laterales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral vesical nodes"
+  },
+  "Lateral vesical nodes.l": {
+   "key": "Lateral vesical nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.683,
+   "view": [
+    0.781,
+    -0.512,
+    0.359
+   ],
+   "ru": "Латеральные пузырные лимфатические узлы",
+   "la": "Nodi lymphoidei vesicales laterales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral vesical nodes"
+  },
+  "Pararectal nodes": {
+   "key": "Pararectal nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.617,
+   "view": [
+    0.019,
+    -0.695,
+    -0.719
+   ],
+   "ru": "Околопрямокишечные лимфатические узлы",
+   "la": "Nodi lymphoidei pararectales (anorectales)",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Pararectal nodes"
+  },
+  "Inferior superficial inguinal nodes.r": {
+   "key": "Inferior superficial inguinal nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.336,
+    -0.942,
+    0.019
+   ],
+   "ru": "Нижние поверхностные паховые лимфатические узлы",
+   "la": "Nodi lymphoidei inguinales superficiales inferiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Inferior superficial inguinal nodes"
+  },
+  "Superolateral superficial inguinal nodes.l": {
+   "key": "Superolateral superficial inguinal nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.248,
+    -0.786,
+    0.566
+   ],
+   "ru": "Верхнелатеральные поверхностные паховые лимфатические узлы",
+   "la": "Nodi lymphoidei inguinales superficiales superolaterales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superolateral superficial inguinal nodes"
+  },
+  "Inferior superficial inguinal nodes.l": {
+   "key": "Inferior superficial inguinal nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.22,
+    -0.864,
+    0.452
+   ],
+   "ru": "Нижние поверхностные паховые лимфатические узлы",
+   "la": "Nodi lymphoidei inguinales superficiales inferiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Inferior superficial inguinal nodes"
+  },
+  "Superomedial superficial inguinal nodes.l": {
+   "key": "Superomedial superficial inguinal nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.064,
+    -0.541,
+    0.839
+   ],
+   "ru": "Верхнемедиальные поверхностные паховые лимфатические узлы",
+   "la": "Nodi lymphoidei inguinales superficiales superomediales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superomedial superficial inguinal nodes"
+  },
+  "Superolateral superficial inguinal nodes.r": {
+   "key": "Superolateral superficial inguinal nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.321,
+    -0.77,
+    0.552
+   ],
+   "ru": "Верхнелатеральные поверхностные паховые лимфатические узлы",
+   "la": "Nodi lymphoidei inguinales superficiales superolaterales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superolateral superficial inguinal nodes"
+  },
+  "Superomedial superficial inguinal nodes.r": {
+   "key": "Superomedial superficial inguinal nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.322,
+    -0.806,
+    0.496
+   ],
+   "ru": "Верхнемедиальные поверхностные паховые лимфатические узлы",
+   "la": "Nodi lymphoidei inguinales superficiales superomediales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superomedial superficial inguinal nodes"
+  },
+  "(Proximal deep inguinal node).l": {
+   "key": "(Proximal deep inguinal node)",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.247,
+    -0.877,
+    0.413
+   ],
+   "ru": "Проксимальный глубокий паховый лимфатический узел",
+   "la": "Nodus lymphoideus inguinalis profundus proximalis",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Proximal deep inguinal node"
+  },
+  "(Intermediate deep inguinal node).l": {
+   "key": "(Intermediate deep inguinal node)",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.486,
+    -0.619,
+    0.617
+   ],
+   "ru": "Промежуточный глубокий паховый лимфатический узел",
+   "la": "Nodus lymphoideus inguinalis profundus intermedius",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Intermediate deep inguinal node"
+  },
+  "(Proximal deep inguinal node).r": {
+   "key": "(Proximal deep inguinal node)",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.43,
+    -0.602,
+    0.673
+   ],
+   "ru": "Проксимальный глубокий паховый лимфатический узел",
+   "la": "Nodus lymphoideus inguinalis profundus proximalis",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Proximal deep inguinal node"
+  },
+  "(Intermediate deep inguinal node).r": {
+   "key": "(Intermediate deep inguinal node)",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.371,
+    -0.928,
+    -0.011
+   ],
+   "ru": "Промежуточный глубокий паховый лимфатический узел",
+   "la": "Nodus lymphoideus inguinalis profundus intermedius",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Intermediate deep inguinal node"
+  },
+  "Superficial popliteal nodes.l": {
+   "key": "Superficial popliteal nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.755,
+    -0.422,
+    -0.501
+   ],
+   "ru": "Поверхностные подколенные лимфатические узлы",
+   "la": "Nodi lymphoidei poplitei superficiales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superficial popliteal nodes"
+  },
+  "Deep popliteal nodes.l": {
+   "key": "Deep popliteal nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.712,
+    -0.668,
+    -0.217
+   ],
+   "ru": "Глубокие подколенные лимфатические узлы",
+   "la": "Nodi lymphoidei poplitei profundi",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Deep popliteal nodes"
+  },
+  "Deep popliteal nodes.r": {
+   "key": "Deep popliteal nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.436,
+    -0.85,
+    0.295
+   ],
+   "ru": "Глубокие подколенные лимфатические узлы",
+   "la": "Nodi lymphoidei poplitei profundi",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Deep popliteal nodes"
+  },
+  "Superficial popliteal nodes.r": {
+   "key": "Superficial popliteal nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.629,
+    -0.703,
+    0.332
+   ],
+   "ru": "Поверхностные подколенные лимфатические узлы",
+   "la": "Nodi lymphoidei poplitei superficiales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superficial popliteal nodes"
+  },
+  "(Anterior tibial node).l": {
+   "key": "(Anterior tibial node)",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.294,
+    -0.787,
+    -0.543
+   ],
+   "ru": "Передний большеберцовый лимфатический узел",
+   "la": "Nodus lymphoideus tibialis anterior",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Anterior tibial node"
+  },
+  "(Anterior tibial node).r": {
+   "key": "(Anterior tibial node)",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.203,
+    -0.945,
+    0.254
+   ],
+   "ru": "Передний большеберцовый лимфатический узел",
+   "la": "Nodus lymphoideus tibialis anterior",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Anterior tibial node"
+  },
+  "(Fibular node).l": {
+   "key": "(Fibular node)",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.011,
+    0.784,
+    0.62
+   ],
+   "ru": "Малоберцовый лимфатический узел",
+   "la": "Nodus lymphoideus fibularis",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Fibular node"
+  },
+  "(Posterior tibial node).l": {
+   "key": "(Posterior tibial node)",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.294,
+    -0.242,
+    -0.925
+   ],
+   "ru": "Задний большеберцовый лимфатический узел",
+   "la": "Nodus lymphoideus tibialis posterior",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Posterior tibial node"
+  },
+  "(Fibular node).r": {
+   "key": "(Fibular node)",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.821,
+    0.028,
+    -0.571
+   ],
+   "ru": "Малоберцовый лимфатический узел",
+   "la": "Nodus lymphoideus fibularis",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Fibular node"
+  },
+  "(Posterior tibial node).r": {
+   "key": "(Posterior tibial node)",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.527,
+    -0.643,
+    0.556
+   ],
+   "ru": "Задний большеберцовый лимфатический узел",
+   "la": "Nodus lymphoideus tibialis posterior",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Posterior tibial node"
+  },
+  "(Lateral lacunar node).l": {
+   "key": "(Lateral lacunar node)",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.493,
+    -0.711,
+    0.502
+   ],
+   "ru": "Латеральный лакунарный лимфатический узел",
+   "la": "Nodus lymphoideus lacunaris lateralis",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral lacunar node"
+  },
+  "Pre-auricular nodes.r": {
+   "key": "Pre-auricular nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.553,
+    0.628,
+    -0.547
+   ],
+   "ru": "Предушные лимфатические узлы",
+   "la": "Nodi lymphoidei preauriculares",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Pre-auricular nodes"
+  },
+  "Intraglandular parotid nodes.r": {
+   "key": "Intraglandular parotid nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.633,
+   "view": [
+    -0.885,
+    -0.155,
+    0.438
+   ],
+   "ru": "Внутрижелезистые околоушные лимфатические узлы",
+   "la": "Nodi lymphoidei parotidei intraglandulares",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Intraglandular parotid nodes"
+  },
+  "Infra-auricular nodes.l": {
+   "key": "Infra-auricular nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.414,
+    0.501,
+    -0.76
+   ],
+   "ru": "Подушные лимфатические узлы",
+   "la": "Nodi lymphoidei infraauriculares",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Infra-auricular nodes"
+  },
+  "Pre-auricular nodes.l": {
+   "key": "Pre-auricular nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.81,
+    0.585,
+    -0.046
+   ],
+   "ru": "Предушные лимфатические узлы",
+   "la": "Nodi lymphoidei preauriculares",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Pre-auricular nodes"
+  },
+  "Intraglandular parotid nodes.l": {
+   "key": "Intraglandular parotid nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.633,
+   "view": [
+    0.775,
+    -0.023,
+    0.632
+   ],
+   "ru": "Внутрижелезистые околоушные лимфатические узлы",
+   "la": "Nodi lymphoidei parotidei intraglandulares",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Intraglandular parotid nodes"
+  },
+  "Apical axillary nodes.l": {
+   "key": "Apical axillary nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.861,
+    0.46,
+    -0.216
+   ],
+   "ru": "Верхушечные подмышечные лимфатические узлы",
+   "la": "Nodi lymphoidei axillares apicales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Apical axillary nodes"
+  },
+  "Apical axillary nodes.r": {
+   "key": "Apical axillary nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.842,
+    0.471,
+    -0.263
+   ],
+   "ru": "Верхушечные подмышечные лимфатические узлы",
+   "la": "Nodi lymphoidei axillares apicales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Apical axillary nodes"
+  },
+  "Central axillary nodes.l": {
+   "key": "Central axillary nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.906,
+    0.22,
+    -0.362
+   ],
+   "ru": "Центральные подмышечные лимфатические узлы",
+   "la": "Nodi lymphoidei axillares centrales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Central axillary nodes"
+  },
+  "Central axillary nodes.r": {
+   "key": "Central axillary nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.948,
+    0.197,
+    -0.249
+   ],
+   "ru": "Центральные подмышечные лимфатические узлы",
+   "la": "Nodi lymphoidei axillares centrales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Central axillary nodes"
+  },
+  "Lateral axillary nodes.l": {
+   "key": "Lateral axillary nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.982,
+    -0.101,
+    0.161
+   ],
+   "ru": "Латеральные подмышечные (плечевые) лимфатические узлы",
+   "la": "Nodi lymphoidei axillares laterales (humerales)",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral axillary nodes"
+  },
+  "Lateral axillary nodes.r": {
+   "key": "Lateral axillary nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.889,
+    0.373,
+    -0.267
+   ],
+   "ru": "Латеральные подмышечные (плечевые) лимфатические узлы",
+   "la": "Nodi lymphoidei axillares laterales (humerales)",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral axillary nodes"
+  },
+  "Superficial parotid nodes.l": {
+   "key": "Superficial parotid nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.85,
+   "view": [
+    0.647,
+    -0.218,
+    -0.731
+   ],
+   "ru": "Поверхностные околоушные лимфатические узлы",
+   "la": "Nodi lymphoidei parotidei superficiales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superficial parotid nodes"
+  },
+  "Superficial parotid nodes.r": {
+   "key": "Superficial parotid nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.85,
+   "view": [
+    -0.832,
+    -0.202,
+    -0.517
+   ],
+   "ru": "Поверхностные околоушные лимфатические узлы",
+   "la": "Nodi lymphoidei parotidei superficiales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superficial parotid nodes"
+  },
+  "Interpectoral nodes.r": {
+   "key": "Interpectoral nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.555,
+    0.628,
+    0.545
+   ],
+   "ru": "Межгрудные лимфатические узлы",
+   "la": "Nodi lymphoidei interpectorales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Interpectoral nodes"
+  },
+  "Occipital nodes.r": {
+   "key": "Occipital nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.866,
+    0.054,
+    0.498
+   ],
+   "ru": "Затылочные лимфатические узлы",
+   "la": "Nodi lymphoidei occipitales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Occipital nodes"
+  },
+  "Nasolabial node.r": {
+   "key": "Nasolabial node",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.796,
+    0.336,
+    0.503
+   ],
+   "ru": "Носогубный лимфатический узел",
+   "la": "Nodus lymphoideus nasolabialis",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Nasolabial node"
+  },
+  "Bucinator node.r": {
+   "key": "Bucinator node",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.75,
+   "view": [
+    -0.784,
+    0.211,
+    0.583
+   ],
+   "ru": "Щёчный лимфатический узел",
+   "la": "Nodus lymphoideus buccinatorius",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Bucinator node"
+  },
+  "Mandibular node.r": {
+   "key": "Mandibular node",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.417,
+    -0.214,
+    0.883
+   ],
+   "ru": "Нижнечелюстной лимфатический узел",
+   "la": "Nodus lymphoideus mandibularis",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Mandibular node"
+  },
+  "Submental nodes.r": {
+   "key": "Submental nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.44,
+    -0.495,
+    0.75
+   ],
+   "ru": "Подподбородочные лимфатические узлы",
+   "la": "Nodi lymphoidei submentales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Submental nodes"
+  },
+  "Mastoid nodes.r": {
+   "key": "Mastoid nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.623,
+    0.595,
+    -0.508
+   ],
+   "ru": "Сосцевидные лимфатические узлы",
+   "la": "Nodi lymphoidei mastoidei",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Mastoid nodes"
+  },
+  "Palatine tonsil.r": {
+   "key": "Palatine tonsil",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.577,
+    0.751,
+    -0.321
+   ],
+   "ru": "Нёбная миндалина",
+   "la": "Tonsilla palatina",
+   "kind": "o",
+   "region": "o_lymph",
+   "en": "Palatine tonsil"
+  },
+  "Submandibular nodes.r": {
+   "key": "Submandibular nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.883,
+   "view": [
+    -0.222,
+    -0.837,
+    0.499
+   ],
+   "ru": "Поднижнечелюстные лимфатические узлы",
+   "la": "Nodi lymphoidei submandibulares",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Submandibular nodes"
+  },
+  "Infra-auricular nodes.r": {
+   "key": "Infra-auricular nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.95,
+   "view": [
+    -0.588,
+    0.224,
+    -0.778
+   ],
+   "ru": "Подушные лимфатические узлы",
+   "la": "Nodi lymphoidei infraauriculares",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Infra-auricular nodes"
+  },
+  "Infraclavicular nodes.r": {
+   "key": "Infraclavicular nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.867,
+    0.322,
+    0.38
+   ],
+   "ru": "Подключичные (дельтовидно-грудные) лимфатические узлы",
+   "la": "Nodi lymphoidei infraclaviculares (deltopectorales)",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Infraclavicular nodes"
+  },
+  "Cubital nodes.r": {
+   "key": "Cubital nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.86,
+    -0.235,
+    -0.452
+   ],
+   "ru": "Локтевые лимфатические узлы",
+   "la": "Nodi lymphoidei cubitales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Cubital nodes"
+  },
+  "Supratrochlear nodes.r": {
+   "key": "Supratrochlear nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.997,
+    -0.034,
+    -0.076
+   ],
+   "ru": "Надблоковые лимфатические узлы",
+   "la": "Nodi lymphoidei supratrochleares",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Supratrochlear nodes"
+  },
+  "Inferior epigastric nodes.r": {
+   "key": "Inferior epigastric nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    -0.132,
+    -0.69,
+    0.711
+   ],
+   "ru": "Нижние надчревные лимфатические узлы",
+   "la": "Nodi lymphoidei epigastrici inferiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Inferior epigastric nodes"
+  },
+  "Superior tracheobronchial nodes": {
+   "key": "Superior tracheobronchial nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.8,
+   "view": [
+    0.128,
+    0.855,
+    -0.503
+   ],
+   "ru": "Верхние трахеобронхиальные лимфатические узлы",
+   "la": "Nodi lymphoidei tracheobronchiales superiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superior tracheobronchial nodes"
+  },
+  "Superior diaphragmatic nodes": {
+   "key": "Superior diaphragmatic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.417,
+   "view": [
+    -0.058,
+    0.624,
+    -0.779
+   ],
+   "ru": "Верхние диафрагмальные лимфатические узлы",
+   "la": "Nodi lymphoidei phrenici superiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Superior diaphragmatic nodes"
+  },
+  "Prevertebral nodes": {
+   "key": "Prevertebral nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.767,
+   "view": [
+    0.011,
+    0.228,
+    -0.974
+   ],
+   "ru": "Предпозвоночные лимфатические узлы",
+   "la": "Nodi lymphoidei prevertebrales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Prevertebral nodes"
+  },
+  "Prepericardial nodes": {
+   "key": "Prepericardial nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.467,
+   "view": [
+    -0.048,
+    0.538,
+    0.842
+   ],
+   "ru": "Предперикардиальные лимфатические узлы",
+   "la": "Nodi lymphoidei prepericardiaci",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Prepericardial nodes"
+  },
+  "Paratracheal thoracic nodes": {
+   "key": "Paratracheal thoracic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.7,
+   "view": [
+    -0.107,
+    0.741,
+    0.663
+   ],
+   "ru": "Паратрахеальные грудные лимфатические узлы",
+   "la": "Nodi lymphoidei paratracheales thoracis",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Paratracheal thoracic nodes"
+  },
+  "Parasternal nodes.r": {
+   "key": "Parasternal nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.783,
+   "view": [
+    -0.06,
+    0.262,
+    0.963
+   ],
+   "ru": "Окологрудинные лимфатические узлы",
+   "la": "Nodi lymphoidei parasternales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Parasternal nodes"
+  },
+  "Parasternal nodes.l": {
+   "key": "Parasternal nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.95,
+   "view": [
+    0.082,
+    0.252,
+    0.964
+   ],
+   "ru": "Окологрудинные лимфатические узлы",
+   "la": "Nodi lymphoidei parasternales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Parasternal nodes"
+  },
+  "Node of ligamentum arteriosum": {
+   "key": "Node of ligamentum arteriosum",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.367,
+   "view": [
+    -0.726,
+    0.583,
+    0.365
+   ],
+   "ru": "Лимфатический узел артериальной связки",
+   "la": "Nodus lymphoideus ligamenti arteriosi",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Node of ligamentum arteriosum"
+  },
+  "Node of arch of azygos vein": {
+   "key": "Node of arch of azygos vein",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.417,
+   "view": [
+    0.35,
+    0.562,
+    0.749
+   ],
+   "ru": "Лимфатический узел дуги непарной вены",
+   "la": "Nodus lymphoideus arcus venae azygos",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Node of arch of azygos vein"
+  },
+  "Lateral pericardial nodes": {
+   "key": "Lateral pericardial nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.183,
+   "view": [
+    0.627,
+    0.457,
+    0.631
+   ],
+   "ru": "Латеральные перикардиальные лимфатические узлы",
+   "la": "Nodi lymphoidei pericardiaci laterales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Lateral pericardial nodes"
+  },
+  "Juxta-oesophageal nodes": {
+   "key": "Juxta-oesophageal nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.65,
+   "view": [
+    0.029,
+    0.0,
+    -1.0
+   ],
+   "ru": "Околопищеводные лимфатические узлы",
+   "la": "Nodi lymphoidei juxtaoesophageales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Juxta-oesophageal nodes"
+  },
+  "Intrapulmonary nodes": {
+   "key": "Intrapulmonary nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Внутрилёгочные лимфатические узлы",
+   "la": "Nodi lymphoidei intrapulmonales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Intrapulmonary nodes"
+  },
+  "Intercostal nodes.r": {
+   "key": "Intercostal nodes",
+   "side": "r",
+   "layer": "organs",
+   "exposure": 0.95,
+   "view": [
+    0.079,
+    0.234,
+    -0.969
+   ],
+   "ru": "Межрёберные лимфатические узлы",
+   "la": "Nodi lymphoidei intercostales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Intercostal nodes"
+  },
+  "Intercostal nodes.l": {
+   "key": "Intercostal nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 1.0,
+   "view": [
+    0.009,
+    0.074,
+    -0.997
+   ],
+   "ru": "Межрёберные лимфатические узлы",
+   "la": "Nodi lymphoidei intercostales",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Intercostal nodes"
+  },
+  "Inferior tracheobronchial nodes": {
+   "key": "Inferior tracheobronchial nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.55,
+   "view": [
+    0.077,
+    0.932,
+    0.353
+   ],
+   "ru": "Нижние трахеобронхиальные лимфатические узлы",
+   "la": "Nodi lymphoidei tracheobronchiales inferiores",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Inferior tracheobronchial nodes"
+  },
+  "Brachiocephalic nodes": {
+   "key": "Brachiocephalic nodes",
+   "side": null,
+   "layer": "organs",
+   "exposure": 0.6,
+   "view": [
+    0.332,
+    0.534,
+    0.778
+   ],
+   "ru": "Плечеголовные лимфатические узлы",
+   "la": "Nodi lymphoidei brachiocephalici",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Brachiocephalic nodes"
+  },
+  "Submandibular nodes.l": {
+   "key": "Submandibular nodes",
+   "side": "l",
+   "layer": "organs",
+   "exposure": 0.9,
+   "view": [
+    0.152,
+    -0.808,
+    0.569
+   ],
+   "ru": "Поднижнечелюстные лимфатические узлы",
+   "la": "Nodi lymphoidei submandibulares",
+   "kind": "l",
+   "region": "o_nodes",
+   "en": "Submandibular nodes"
+  }
+ }
+}

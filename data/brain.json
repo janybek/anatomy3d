@@ -1,0 +1,4238 @@
+{
+ "regions": [
+  {
+   "key": "b_cortex",
+   "ru": "Извилины и борозды полушарий",
+   "la": "Gyri et sulci cerebri",
+   "layer": "brain",
+   "en": "Gyri and sulci of the hemispheres"
+  },
+  {
+   "key": "b_deep",
+   "ru": "Внутренние структуры большого мозга",
+   "la": "Diencephalon et nuclei basales",
+   "layer": "brain",
+   "en": "Inner structures of the cerebrum"
+  },
+  {
+   "key": "b_stem",
+   "ru": "Ствол мозга и мозжечок",
+   "la": "Truncus encephali et cerebellum",
+   "layer": "brain",
+   "en": "Brainstem and cerebellum"
+  },
+  {
+   "key": "b_mening",
+   "ru": "Оболочки мозга",
+   "la": "Meninges",
+   "layer": "brain",
+   "en": "Meninges"
+  }
+ ],
+ "order": [
+  "Tentorium cerebelli",
+  "Falx cerebri",
+  "Spinal dura",
+  "Choroid plexus",
+  "Temporal pole",
+  "Occipital pole",
+  "Central sulcus",
+  "Parieto-occipital sulcus",
+  "Subparietal sulcus",
+  "Cingulate sulcus (Marginal part*)",
+  "Circular sulcus of insula",
+  "Collateral sulcus",
+  "Anterior occipital sulcus*",
+  "Opercular part of inferior frontal gyrus",
+  "Orbital part of  inferior frontal gyrus",
+  "Triangular part of inferior frontal gyrus",
+  "Orbital gyri (Frontomarginal gyrus and sulcus*)",
+  "Paracentral gyrus and sulcus*",
+  "Transverse frontopolar gyrus and sulcus*",
+  "Straight gyrus (Gyrus rectus)",
+  "Lat_Fis-ant-Vertical",
+  "Inferior frontal sulcus",
+  "Middle frontal gyrus",
+  "Orbital gyri",
+  "Precentral gyrus",
+  "Superior frontal gyrus",
+  "Superior frontal sulcus",
+  "Paracentral sulcus",
+  "Orbital sulci (H-shaped orbital sulci*)",
+  "Orbital sulci (Lateral Orbital sulcus*)",
+  "Olfactory sulcus",
+  "Precentral sulcus (inferior part)*",
+  "Precentral sulcus (Superior part)*",
+  "Angular gyrus",
+  "Supramarginal gyrus",
+  "Postcentral gyrus",
+  "Postcentral sulcus",
+  "Precuneus",
+  "Superior parietal lobule",
+  "Intraparietal sulcus",
+  "Inferior occipital gyrus and sulcus*",
+  "Lingual gyrus",
+  "Lateral occipital gyrus (Middle occipital gyrus*)",
+  "Calcarine sulcus",
+  "Cuneus",
+  "Superior occipital gyri",
+  "Lunate sulcus",
+  "Transverse occipital sulcus",
+  "Transverse temporal gyri",
+  "Temporal plane",
+  "Superior temporal gyrus (Lateral part)",
+  "Lateral occipitotemporal gyrus",
+  "Medial occipitotemporal gyrus (Parahippocampal*)",
+  "Inferior temporal sulcus",
+  "Inferior temporal gyrus",
+  "Middle temporal gyrus",
+  "Superior temporal sulcus",
+  "Occipitotemporal sulcus (Lateral part*)",
+  "Insula (Subcentral gyrus and ant. and post. sulci*)",
+  "Cingulate gyrus and sulcus (Middle anterior part)",
+  "Cingulate gyrus and sulcus (Middle posterior part)",
+  "Cingulate gyrus and sulcus (Posterior dorsal part)",
+  "Cingulate gyrus (Posteroventral part*)",
+  "Hippocampus",
+  "Amygdaloid body",
+  "Septal nuclei",
+  "Caudate nucleus",
+  "Putamen",
+  "Globus pallidus",
+  "Lentiform nucleus",
+  "Corpus callosum",
+  "Anterior commissure",
+  "Hippocampal commissure",
+  "Fornix",
+  "Stria terminalis",
+  "White matter of telencephalon",
+  "Lateral ventricle",
+  "Septum pellucidum",
+  "Lat_Fis-ant-Horizont",
+  "Lat_Fis-post",
+  "Posterior transverse collateral sulcus",
+  "Sulcus interm_prim-Jensen",
+  "Habenula",
+  "Optic tract",
+  "Thalamus",
+  "Hypothalamus",
+  "Stria medullaris thalami",
+  "Posterior commissure",
+  "Third ventricle",
+  "Lateral geniculate body",
+  "Medial geniculate body",
+  "Mamillary body",
+  "Optic chiasm",
+  "Base of peduncle",
+  "Nucleus of oculomotor nerve",
+  "Accessory nucleus of oculomotor nerve",
+  "Red nucleus",
+  "Aqueduct of midbrain",
+  "Superior colliculus",
+  "Inferior colliculus",
+  "Midbrain",
+  "Interpeduncular fossa",
+  "Vestibular nuclei",
+  "Nucleus of abducens nerve",
+  "Motor nucleus of facial nerve",
+  "Superior salivatory nucleus",
+  "Pons",
+  "Fourth ventricle",
+  "Anterior cochlear nucleus",
+  "Medulla oblongata",
+  "Pyramid of medulla oblongata",
+  "Olive",
+  "Wing of central lobule",
+  "Uvula of vermis",
+  "Tuber of vermis",
+  "Tonsil of cerebellum",
+  "Superior semilunar lobule",
+  "Superior cerebellar peduncle",
+  "Pyramis of vermis",
+  "Posterior quadrangular lobule",
+  "Peduncle of flocculus",
+  "Nodule of vermis",
+  "Lingula of cerebellum",
+  "Inferior semilunar lobule",
+  "Gracile lobule",
+  "Folium of vermis",
+  "Flocculus",
+  "Declive",
+  "Culmen",
+  "Central lobule",
+  "Biventral lobule",
+  "Anterior quadrangular lobule",
+  "Nucleus of trochlear nerve",
+  "Posterior cochlear nucleus",
+  "Inferior salivatory nucleus",
+  "Posterior nucleus of vagus nerve",
+  "Nucleus of hypoglossal nerve",
+  "Nucleus ambiguus"
+ ],
+ "parts": {
+  "Tentorium cerebelli.r": {
+   "key": "Tentorium cerebelli",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.4,
+   "view": [
+    -0.526,
+    -0.85,
+    -0.04
+   ],
+   "ru": "Намёт мозжечка",
+   "la": "Tentorium cerebelli",
+   "kind": "p",
+   "region": "b_mening",
+   "en": "Tentorium cerebelli"
+  },
+  "Falx cerebri": {
+   "key": "Falx cerebri",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.367,
+   "view": [
+    0.463,
+    0.848,
+    -0.258
+   ],
+   "ru": "Серп большого мозга",
+   "la": "Falx cerebri",
+   "kind": "p",
+   "region": "b_mening",
+   "en": "Falx cerebri"
+  },
+  "Spinal dura": {
+   "key": "Spinal dura",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.85,
+   "view": [
+    0.16,
+    0.982,
+    0.097
+   ],
+   "ru": "Твёрдая оболочка спинного мозга",
+   "la": "Dura mater spinalis",
+   "kind": "p",
+   "region": "b_mening",
+   "en": "Spinal dura"
+  },
+  "Choroid plexus.r": {
+   "key": "Choroid plexus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Сосудистое сплетение",
+   "la": "Plexus choroideus",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Choroid plexus"
+  },
+  "Choroid plexus.l": {
+   "key": "Choroid plexus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Сосудистое сплетение",
+   "la": "Plexus choroideus",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Choroid plexus"
+  },
+  "Temporal pole.l": {
+   "key": "Temporal pole",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.583,
+   "view": [
+    0.162,
+    -0.891,
+    0.424
+   ],
+   "ru": "Височный полюс",
+   "la": "Polus temporalis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Temporal pole"
+  },
+  "Occipital pole.l": {
+   "key": "Occipital pole",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.267,
+   "view": [
+    0.257,
+    -0.113,
+    -0.96
+   ],
+   "ru": "Затылочный полюс",
+   "la": "Polus occipitalis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Occipital pole"
+  },
+  "Central sulcus.l": {
+   "key": "Central sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.167,
+   "view": [
+    0.252,
+    0.935,
+    0.248
+   ],
+   "ru": "Центральная борозда",
+   "la": "Sulcus centralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Central sulcus"
+  },
+  "Parieto-occipital sulcus.l": {
+   "key": "Parieto-occipital sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.133,
+   "view": [
+    0.017,
+    0.363,
+    -0.932
+   ],
+   "ru": "Теменно-затылочная борозда",
+   "la": "Sulcus parietooccipitalis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Parieto-occipital sulcus"
+  },
+  "Subparietal sulcus.l": {
+   "key": "Subparietal sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Подтеменная борозда",
+   "la": "Sulcus subparietalis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Subparietal sulcus"
+  },
+  "Cingulate sulcus (Marginal part*).l": {
+   "key": "Cingulate sulcus (Marginal part*)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.033,
+   "view": [
+    -0.434,
+    0.86,
+    -0.269
+   ],
+   "ru": "Краевая ветвь поясной борозды",
+   "la": "Ramus marginalis sulci cinguli",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Cingulate sulcus (Marginal part"
+  },
+  "Circular sulcus of insula.l": {
+   "key": "Circular sulcus of insula",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Круговая борозда островка",
+   "la": "Sulcus circularis insulae",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Circular sulcus of insula"
+  },
+  "Collateral sulcus.l": {
+   "key": "Collateral sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Коллатеральная борозда",
+   "la": "Sulcus collateralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Collateral sulcus"
+  },
+  "Anterior occipital sulcus*.l": {
+   "key": "Anterior occipital sulcus*",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.033,
+   "view": [
+    0.683,
+    -0.2,
+    -0.703
+   ],
+   "ru": "Передняя затылочная борозда",
+   "la": "Sulcus occipitalis anterior",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Anterior occipital sulcus"
+  },
+  "Opercular part of inferior frontal gyrus.l": {
+   "key": "Opercular part of inferior frontal gyrus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.217,
+   "view": [
+    0.953,
+    0.203,
+    0.225
+   ],
+   "ru": "Покрышечная часть нижней лобной извилины",
+   "la": "Pars opercularis gyri frontalis inferioris",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Opercular part of inferior frontal gyrus"
+  },
+  "Orbital part of  inferior frontal gyrus.l": {
+   "key": "Orbital part of  inferior frontal gyrus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.333,
+   "view": [
+    0.885,
+    -0.443,
+    0.142
+   ],
+   "ru": "Глазничная часть нижней лобной извилины",
+   "la": "Pars orbitalis gyri frontalis inferioris",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Orbital part of inferior frontal gyrus"
+  },
+  "Triangular part of inferior frontal gyrus.l": {
+   "key": "Triangular part of inferior frontal gyrus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.383,
+   "view": [
+    0.948,
+    0.138,
+    0.287
+   ],
+   "ru": "Треугольная часть нижней лобной извилины",
+   "la": "Pars triangularis gyri frontalis inferioris",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Triangular part of inferior frontal gyrus"
+  },
+  "Orbital gyri (Frontomarginal gyrus and sulcus*).l": {
+   "key": "Orbital gyri (Frontomarginal gyrus and sulcus*)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.417,
+   "view": [
+    0.3,
+    -0.112,
+    0.947
+   ],
+   "ru": "Лобно-краевая извилина и борозда",
+   "la": "Gyrus et sulcus frontomarginalis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Orbital gyri (Frontomarginal gyrus and sulcus"
+  },
+  "Paracentral gyrus and sulcus*.l": {
+   "key": "Paracentral gyrus and sulcus*",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.3,
+   "view": [
+    0.212,
+    0.933,
+    -0.292
+   ],
+   "ru": "Парацентральная долька",
+   "la": "Lobulus paracentralis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Paracentral gyrus and sulcus"
+  },
+  "Transverse frontopolar gyrus and sulcus*.l": {
+   "key": "Transverse frontopolar gyrus and sulcus*",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.367,
+   "view": [
+    0.158,
+    0.022,
+    0.987
+   ],
+   "ru": "Поперечная лобно-полюсная извилина и борозда",
+   "la": "Gyrus et sulcus frontopolaris transversus",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Transverse frontopolar gyrus and sulcus"
+  },
+  "Straight gyrus (Gyrus rectus).l": {
+   "key": "Straight gyrus (Gyrus rectus)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.25,
+   "view": [
+    0.181,
+    -0.839,
+    0.514
+   ],
+   "ru": "Прямая извилина",
+   "la": "Gyrus rectus",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Straight gyrus (Gyrus rectus"
+  },
+  "Lat_Fis-ant-Vertical.l": {
+   "key": "Lat_Fis-ant-Vertical",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.167,
+   "view": [
+    0.932,
+    0.191,
+    -0.309
+   ],
+   "ru": "Восходящая ветвь латеральной борозды",
+   "la": "Ramus ascendens sulci lateralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Ascending ramus of lateral sulcus"
+  },
+  "Inferior frontal sulcus.l": {
+   "key": "Inferior frontal sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.133,
+   "view": [
+    0.646,
+    0.67,
+    0.367
+   ],
+   "ru": "Нижняя лобная борозда",
+   "la": "Sulcus frontalis inferior",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Inferior frontal sulcus"
+  },
+  "Middle frontal gyrus.l": {
+   "key": "Middle frontal gyrus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.4,
+   "view": [
+    0.63,
+    0.595,
+    0.499
+   ],
+   "ru": "Средняя лобная извилина",
+   "la": "Gyrus frontalis medius",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Middle frontal gyrus"
+  },
+  "Orbital gyri.l": {
+   "key": "Orbital gyri",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.333,
+   "view": [
+    0.387,
+    -0.729,
+    0.565
+   ],
+   "ru": "Глазничные извилины",
+   "la": "Gyri orbitales",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Orbital gyri"
+  },
+  "Precentral gyrus.l": {
+   "key": "Precentral gyrus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.383,
+   "view": [
+    0.675,
+    0.721,
+    0.157
+   ],
+   "ru": "Предцентральная извилина",
+   "la": "Gyrus precentralis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Precentral gyrus"
+  },
+  "Superior frontal gyrus.l": {
+   "key": "Superior frontal gyrus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.2,
+   "view": [
+    0.271,
+    0.733,
+    0.624
+   ],
+   "ru": "Верхняя лобная извилина",
+   "la": "Gyrus frontalis superior",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Superior frontal gyrus"
+  },
+  "Superior frontal sulcus.l": {
+   "key": "Superior frontal sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.15,
+   "view": [
+    0.438,
+    0.887,
+    0.143
+   ],
+   "ru": "Верхняя лобная борозда",
+   "la": "Sulcus frontalis superior",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Superior frontal sulcus"
+  },
+  "Paracentral sulcus.l": {
+   "key": "Paracentral sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.133,
+   "view": [
+    0.499,
+    0.74,
+    0.451
+   ],
+   "ru": "Парацентральная борозда",
+   "la": "Sulcus paracentralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Paracentral sulcus"
+  },
+  "Orbital sulci (H-shaped orbital sulci*).l": {
+   "key": "Orbital sulci (H-shaped orbital sulci*)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.267,
+   "view": [
+    0.259,
+    -0.839,
+    0.478
+   ],
+   "ru": "Глазничные борозды",
+   "la": "Sulci orbitales",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Orbital sulci (H-shaped orbital sulci"
+  },
+  "Orbital sulci (Lateral Orbital sulcus*).l": {
+   "key": "Orbital sulci (Lateral Orbital sulcus*)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.317,
+   "view": [
+    0.847,
+    0.038,
+    0.53
+   ],
+   "ru": "Латеральная глазничная борозда",
+   "la": "Sulcus orbitalis lateralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Orbital sulci (Lateral Orbital sulcus"
+  },
+  "Olfactory sulcus.l": {
+   "key": "Olfactory sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.167,
+   "view": [
+    -0.161,
+    -0.945,
+    0.286
+   ],
+   "ru": "Обонятельная борозда",
+   "la": "Sulcus olfactorius",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Olfactory sulcus"
+  },
+  "Precentral sulcus (inferior part)*.l": {
+   "key": "Precentral sulcus (inferior part)*",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.05,
+   "view": [
+    0.594,
+    0.378,
+    0.71
+   ],
+   "ru": "Предцентральная борозда (нижняя часть)",
+   "la": "Sulcus precentralis (pars inferior)",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Precentral sulcus (inferior part)"
+  },
+  "Precentral sulcus (Superior part)*.l": {
+   "key": "Precentral sulcus (Superior part)*",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.15,
+   "view": [
+    0.294,
+    0.951,
+    0.092
+   ],
+   "ru": "Предцентральная борозда (верхняя часть)",
+   "la": "Sulcus precentralis (pars superior)",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Precentral sulcus (Superior part)"
+  },
+  "Angular gyrus.l": {
+   "key": "Angular gyrus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.35,
+   "view": [
+    0.603,
+    0.433,
+    -0.67
+   ],
+   "ru": "Угловая извилина",
+   "la": "Gyrus angularis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Angular gyrus"
+  },
+  "Supramarginal gyrus.l": {
+   "key": "Supramarginal gyrus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.317,
+   "view": [
+    0.887,
+    0.392,
+    -0.244
+   ],
+   "ru": "Надкраевая извилина",
+   "la": "Gyrus supramarginalis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Supramarginal gyrus"
+  },
+  "Postcentral gyrus.l": {
+   "key": "Postcentral gyrus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.383,
+   "view": [
+    0.713,
+    0.7,
+    0.036
+   ],
+   "ru": "Постцентральная извилина",
+   "la": "Gyrus postcentralis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Postcentral gyrus"
+  },
+  "Postcentral sulcus.l": {
+   "key": "Postcentral sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.317,
+   "view": [
+    0.416,
+    0.844,
+    -0.337
+   ],
+   "ru": "Постцентральная борозда",
+   "la": "Sulcus postcentralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Postcentral sulcus"
+  },
+  "Precuneus.l": {
+   "key": "Precuneus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.083,
+   "view": [
+    0.241,
+    0.738,
+    -0.63
+   ],
+   "ru": "Предклинье",
+   "la": "Precuneus",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Precuneus"
+  },
+  "Superior parietal lobule.l": {
+   "key": "Superior parietal lobule",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.433,
+   "view": [
+    0.286,
+    0.735,
+    -0.614
+   ],
+   "ru": "Верхняя теменная долька",
+   "la": "Lobulus parietalis superior",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Superior parietal lobule"
+  },
+  "Intraparietal sulcus.l": {
+   "key": "Intraparietal sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.233,
+   "view": [
+    0.291,
+    0.883,
+    -0.369
+   ],
+   "ru": "Внутритеменная борозда",
+   "la": "Sulcus intraparietalis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Intraparietal sulcus"
+  },
+  "Inferior occipital gyrus and sulcus*.l": {
+   "key": "Inferior occipital gyrus and sulcus*",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.167,
+   "view": [
+    0.743,
+    -0.331,
+    -0.582
+   ],
+   "ru": "Нижняя затылочная извилина и борозда",
+   "la": "Gyrus et sulcus occipitalis inferior",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Inferior occipital gyrus and sulcus"
+  },
+  "Lingual gyrus.l": {
+   "key": "Lingual gyrus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.05,
+   "view": [
+    0.041,
+    -0.622,
+    -0.782
+   ],
+   "ru": "Язычная извилина",
+   "la": "Gyrus lingualis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Lingual gyrus"
+  },
+  "Lateral occipital gyrus (Middle occipital gyrus*).l": {
+   "key": "Lateral occipital gyrus (Middle occipital gyrus*)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.317,
+   "view": [
+    0.613,
+    -0.005,
+    -0.79
+   ],
+   "ru": "Латеральные затылочные извилины",
+   "la": "Gyri occipitales laterales",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Lateral occipital gyrus (Middle occipital gyrus"
+  },
+  "Calcarine sulcus.l": {
+   "key": "Calcarine sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    -0.817,
+    0.35,
+    -0.459
+   ],
+   "ru": "Шпорная борозда",
+   "la": "Sulcus calcarinus",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Calcarine sulcus"
+  },
+  "Cuneus.l": {
+   "key": "Cuneus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.183,
+   "view": [
+    -0.007,
+    0.07,
+    -0.998
+   ],
+   "ru": "Клин",
+   "la": "Cuneus",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Cuneus"
+  },
+  "Superior occipital gyri.l": {
+   "key": "Superior occipital gyri",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.3,
+   "view": [
+    0.22,
+    0.227,
+    -0.949
+   ],
+   "ru": "Верхние затылочные извилины",
+   "la": "Gyri occipitales superiores",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Superior occipital gyri"
+  },
+  "Lunate sulcus.l": {
+   "key": "Lunate sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.233,
+   "view": [
+    0.536,
+    0.241,
+    -0.809
+   ],
+   "ru": "Полулунная борозда",
+   "la": "Sulcus lunatus",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Lunate sulcus"
+  },
+  "Transverse occipital sulcus.l": {
+   "key": "Transverse occipital sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    0.895,
+    0.218,
+    -0.389
+   ],
+   "ru": "Поперечная затылочная борозда",
+   "la": "Sulcus occipitalis transversus",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Transverse occipital sulcus"
+  },
+  "Transverse temporal gyri.l": {
+   "key": "Transverse temporal gyri",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.033,
+   "view": [
+    0.989,
+    0.0,
+    0.149
+   ],
+   "ru": "Поперечные височные извилины",
+   "la": "Gyri temporales transversi",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Transverse temporal gyri"
+  },
+  "Temporal plane.l": {
+   "key": "Temporal plane",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.267,
+   "view": [
+    0.939,
+    0.27,
+    -0.211
+   ],
+   "ru": "Височная площадка",
+   "la": "Planum temporale",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Temporal plane"
+  },
+  "Superior temporal gyrus (Lateral part).l": {
+   "key": "Superior temporal gyrus (Lateral part)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.333,
+   "view": [
+    0.953,
+    0.004,
+    0.302
+   ],
+   "ru": "Верхняя височная извилина",
+   "la": "Gyrus temporalis superior",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Superior temporal gyrus (Lateral part"
+  },
+  "Lateral occipitotemporal gyrus.l": {
+   "key": "Lateral occipitotemporal gyrus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.1,
+   "view": [
+    0.182,
+    -0.982,
+    -0.053
+   ],
+   "ru": "Латеральная затылочно-височная извилина",
+   "la": "Gyrus occipitotemporalis lateralis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Lateral occipitotemporal gyrus"
+  },
+  "Medial occipitotemporal gyrus (Parahippocampal*).l": {
+   "key": "Medial occipitotemporal gyrus (Parahippocampal*)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.167,
+   "view": [
+    -0.257,
+    -0.894,
+    0.366
+   ],
+   "ru": "Парагиппокампальная извилина",
+   "la": "Gyrus parahippocampalis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Medial occipitotemporal gyrus (Parahippocampal"
+  },
+  "Inferior temporal sulcus.l": {
+   "key": "Inferior temporal sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.133,
+   "view": [
+    0.217,
+    -0.95,
+    -0.224
+   ],
+   "ru": "Нижняя височная борозда",
+   "la": "Sulcus temporalis inferior",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Inferior temporal sulcus"
+  },
+  "Inferior temporal gyrus.l": {
+   "key": "Inferior temporal gyrus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.25,
+   "view": [
+    0.769,
+    -0.638,
+    -0.032
+   ],
+   "ru": "Нижняя височная извилина",
+   "la": "Gyrus temporalis inferior",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Inferior temporal gyrus"
+  },
+  "Middle temporal gyrus.l": {
+   "key": "Middle temporal gyrus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.4,
+   "view": [
+    0.988,
+    -0.12,
+    -0.098
+   ],
+   "ru": "Средняя височная извилина",
+   "la": "Gyrus temporalis medius",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Middle temporal gyrus"
+  },
+  "Superior temporal sulcus.l": {
+   "key": "Superior temporal sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.133,
+   "view": [
+    0.982,
+    -0.043,
+    0.184
+   ],
+   "ru": "Верхняя височная борозда",
+   "la": "Sulcus temporalis superior",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Superior temporal sulcus"
+  },
+  "Occipitotemporal sulcus (Lateral part*).l": {
+   "key": "Occipitotemporal sulcus (Lateral part*)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Затылочно-височная борозда",
+   "la": "Sulcus occipitotemporalis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Occipitotemporal sulcus (Lateral part"
+  },
+  "Insula (Subcentral gyrus and ant. and post. sulci*).l": {
+   "key": "Insula (Subcentral gyrus and ant. and post. sulci*)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.2,
+   "view": [
+    0.959,
+    0.027,
+    0.282
+   ],
+   "ru": "Субцентральная извилина (лобно-теменная покрышка)",
+   "la": "Gyrus subcentralis (operculum frontoparietale)",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Insula (Subcentral gyrus and ant. and post. sulci"
+  },
+  "Cingulate gyrus and sulcus (Middle anterior part).l": {
+   "key": "Cingulate gyrus and sulcus (Middle anterior part)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Поясная извилина (средняя передняя часть)",
+   "la": "Gyrus cinguli",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Cingulate gyrus and sulcus (Middle anterior part"
+  },
+  "Cingulate gyrus and sulcus (Middle posterior part).l": {
+   "key": "Cingulate gyrus and sulcus (Middle posterior part)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Поясная извилина (средняя задняя часть)",
+   "la": "Gyrus cinguli",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Cingulate gyrus and sulcus (Middle posterior part"
+  },
+  "Cingulate gyrus and sulcus (Posterior dorsal part).l": {
+   "key": "Cingulate gyrus and sulcus (Posterior dorsal part)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Поясная извилина (задняя верхняя часть)",
+   "la": "Gyrus cinguli",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Cingulate gyrus and sulcus (Posterior dorsal part"
+  },
+  "Cingulate gyrus (Posteroventral part*).l": {
+   "key": "Cingulate gyrus (Posteroventral part*)",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Перешеек поясной извилины",
+   "la": "Isthmus gyri cinguli",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Cingulate gyrus (Posteroventral part"
+  },
+  "Hippocampus.r": {
+   "key": "Hippocampus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    0.539,
+    -0.728,
+    0.424
+   ],
+   "ru": "Гиппокамп",
+   "la": "Hippocampus",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Hippocampus"
+  },
+  "Hippocampus.l": {
+   "key": "Hippocampus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.1,
+   "view": [
+    -0.545,
+    -0.62,
+    0.564
+   ],
+   "ru": "Гиппокамп",
+   "la": "Hippocampus",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Hippocampus"
+  },
+  "Amygdaloid body.r": {
+   "key": "Amygdaloid body",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.267,
+   "view": [
+    0.517,
+    -0.662,
+    0.542
+   ],
+   "ru": "Миндалевидное тело",
+   "la": "Corpus amygdaloideum",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Amygdaloid body"
+  },
+  "Amygdaloid body.l": {
+   "key": "Amygdaloid body",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.283,
+   "view": [
+    -0.438,
+    -0.761,
+    0.479
+   ],
+   "ru": "Миндалевидное тело",
+   "la": "Corpus amygdaloideum",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Amygdaloid body"
+  },
+  "Septal nuclei": {
+   "key": "Septal nuclei",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.15,
+   "view": [
+    -0.015,
+    -0.73,
+    0.684
+   ],
+   "ru": "Ядра перегородки",
+   "la": "Nuclei septales",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Septal nuclei"
+  },
+  "Caudate nucleus.r": {
+   "key": "Caudate nucleus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Хвостатое ядро",
+   "la": "Nucleus caudatus",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Caudate nucleus"
+  },
+  "Caudate nucleus.l": {
+   "key": "Caudate nucleus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Хвостатое ядро",
+   "la": "Nucleus caudatus",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Caudate nucleus"
+  },
+  "Putamen.r": {
+   "key": "Putamen",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Скорлупа",
+   "la": "Putamen",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Putamen"
+  },
+  "Putamen.l": {
+   "key": "Putamen",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Скорлупа",
+   "la": "Putamen",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Putamen"
+  },
+  "Globus pallidus.r": {
+   "key": "Globus pallidus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.033,
+   "view": [
+    0.433,
+    -0.885,
+    0.174
+   ],
+   "ru": "Бледный шар",
+   "la": "Globus pallidus",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Globus pallidus"
+  },
+  "Globus pallidus.l": {
+   "key": "Globus pallidus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.033,
+   "view": [
+    -0.314,
+    -0.938,
+    0.149
+   ],
+   "ru": "Бледный шар",
+   "la": "Globus pallidus",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Globus pallidus"
+  },
+  "Lentiform nucleus.r": {
+   "key": "Lentiform nucleus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.05,
+   "view": [
+    0.166,
+    -0.893,
+    0.418
+   ],
+   "ru": "Чечевицеобразное ядро",
+   "la": "Nucleus lentiformis",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Lentiform nucleus"
+  },
+  "Lentiform nucleus.l": {
+   "key": "Lentiform nucleus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.033,
+   "view": [
+    0.195,
+    -0.98,
+    0.052
+   ],
+   "ru": "Чечевицеобразное ядро",
+   "la": "Nucleus lentiformis",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Lentiform nucleus"
+  },
+  "Corpus callosum": {
+   "key": "Corpus callosum",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    0.181,
+    -0.854,
+    0.488
+   ],
+   "ru": "Мозолистое тело",
+   "la": "Corpus callosum",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Corpus callosum"
+  },
+  "Anterior commissure": {
+   "key": "Anterior commissure",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.1,
+   "view": [
+    0.083,
+    -0.908,
+    0.411
+   ],
+   "ru": "Передняя спайка",
+   "la": "Commissura anterior",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Anterior commissure"
+  },
+  "Hippocampal commissure": {
+   "key": "Hippocampal commissure",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Спайка свода",
+   "la": "Commissura fornicis",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Hippocampal commissure"
+  },
+  "Fornix.r": {
+   "key": "Fornix",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Свод",
+   "la": "Fornix",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Fornix"
+  },
+  "Fornix.l": {
+   "key": "Fornix",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    -0.726,
+    -0.396,
+    0.562
+   ],
+   "ru": "Свод",
+   "la": "Fornix",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Fornix"
+  },
+  "Stria terminalis.r": {
+   "key": "Stria terminalis",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Терминальная полоска",
+   "la": "Stria terminalis",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Stria terminalis"
+  },
+  "Stria terminalis.l": {
+   "key": "Stria terminalis",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.033,
+   "view": [
+    -0.317,
+    -0.726,
+    0.61
+   ],
+   "ru": "Терминальная полоска",
+   "la": "Stria terminalis",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Stria terminalis"
+  },
+  "White matter of telencephalon.l": {
+   "key": "White matter of telencephalon",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    0.608,
+    -0.646,
+    0.462
+   ],
+   "ru": "Белое вещество конечного мозга",
+   "la": "Substantia alba telencephali",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "White matter of telencephalon"
+  },
+  "Lateral ventricle.r": {
+   "key": "Lateral ventricle",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Боковой желудочек",
+   "la": "Ventriculus lateralis",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Lateral ventricle"
+  },
+  "Lateral ventricle.l": {
+   "key": "Lateral ventricle",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Боковой желудочек",
+   "la": "Ventriculus lateralis",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Lateral ventricle"
+  },
+  "Septum pellucidum": {
+   "key": "Septum pellucidum",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Прозрачная перегородка",
+   "la": "Septum pellucidum",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Septum pellucidum"
+  },
+  "Lat_Fis-ant-Horizont.l": {
+   "key": "Lat_Fis-ant-Horizont",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.083,
+   "view": [
+    0.71,
+    -0.563,
+    -0.423
+   ],
+   "ru": "Передняя ветвь латеральной борозды",
+   "la": "Ramus anterior sulci lateralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Anterior ramus of lateral sulcus"
+  },
+  "Lat_Fis-post.l": {
+   "key": "Lat_Fis-post",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Задняя ветвь латеральной борозды",
+   "la": "Ramus posterior sulci lateralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Posterior ramus of lateral sulcus"
+  },
+  "Posterior transverse collateral sulcus.l": {
+   "key": "Posterior transverse collateral sulcus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    0.556,
+    -0.562,
+    -0.612
+   ],
+   "ru": "Задняя поперечная коллатеральная борозда",
+   "la": "Sulcus collateralis transversus posterior",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Posterior transverse collateral sulcus"
+  },
+  "Sulcus interm_prim-Jensen.l": {
+   "key": "Sulcus interm_prim-Jensen",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.133,
+   "view": [
+    0.788,
+    0.175,
+    -0.59
+   ],
+   "ru": "Первая промежуточная борозда (Йенсена)",
+   "la": "Sulcus intermedius primus",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "First intermediate sulcus (Jensen)"
+  },
+  "Habenula": {
+   "key": "Habenula",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Поводок",
+   "la": "Habenula",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Habenula"
+  },
+  "Optic tract.r": {
+   "key": "Optic tract",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.15,
+   "view": [
+    0.072,
+    -0.909,
+    0.411
+   ],
+   "ru": "Зрительный тракт",
+   "la": "Tractus opticus",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Optic tract"
+  },
+  "Optic tract.l": {
+   "key": "Optic tract",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.167,
+   "view": [
+    -0.078,
+    -0.892,
+    0.445
+   ],
+   "ru": "Зрительный тракт",
+   "la": "Tractus opticus",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Optic tract"
+  },
+  "Thalamus.r": {
+   "key": "Thalamus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Таламус",
+   "la": "Thalamus",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Thalamus"
+  },
+  "Thalamus.l": {
+   "key": "Thalamus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Таламус",
+   "la": "Thalamus",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Thalamus"
+  },
+  "Hypothalamus": {
+   "key": "Hypothalamus",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.15,
+   "view": [
+    -0.036,
+    -0.692,
+    0.721
+   ],
+   "ru": "Гипоталамус",
+   "la": "Hypothalamus",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Hypothalamus"
+  },
+  "Stria medullaris thalami.r": {
+   "key": "Stria medullaris thalami",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Мозговая полоска таламуса",
+   "la": "Stria medullaris thalami",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Stria medullaris thalami"
+  },
+  "Stria medullaris thalami.l": {
+   "key": "Stria medullaris thalami",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Мозговая полоска таламуса",
+   "la": "Stria medullaris thalami",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Stria medullaris thalami"
+  },
+  "Posterior commissure": {
+   "key": "Posterior commissure",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Задняя спайка",
+   "la": "Commissura posterior",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Posterior commissure"
+  },
+  "Third ventricle": {
+   "key": "Third ventricle",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Третий желудочек",
+   "la": "Ventriculus tertius",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Third ventricle"
+  },
+  "Lateral geniculate body.r": {
+   "key": "Lateral geniculate body",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Латеральное коленчатое тело",
+   "la": "Corpus geniculatum laterale",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Lateral geniculate body"
+  },
+  "Medial geniculate body.r": {
+   "key": "Medial geniculate body",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    -0.364,
+    -0.729,
+    0.579
+   ],
+   "ru": "Медиальное коленчатое тело",
+   "la": "Corpus geniculatum mediale",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Medial geniculate body"
+  },
+  "Mamillary body.l": {
+   "key": "Mamillary body",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.15,
+   "view": [
+    -0.188,
+    -0.798,
+    0.573
+   ],
+   "ru": "Сосцевидное тело",
+   "la": "Corpus mammillare",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Mamillary body"
+  },
+  "Mamillary body.r": {
+   "key": "Mamillary body",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.183,
+   "view": [
+    0.274,
+    -0.828,
+    0.489
+   ],
+   "ru": "Сосцевидное тело",
+   "la": "Corpus mammillare",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Mamillary body"
+  },
+  "Optic chiasm.r": {
+   "key": "Optic chiasm",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.4,
+   "view": [
+    -0.027,
+    -0.811,
+    0.585
+   ],
+   "ru": "Зрительный перекрёст",
+   "la": "Chiasma opticum",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Optic chiasm"
+  },
+  "Lateral geniculate body.l": {
+   "key": "Lateral geniculate body",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Латеральное коленчатое тело",
+   "la": "Corpus geniculatum laterale",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Lateral geniculate body"
+  },
+  "Medial geniculate body.l": {
+   "key": "Medial geniculate body",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    0.181,
+    -0.854,
+    0.488
+   ],
+   "ru": "Медиальное коленчатое тело",
+   "la": "Corpus geniculatum mediale",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Medial geniculate body"
+  },
+  "Optic chiasm.l": {
+   "key": "Optic chiasm",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.433,
+   "view": [
+    0.04,
+    -0.883,
+    0.469
+   ],
+   "ru": "Зрительный перекрёст",
+   "la": "Chiasma opticum",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "Optic chiasm"
+  },
+  "Base of peduncle.r": {
+   "key": "Base of peduncle",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.233,
+   "view": [
+    0.093,
+    -0.727,
+    0.68
+   ],
+   "ru": "Основание ножки мозга",
+   "la": "Basis pedunculi cerebri",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Base of peduncle"
+  },
+  "Base of peduncle.l": {
+   "key": "Base of peduncle",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.267,
+   "view": [
+    -0.067,
+    -0.775,
+    0.629
+   ],
+   "ru": "Основание ножки мозга",
+   "la": "Basis pedunculi cerebri",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Base of peduncle"
+  },
+  "Nucleus of oculomotor nerve.l": {
+   "key": "Nucleus of oculomotor nerve",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Ядро глазодвигательного нерва",
+   "la": "Nucleus nervi oculomotorii",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Nucleus of oculomotor nerve"
+  },
+  "Nucleus of oculomotor nerve.r": {
+   "key": "Nucleus of oculomotor nerve",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Ядро глазодвигательного нерва",
+   "la": "Nucleus nervi oculomotorii",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Nucleus of oculomotor nerve"
+  },
+  "Accessory nucleus of oculomotor nerve.r": {
+   "key": "Accessory nucleus of oculomotor nerve",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Добавочное ядро глазодвигательного нерва",
+   "la": "Nucleus accessorius nervi oculomotorii",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Accessory nucleus of oculomotor nerve"
+  },
+  "Accessory nucleus of oculomotor nerve.l": {
+   "key": "Accessory nucleus of oculomotor nerve",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Добавочное ядро глазодвигательного нерва",
+   "la": "Nucleus accessorius nervi oculomotorii",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Accessory nucleus of oculomotor nerve"
+  },
+  "Red nucleus.l": {
+   "key": "Red nucleus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Красное ядро",
+   "la": "Nucleus ruber",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Red nucleus"
+  },
+  "Red nucleus.r": {
+   "key": "Red nucleus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Красное ядро",
+   "la": "Nucleus ruber",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Red nucleus"
+  },
+  "Aqueduct of midbrain": {
+   "key": "Aqueduct of midbrain",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Водопровод среднего мозга",
+   "la": "Aqueductus mesencephali",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Aqueduct of midbrain"
+  },
+  "Superior colliculus.r": {
+   "key": "Superior colliculus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхний холмик",
+   "la": "Colliculus superior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Superior colliculus"
+  },
+  "Superior colliculus.l": {
+   "key": "Superior colliculus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхний холмик",
+   "la": "Colliculus superior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Superior colliculus"
+  },
+  "Inferior colliculus.r": {
+   "key": "Inferior colliculus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Нижний холмик",
+   "la": "Colliculus inferior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Inferior colliculus"
+  },
+  "Inferior colliculus.l": {
+   "key": "Inferior colliculus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Нижний холмик",
+   "la": "Colliculus inferior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Inferior colliculus"
+  },
+  "Midbrain.r": {
+   "key": "Midbrain",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.05,
+   "view": [
+    0.295,
+    -0.715,
+    0.633
+   ],
+   "ru": "Средний мозг",
+   "la": "Mesencephalon",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Midbrain"
+  },
+  "Interpeduncular fossa.l": {
+   "key": "Interpeduncular fossa",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.032,
+   "view": [
+    -0.364,
+    -0.729,
+    0.579
+   ],
+   "ru": "Межножковая ямка",
+   "la": "Fossa interpeduncularis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Interpeduncular fossa"
+  },
+  "Interpeduncular fossa.r": {
+   "key": "Interpeduncular fossa",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.065,
+   "view": [
+    0.406,
+    -0.772,
+    0.489
+   ],
+   "ru": "Межножковая ямка",
+   "la": "Fossa interpeduncularis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Interpeduncular fossa"
+  },
+  "Midbrain.l": {
+   "key": "Midbrain",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.067,
+   "view": [
+    -0.201,
+    -0.694,
+    0.691
+   ],
+   "ru": "Средний мозг",
+   "la": "Mesencephalon",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Midbrain"
+  },
+  "Vestibular nuclei.l": {
+   "key": "Vestibular nuclei",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Вестибулярные ядра",
+   "la": "Nuclei vestibulares",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Vestibular nuclei"
+  },
+  "Vestibular nuclei.r": {
+   "key": "Vestibular nuclei",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Вестибулярные ядра",
+   "la": "Nuclei vestibulares",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Vestibular nuclei"
+  },
+  "Nucleus of abducens nerve.l": {
+   "key": "Nucleus of abducens nerve",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Ядро отводящего нерва",
+   "la": "Nucleus nervi abducentis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Nucleus of abducens nerve"
+  },
+  "Nucleus of abducens nerve.r": {
+   "key": "Nucleus of abducens nerve",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Ядро отводящего нерва",
+   "la": "Nucleus nervi abducentis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Nucleus of abducens nerve"
+  },
+  "Motor nucleus of facial nerve.l": {
+   "key": "Motor nucleus of facial nerve",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Двигательное ядро лицевого нерва",
+   "la": "Nucleus motorius nervi facialis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Motor nucleus of facial nerve"
+  },
+  "Motor nucleus of facial nerve.r": {
+   "key": "Motor nucleus of facial nerve",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Двигательное ядро лицевого нерва",
+   "la": "Nucleus motorius nervi facialis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Motor nucleus of facial nerve"
+  },
+  "Superior salivatory nucleus.l": {
+   "key": "Superior salivatory nucleus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхнее слюноотделительное ядро",
+   "la": "Nucleus salivatorius superior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Superior salivatory nucleus"
+  },
+  "Superior salivatory nucleus.r": {
+   "key": "Superior salivatory nucleus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхнее слюноотделительное ядро",
+   "la": "Nucleus salivatorius superior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Superior salivatory nucleus"
+  },
+  "Pons.r": {
+   "key": "Pons",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.433,
+   "view": [
+    -0.19,
+    -0.68,
+    0.709
+   ],
+   "ru": "Мост",
+   "la": "Pons",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Pons"
+  },
+  "Pons.l": {
+   "key": "Pons",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.367,
+   "view": [
+    0.095,
+    -0.723,
+    0.685
+   ],
+   "ru": "Мост",
+   "la": "Pons",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Pons"
+  },
+  "Fourth ventricle": {
+   "key": "Fourth ventricle",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.25,
+   "view": [
+    -0.113,
+    -0.981,
+    0.16
+   ],
+   "ru": "Четвёртый желудочек",
+   "la": "Ventriculus quartus",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Fourth ventricle"
+  },
+  "Anterior cochlear nucleus.l": {
+   "key": "Anterior cochlear nucleus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Переднее улитковое ядро",
+   "la": "Nucleus cochlearis anterior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Anterior cochlear nucleus"
+  },
+  "Medulla oblongata.l": {
+   "key": "Medulla oblongata",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.583,
+   "view": [
+    0.57,
+    -0.688,
+    0.449
+   ],
+   "ru": "Продолговатый мозг",
+   "la": "Medulla oblongata",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Medulla oblongata"
+  },
+  "Pyramid of medulla oblongata.l": {
+   "key": "Pyramid of medulla oblongata",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Пирамида продолговатого мозга",
+   "la": "Pyramis medullae oblongatae",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Pyramid of medulla oblongata"
+  },
+  "Olive.r": {
+   "key": "Olive",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.25,
+   "view": [
+    -0.655,
+    -0.649,
+    0.388
+   ],
+   "ru": "Олива",
+   "la": "Oliva",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Olive"
+  },
+  "Olive.l": {
+   "key": "Olive",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.3,
+   "view": [
+    0.583,
+    -0.66,
+    0.474
+   ],
+   "ru": "Олива",
+   "la": "Oliva",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Olive"
+  },
+  "Pyramid of medulla oblongata.r": {
+   "key": "Pyramid of medulla oblongata",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Пирамида продолговатого мозга",
+   "la": "Pyramis medullae oblongatae",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Pyramid of medulla oblongata"
+  },
+  "Wing of central lobule.l": {
+   "key": "Wing of central lobule",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Крыло центральной дольки",
+   "la": "Ala lobuli centralis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Wing of central lobule"
+  },
+  "Uvula of vermis": {
+   "key": "Uvula of vermis",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.15,
+   "view": [
+    -0.05,
+    -0.919,
+    -0.39
+   ],
+   "ru": "Язычок червя",
+   "la": "Uvula vermis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Uvula of vermis"
+  },
+  "Tuber of vermis": {
+   "key": "Tuber of vermis",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.083,
+   "view": [
+    -0.027,
+    -0.941,
+    -0.337
+   ],
+   "ru": "Бугор червя",
+   "la": "Tuber vermis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Tuber of vermis"
+  },
+  "Tonsil of cerebellum.l": {
+   "key": "Tonsil of cerebellum",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.483,
+   "view": [
+    0.048,
+    -0.997,
+    -0.052
+   ],
+   "ru": "Миндалина мозжечка",
+   "la": "Tonsilla cerebelli",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Tonsil of cerebellum"
+  },
+  "Superior semilunar lobule.l": {
+   "key": "Superior semilunar lobule",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.367,
+   "view": [
+    0.709,
+    -0.419,
+    -0.567
+   ],
+   "ru": "Верхняя полулунная долька",
+   "la": "Lobulus semilunaris superior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Superior semilunar lobule"
+  },
+  "Superior cerebellar peduncle.l": {
+   "key": "Superior cerebellar peduncle",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.083,
+   "view": [
+    0.541,
+    -0.634,
+    0.553
+   ],
+   "ru": "Верхняя мозжечковая ножка",
+   "la": "Pedunculus cerebellaris superior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Superior cerebellar peduncle"
+  },
+  "Pyramis of vermis": {
+   "key": "Pyramis of vermis",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.233,
+   "view": [
+    0.02,
+    -0.873,
+    -0.487
+   ],
+   "ru": "Пирамида червя",
+   "la": "Pyramis vermis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Pyramis of vermis"
+  },
+  "Posterior quadrangular lobule.l": {
+   "key": "Posterior quadrangular lobule",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.183,
+   "view": [
+    0.633,
+    -0.577,
+    0.517
+   ],
+   "ru": "Задняя четырёхугольная долька",
+   "la": "Lobulus quadrangularis posterior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Posterior quadrangular lobule"
+  },
+  "Peduncle of flocculus.l": {
+   "key": "Peduncle of flocculus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.25,
+   "view": [
+    0.768,
+    -0.61,
+    0.195
+   ],
+   "ru": "Ножка клочка",
+   "la": "Pedunculus flocculi",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Peduncle of flocculus"
+  },
+  "Nodule of vermis": {
+   "key": "Nodule of vermis",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.15,
+   "view": [
+    -0.026,
+    -0.891,
+    0.453
+   ],
+   "ru": "Узелок",
+   "la": "Nodulus",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Nodule of vermis"
+  },
+  "Lingula of cerebellum": {
+   "key": "Lingula of cerebellum",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Язычок мозжечка",
+   "la": "Lingula cerebelli",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Lingula of cerebellum"
+  },
+  "Inferior semilunar lobule.l": {
+   "key": "Inferior semilunar lobule",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.517,
+   "view": [
+    0.314,
+    -0.887,
+    -0.338
+   ],
+   "ru": "Нижняя полулунная долька",
+   "la": "Lobulus semilunaris inferior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Inferior semilunar lobule"
+  },
+  "Gracile lobule.l": {
+   "key": "Gracile lobule",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.383,
+   "view": [
+    0.193,
+    -0.962,
+    -0.191
+   ],
+   "ru": "Тонкая долька",
+   "la": "Lobulus gracilis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Gracile lobule"
+  },
+  "Folium of vermis": {
+   "key": "Folium of vermis",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.067,
+   "view": [
+    -0.208,
+    -0.432,
+    -0.878
+   ],
+   "ru": "Листок червя",
+   "la": "Folium vermis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Folium of vermis"
+  },
+  "Flocculus.l": {
+   "key": "Flocculus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.65,
+   "view": [
+    0.119,
+    -0.683,
+    0.72
+   ],
+   "ru": "Клочок",
+   "la": "Flocculus",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Flocculus"
+  },
+  "Declive": {
+   "key": "Declive",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.05,
+   "view": [
+    -0.263,
+    -0.608,
+    -0.749
+   ],
+   "ru": "Скат",
+   "la": "Declive",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Declive"
+  },
+  "Culmen": {
+   "key": "Culmen",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Вершина",
+   "la": "Culmen",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Culmen"
+  },
+  "Central lobule": {
+   "key": "Central lobule",
+   "side": null,
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Центральная долька",
+   "la": "Lobulus centralis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Central lobule"
+  },
+  "Biventral lobule.l": {
+   "key": "Biventral lobule",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.367,
+   "view": [
+    0.327,
+    -0.91,
+    0.253
+   ],
+   "ru": "Двубрюшная долька",
+   "la": "Lobulus biventer",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Biventral lobule"
+  },
+  "Anterior quadrangular lobule.l": {
+   "key": "Anterior quadrangular lobule",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.067,
+   "view": [
+    0.347,
+    -0.833,
+    0.431
+   ],
+   "ru": "Передняя четырёхугольная долька",
+   "la": "Lobulus quadrangularis anterior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Anterior quadrangular lobule"
+  },
+  "Temporal pole.r": {
+   "key": "Temporal pole",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.633,
+   "view": [
+    -0.175,
+    -0.897,
+    0.406
+   ],
+   "ru": "Височный полюс",
+   "la": "Polus temporalis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Temporal pole"
+  },
+  "Occipital pole.r": {
+   "key": "Occipital pole",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.367,
+   "view": [
+    -0.308,
+    -0.212,
+    -0.927
+   ],
+   "ru": "Затылочный полюс",
+   "la": "Polus occipitalis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Occipital pole"
+  },
+  "Central sulcus.r": {
+   "key": "Central sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.183,
+   "view": [
+    -0.272,
+    0.931,
+    0.244
+   ],
+   "ru": "Центральная борозда",
+   "la": "Sulcus centralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Central sulcus"
+  },
+  "Parieto-occipital sulcus.r": {
+   "key": "Parieto-occipital sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.117,
+   "view": [
+    -0.015,
+    0.372,
+    -0.928
+   ],
+   "ru": "Теменно-затылочная борозда",
+   "la": "Sulcus parietooccipitalis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Parieto-occipital sulcus"
+  },
+  "Subparietal sulcus.r": {
+   "key": "Subparietal sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Подтеменная борозда",
+   "la": "Sulcus subparietalis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Subparietal sulcus"
+  },
+  "Cingulate sulcus (Marginal part*).r": {
+   "key": "Cingulate sulcus (Marginal part*)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.067,
+   "view": [
+    0.316,
+    0.854,
+    -0.413
+   ],
+   "ru": "Краевая ветвь поясной борозды",
+   "la": "Ramus marginalis sulci cinguli",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Cingulate sulcus (Marginal part"
+  },
+  "Circular sulcus of insula.r": {
+   "key": "Circular sulcus of insula",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    -0.726,
+    -0.396,
+    0.562
+   ],
+   "ru": "Круговая борозда островка",
+   "la": "Sulcus circularis insulae",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Circular sulcus of insula"
+  },
+  "Collateral sulcus.r": {
+   "key": "Collateral sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.033,
+   "view": [
+    -0.171,
+    -0.852,
+    -0.495
+   ],
+   "ru": "Коллатеральная борозда",
+   "la": "Sulcus collateralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Collateral sulcus"
+  },
+  "Anterior occipital sulcus*.r": {
+   "key": "Anterior occipital sulcus*",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.083,
+   "view": [
+    -0.684,
+    -0.135,
+    -0.717
+   ],
+   "ru": "Передняя затылочная борозда",
+   "la": "Sulcus occipitalis anterior",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Anterior occipital sulcus"
+  },
+  "Opercular part of inferior frontal gyrus.r": {
+   "key": "Opercular part of inferior frontal gyrus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.2,
+   "view": [
+    -0.956,
+    0.233,
+    0.179
+   ],
+   "ru": "Покрышечная часть нижней лобной извилины",
+   "la": "Pars opercularis gyri frontalis inferioris",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Opercular part of inferior frontal gyrus"
+  },
+  "Orbital part of  inferior frontal gyrus.r": {
+   "key": "Orbital part of  inferior frontal gyrus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.367,
+   "view": [
+    -0.895,
+    -0.424,
+    0.14
+   ],
+   "ru": "Глазничная часть нижней лобной извилины",
+   "la": "Pars orbitalis gyri frontalis inferioris",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Orbital part of inferior frontal gyrus"
+  },
+  "Triangular part of inferior frontal gyrus.r": {
+   "key": "Triangular part of inferior frontal gyrus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.367,
+   "view": [
+    -0.964,
+    0.159,
+    0.211
+   ],
+   "ru": "Треугольная часть нижней лобной извилины",
+   "la": "Pars triangularis gyri frontalis inferioris",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Triangular part of inferior frontal gyrus"
+  },
+  "Orbital gyri (Frontomarginal gyrus and sulcus*).r": {
+   "key": "Orbital gyri (Frontomarginal gyrus and sulcus*)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.4,
+   "view": [
+    -0.334,
+    -0.184,
+    0.924
+   ],
+   "ru": "Лобно-краевая извилина и борозда",
+   "la": "Gyrus et sulcus frontomarginalis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Orbital gyri (Frontomarginal gyrus and sulcus"
+  },
+  "Paracentral gyrus and sulcus*.r": {
+   "key": "Paracentral gyrus and sulcus*",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.35,
+   "view": [
+    -0.061,
+    0.925,
+    -0.374
+   ],
+   "ru": "Парацентральная долька",
+   "la": "Lobulus paracentralis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Paracentral gyrus and sulcus"
+  },
+  "Transverse frontopolar gyrus and sulcus*.r": {
+   "key": "Transverse frontopolar gyrus and sulcus*",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.333,
+   "view": [
+    -0.1,
+    0.034,
+    0.994
+   ],
+   "ru": "Поперечная лобно-полюсная извилина и борозда",
+   "la": "Gyrus et sulcus frontopolaris transversus",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Transverse frontopolar gyrus and sulcus"
+  },
+  "Straight gyrus (Gyrus rectus).r": {
+   "key": "Straight gyrus (Gyrus rectus)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.317,
+   "view": [
+    0.032,
+    -0.694,
+    0.719
+   ],
+   "ru": "Прямая извилина",
+   "la": "Gyrus rectus",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Straight gyrus (Gyrus rectus"
+  },
+  "Lat_Fis-ant-Vertical.r": {
+   "key": "Lat_Fis-ant-Vertical",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.083,
+   "view": [
+    -0.975,
+    -0.029,
+    -0.218
+   ],
+   "ru": "Восходящая ветвь латеральной борозды",
+   "la": "Ramus ascendens sulci lateralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Ascending ramus of lateral sulcus"
+  },
+  "Inferior frontal sulcus.r": {
+   "key": "Inferior frontal sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.117,
+   "view": [
+    -0.766,
+    0.382,
+    0.516
+   ],
+   "ru": "Нижняя лобная борозда",
+   "la": "Sulcus frontalis inferior",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Inferior frontal sulcus"
+  },
+  "Middle frontal gyrus.r": {
+   "key": "Middle frontal gyrus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.317,
+   "view": [
+    -0.504,
+    0.723,
+    0.472
+   ],
+   "ru": "Средняя лобная извилина",
+   "la": "Gyrus frontalis medius",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Middle frontal gyrus"
+  },
+  "Orbital gyri.r": {
+   "key": "Orbital gyri",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.367,
+   "view": [
+    -0.284,
+    -0.801,
+    0.527
+   ],
+   "ru": "Глазничные извилины",
+   "la": "Gyri orbitales",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Orbital gyri"
+  },
+  "Precentral gyrus.r": {
+   "key": "Precentral gyrus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.3,
+   "view": [
+    -0.871,
+    0.481,
+    0.103
+   ],
+   "ru": "Предцентральная извилина",
+   "la": "Gyrus precentralis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Precentral gyrus"
+  },
+  "Superior frontal gyrus.r": {
+   "key": "Superior frontal gyrus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.4,
+   "view": [
+    -0.482,
+    0.775,
+    0.409
+   ],
+   "ru": "Верхняя лобная извилина",
+   "la": "Gyrus frontalis superior",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Superior frontal gyrus"
+  },
+  "Superior frontal sulcus.r": {
+   "key": "Superior frontal sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.283,
+   "view": [
+    -0.595,
+    0.782,
+    0.183
+   ],
+   "ru": "Верхняя лобная борозда",
+   "la": "Sulcus frontalis superior",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Superior frontal sulcus"
+  },
+  "Paracentral sulcus.r": {
+   "key": "Paracentral sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.183,
+   "view": [
+    -0.448,
+    0.641,
+    0.623
+   ],
+   "ru": "Парацентральная борозда",
+   "la": "Sulcus paracentralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Paracentral sulcus"
+  },
+  "Orbital sulci (H-shaped orbital sulci*).r": {
+   "key": "Orbital sulci (H-shaped orbital sulci*)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.367,
+   "view": [
+    -0.274,
+    -0.844,
+    0.46
+   ],
+   "ru": "Глазничные борозды",
+   "la": "Sulci orbitales",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Orbital sulci (H-shaped orbital sulci"
+  },
+  "Orbital sulci (Lateral Orbital sulcus*).r": {
+   "key": "Orbital sulci (Lateral Orbital sulcus*)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.35,
+   "view": [
+    -0.934,
+    0.031,
+    0.356
+   ],
+   "ru": "Латеральная глазничная борозда",
+   "la": "Sulcus orbitalis lateralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Orbital sulci (Lateral Orbital sulcus"
+  },
+  "Olfactory sulcus.r": {
+   "key": "Olfactory sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.217,
+   "view": [
+    0.095,
+    -0.975,
+    0.2
+   ],
+   "ru": "Обонятельная борозда",
+   "la": "Sulcus olfactorius",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Olfactory sulcus"
+  },
+  "Precentral sulcus (inferior part)*.r": {
+   "key": "Precentral sulcus (inferior part)*",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.1,
+   "view": [
+    -0.814,
+    0.447,
+    0.37
+   ],
+   "ru": "Предцентральная борозда (нижняя часть)",
+   "la": "Sulcus precentralis (pars inferior)",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Precentral sulcus (inferior part)"
+  },
+  "Precentral sulcus (Superior part)*.r": {
+   "key": "Precentral sulcus (Superior part)*",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.083,
+   "view": [
+    -0.221,
+    0.968,
+    0.121
+   ],
+   "ru": "Предцентральная борозда (верхняя часть)",
+   "la": "Sulcus precentralis (pars superior)",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Precentral sulcus (Superior part)"
+  },
+  "Angular gyrus.r": {
+   "key": "Angular gyrus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.283,
+   "view": [
+    -0.41,
+    0.593,
+    -0.694
+   ],
+   "ru": "Угловая извилина",
+   "la": "Gyrus angularis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Angular gyrus"
+  },
+  "Supramarginal gyrus.r": {
+   "key": "Supramarginal gyrus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.35,
+   "view": [
+    -0.881,
+    0.44,
+    -0.177
+   ],
+   "ru": "Надкраевая извилина",
+   "la": "Gyrus supramarginalis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Supramarginal gyrus"
+  },
+  "Postcentral gyrus.r": {
+   "key": "Postcentral gyrus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.4,
+   "view": [
+    -0.756,
+    0.652,
+    0.061
+   ],
+   "ru": "Постцентральная извилина",
+   "la": "Gyrus postcentralis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Postcentral gyrus"
+  },
+  "Postcentral sulcus.r": {
+   "key": "Postcentral sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.267,
+   "view": [
+    -0.746,
+    0.632,
+    -0.209
+   ],
+   "ru": "Постцентральная борозда",
+   "la": "Sulcus postcentralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Postcentral sulcus"
+  },
+  "Precuneus.r": {
+   "key": "Precuneus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.117,
+   "view": [
+    -0.44,
+    0.678,
+    -0.589
+   ],
+   "ru": "Предклинье",
+   "la": "Precuneus",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Precuneus"
+  },
+  "Superior parietal lobule.r": {
+   "key": "Superior parietal lobule",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.383,
+   "view": [
+    -0.284,
+    0.654,
+    -0.701
+   ],
+   "ru": "Верхняя теменная долька",
+   "la": "Lobulus parietalis superior",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Superior parietal lobule"
+  },
+  "Intraparietal sulcus.r": {
+   "key": "Intraparietal sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.2,
+   "view": [
+    -0.192,
+    0.885,
+    -0.424
+   ],
+   "ru": "Внутритеменная борозда",
+   "la": "Sulcus intraparietalis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Intraparietal sulcus"
+  },
+  "Inferior occipital gyrus and sulcus*.r": {
+   "key": "Inferior occipital gyrus and sulcus*",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.25,
+   "view": [
+    -0.743,
+    -0.299,
+    -0.598
+   ],
+   "ru": "Нижняя затылочная извилина и борозда",
+   "la": "Gyrus et sulcus occipitalis inferior",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Inferior occipital gyrus and sulcus"
+  },
+  "Lingual gyrus.r": {
+   "key": "Lingual gyrus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.05,
+   "view": [
+    -0.026,
+    -0.42,
+    -0.907
+   ],
+   "ru": "Язычная извилина",
+   "la": "Gyrus lingualis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Lingual gyrus"
+  },
+  "Lateral occipital gyrus (Middle occipital gyrus*).r": {
+   "key": "Lateral occipital gyrus (Middle occipital gyrus*)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.35,
+   "view": [
+    -0.686,
+    0.159,
+    -0.71
+   ],
+   "ru": "Латеральные затылочные извилины",
+   "la": "Gyri occipitales laterales",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Lateral occipital gyrus (Middle occipital gyrus"
+  },
+  "Calcarine sulcus.r": {
+   "key": "Calcarine sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    0.83,
+    0.044,
+    -0.556
+   ],
+   "ru": "Шпорная борозда",
+   "la": "Sulcus calcarinus",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Calcarine sulcus"
+  },
+  "Cuneus.r": {
+   "key": "Cuneus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.083,
+   "view": [
+    -0.373,
+    0.232,
+    -0.898
+   ],
+   "ru": "Клин",
+   "la": "Cuneus",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Cuneus"
+  },
+  "Superior occipital gyri.r": {
+   "key": "Superior occipital gyri",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.333,
+   "view": [
+    -0.276,
+    0.348,
+    -0.896
+   ],
+   "ru": "Верхние затылочные извилины",
+   "la": "Gyri occipitales superiores",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Superior occipital gyri"
+  },
+  "Lunate sulcus.r": {
+   "key": "Lunate sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.167,
+   "view": [
+    -0.524,
+    0.111,
+    -0.844
+   ],
+   "ru": "Полулунная борозда",
+   "la": "Sulcus lunatus",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Lunate sulcus"
+  },
+  "Transverse occipital sulcus.r": {
+   "key": "Transverse occipital sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.033,
+   "view": [
+    -0.226,
+    0.608,
+    -0.761
+   ],
+   "ru": "Поперечная затылочная борозда",
+   "la": "Sulcus occipitalis transversus",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Transverse occipital sulcus"
+  },
+  "Transverse temporal gyri.r": {
+   "key": "Transverse temporal gyri",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    -0.962,
+    0.271,
+    -0.04
+   ],
+   "ru": "Поперечные височные извилины",
+   "la": "Gyri temporales transversi",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Transverse temporal gyri"
+  },
+  "Temporal plane.r": {
+   "key": "Temporal plane",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.3,
+   "view": [
+    -0.909,
+    0.308,
+    -0.281
+   ],
+   "ru": "Височная площадка",
+   "la": "Planum temporale",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Temporal plane"
+  },
+  "Superior temporal gyrus (Lateral part).r": {
+   "key": "Superior temporal gyrus (Lateral part)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.367,
+   "view": [
+    -0.952,
+    -0.079,
+    0.295
+   ],
+   "ru": "Верхняя височная извилина",
+   "la": "Gyrus temporalis superior",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Superior temporal gyrus (Lateral part"
+  },
+  "Lateral occipitotemporal gyrus.r": {
+   "key": "Lateral occipitotemporal gyrus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.083,
+   "view": [
+    -0.653,
+    -0.748,
+    0.12
+   ],
+   "ru": "Латеральная затылочно-височная извилина",
+   "la": "Gyrus occipitotemporalis lateralis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Lateral occipitotemporal gyrus"
+  },
+  "Medial occipitotemporal gyrus (Parahippocampal*).r": {
+   "key": "Medial occipitotemporal gyrus (Parahippocampal*)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.183,
+   "view": [
+    -0.125,
+    -0.945,
+    0.302
+   ],
+   "ru": "Парагиппокампальная извилина",
+   "la": "Gyrus parahippocampalis",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Medial occipitotemporal gyrus (Parahippocampal"
+  },
+  "Inferior temporal sulcus.r": {
+   "key": "Inferior temporal sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.183,
+   "view": [
+    -0.074,
+    -0.992,
+    -0.102
+   ],
+   "ru": "Нижняя височная борозда",
+   "la": "Sulcus temporalis inferior",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Inferior temporal sulcus"
+  },
+  "Inferior temporal gyrus.r": {
+   "key": "Inferior temporal gyrus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.4,
+   "view": [
+    -0.891,
+    -0.392,
+    -0.229
+   ],
+   "ru": "Нижняя височная извилина",
+   "la": "Gyrus temporalis inferior",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Inferior temporal gyrus"
+  },
+  "Middle temporal gyrus.r": {
+   "key": "Middle temporal gyrus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.35,
+   "view": [
+    -0.978,
+    -0.101,
+    -0.185
+   ],
+   "ru": "Средняя височная извилина",
+   "la": "Gyrus temporalis medius",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Middle temporal gyrus"
+  },
+  "Superior temporal sulcus.r": {
+   "key": "Superior temporal sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.083,
+   "view": [
+    -0.974,
+    0.138,
+    0.179
+   ],
+   "ru": "Верхняя височная борозда",
+   "la": "Sulcus temporalis superior",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Superior temporal sulcus"
+  },
+  "Occipitotemporal sulcus (Lateral part*).r": {
+   "key": "Occipitotemporal sulcus (Lateral part*)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Затылочно-височная борозда",
+   "la": "Sulcus occipitotemporalis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Occipitotemporal sulcus (Lateral part"
+  },
+  "Insula (Subcentral gyrus and ant. and post. sulci*).r": {
+   "key": "Insula (Subcentral gyrus and ant. and post. sulci*)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.183,
+   "view": [
+    -0.989,
+    0.029,
+    0.145
+   ],
+   "ru": "Субцентральная извилина (лобно-теменная покрышка)",
+   "la": "Gyrus subcentralis (operculum frontoparietale)",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Insula (Subcentral gyrus and ant. and post. sulci"
+  },
+  "Cingulate gyrus and sulcus (Middle anterior part).r": {
+   "key": "Cingulate gyrus and sulcus (Middle anterior part)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Поясная извилина (средняя передняя часть)",
+   "la": "Gyrus cinguli",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Cingulate gyrus and sulcus (Middle anterior part"
+  },
+  "Cingulate gyrus and sulcus (Middle posterior part).r": {
+   "key": "Cingulate gyrus and sulcus (Middle posterior part)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Поясная извилина (средняя задняя часть)",
+   "la": "Gyrus cinguli",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Cingulate gyrus and sulcus (Middle posterior part"
+  },
+  "Cingulate gyrus and sulcus (Posterior dorsal part).r": {
+   "key": "Cingulate gyrus and sulcus (Posterior dorsal part)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Поясная извилина (задняя верхняя часть)",
+   "la": "Gyrus cinguli",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Cingulate gyrus and sulcus (Posterior dorsal part"
+  },
+  "Cingulate gyrus (Posteroventral part*).r": {
+   "key": "Cingulate gyrus (Posteroventral part*)",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Перешеек поясной извилины",
+   "la": "Isthmus gyri cinguli",
+   "kind": "g",
+   "region": "b_cortex",
+   "en": "Cingulate gyrus (Posteroventral part"
+  },
+  "White matter of telencephalon.r": {
+   "key": "White matter of telencephalon",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.067,
+   "view": [
+    0.75,
+    0.014,
+    0.661
+   ],
+   "ru": "Белое вещество конечного мозга",
+   "la": "Substantia alba telencephali",
+   "kind": "c",
+   "region": "b_deep",
+   "en": "White matter of telencephalon"
+  },
+  "Lat_Fis-ant-Horizont.r": {
+   "key": "Lat_Fis-ant-Horizont",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.067,
+   "view": [
+    -0.662,
+    -0.583,
+    -0.47
+   ],
+   "ru": "Передняя ветвь латеральной борозды",
+   "la": "Ramus anterior sulci lateralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Anterior ramus of lateral sulcus"
+  },
+  "Lat_Fis-post.r": {
+   "key": "Lat_Fis-post",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Задняя ветвь латеральной борозды",
+   "la": "Ramus posterior sulci lateralis",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Posterior ramus of lateral sulcus"
+  },
+  "Posterior transverse collateral sulcus.r": {
+   "key": "Posterior transverse collateral sulcus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    -0.931,
+    -0.271,
+    -0.245
+   ],
+   "ru": "Задняя поперечная коллатеральная борозда",
+   "la": "Sulcus collateralis transversus posterior",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "Posterior transverse collateral sulcus"
+  },
+  "Sulcus interm_prim-Jensen.r": {
+   "key": "Sulcus interm_prim-Jensen",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.117,
+   "view": [
+    -0.822,
+    0.067,
+    -0.566
+   ],
+   "ru": "Первая промежуточная борозда (Йенсена)",
+   "la": "Sulcus intermedius primus",
+   "kind": "s",
+   "region": "b_cortex",
+   "en": "First intermediate sulcus (Jensen)"
+  },
+  "Wing of central lobule.r": {
+   "key": "Wing of central lobule",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Крыло центральной дольки",
+   "la": "Ala lobuli centralis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Wing of central lobule"
+  },
+  "Tonsil of cerebellum.r": {
+   "key": "Tonsil of cerebellum",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.45,
+   "view": [
+    0.013,
+    -0.97,
+    0.243
+   ],
+   "ru": "Миндалина мозжечка",
+   "la": "Tonsilla cerebelli",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Tonsil of cerebellum"
+  },
+  "Superior semilunar lobule.r": {
+   "key": "Superior semilunar lobule",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.467,
+   "view": [
+    -0.758,
+    -0.486,
+    -0.435
+   ],
+   "ru": "Верхняя полулунная долька",
+   "la": "Lobulus semilunaris superior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Superior semilunar lobule"
+  },
+  "Superior cerebellar peduncle.r": {
+   "key": "Superior cerebellar peduncle",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.083,
+   "view": [
+    -0.42,
+    -0.767,
+    0.486
+   ],
+   "ru": "Верхняя мозжечковая ножка",
+   "la": "Pedunculus cerebellaris superior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Superior cerebellar peduncle"
+  },
+  "Posterior quadrangular lobule.r": {
+   "key": "Posterior quadrangular lobule",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.267,
+   "view": [
+    -0.818,
+    -0.466,
+    0.338
+   ],
+   "ru": "Задняя четырёхугольная долька",
+   "la": "Lobulus quadrangularis posterior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Posterior quadrangular lobule"
+  },
+  "Peduncle of flocculus.r": {
+   "key": "Peduncle of flocculus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.283,
+   "view": [
+    -0.57,
+    -0.714,
+    0.406
+   ],
+   "ru": "Ножка клочка",
+   "la": "Pedunculus flocculi",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Peduncle of flocculus"
+  },
+  "Inferior semilunar lobule.r": {
+   "key": "Inferior semilunar lobule",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.533,
+   "view": [
+    -0.5,
+    -0.865,
+    -0.042
+   ],
+   "ru": "Нижняя полулунная долька",
+   "la": "Lobulus semilunaris inferior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Inferior semilunar lobule"
+  },
+  "Gracile lobule.r": {
+   "key": "Gracile lobule",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.35,
+   "view": [
+    -0.393,
+    -0.917,
+    0.065
+   ],
+   "ru": "Тонкая долька",
+   "la": "Lobulus gracilis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Gracile lobule"
+  },
+  "Flocculus.r": {
+   "key": "Flocculus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.583,
+   "view": [
+    -0.163,
+    -0.72,
+    0.674
+   ],
+   "ru": "Клочок",
+   "la": "Flocculus",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Flocculus"
+  },
+  "Biventral lobule.r": {
+   "key": "Biventral lobule",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.45,
+   "view": [
+    -0.422,
+    -0.819,
+    0.39
+   ],
+   "ru": "Двубрюшная долька",
+   "la": "Lobulus biventer",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Biventral lobule"
+  },
+  "Anterior quadrangular lobule.r": {
+   "key": "Anterior quadrangular lobule",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.067,
+   "view": [
+    -0.294,
+    -0.686,
+    0.666
+   ],
+   "ru": "Передняя четырёхугольная долька",
+   "la": "Lobulus quadrangularis anterior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Anterior quadrangular lobule"
+  },
+  "Tentorium cerebelli.l": {
+   "key": "Tentorium cerebelli",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.35,
+   "view": [
+    0.534,
+    -0.831,
+    -0.156
+   ],
+   "ru": "Намёт мозжечка",
+   "la": "Tentorium cerebelli",
+   "kind": "p",
+   "region": "b_mening",
+   "en": "Tentorium cerebelli"
+  },
+  "Nucleus of trochlear nerve.l": {
+   "key": "Nucleus of trochlear nerve",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    0.004,
+    -0.521,
+    0.854
+   ],
+   "ru": "Ядро блокового нерва",
+   "la": "Nucleus nervi trochlearis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Nucleus of trochlear nerve"
+  },
+  "Nucleus of trochlear nerve.r": {
+   "key": "Nucleus of trochlear nerve",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Ядро блокового нерва",
+   "la": "Nucleus nervi trochlearis",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Nucleus of trochlear nerve"
+  },
+  "Anterior cochlear nucleus.r": {
+   "key": "Anterior cochlear nucleus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Переднее улитковое ядро",
+   "la": "Nucleus cochlearis anterior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Anterior cochlear nucleus"
+  },
+  "Posterior cochlear nucleus.l": {
+   "key": "Posterior cochlear nucleus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Заднее улитковое ядро",
+   "la": "Nucleus cochlearis posterior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Posterior cochlear nucleus"
+  },
+  "Inferior salivatory nucleus.r": {
+   "key": "Inferior salivatory nucleus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Нижнее слюноотделительное ядро",
+   "la": "Nucleus salivatorius inferior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Inferior salivatory nucleus"
+  },
+  "Posterior cochlear nucleus.r": {
+   "key": "Posterior cochlear nucleus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Заднее улитковое ядро",
+   "la": "Nucleus cochlearis posterior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Posterior cochlear nucleus"
+  },
+  "Posterior nucleus of vagus nerve.l": {
+   "key": "Posterior nucleus of vagus nerve",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Заднее ядро блуждающего нерва",
+   "la": "Nucleus posterior nervi vagi",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Posterior nucleus of vagus nerve"
+  },
+  "Nucleus of hypoglossal nerve.l": {
+   "key": "Nucleus of hypoglossal nerve",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.033,
+   "view": [
+    0.004,
+    -0.521,
+    0.854
+   ],
+   "ru": "Ядро подъязычного нерва",
+   "la": "Nucleus nervi hypoglossi",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Nucleus of hypoglossal nerve"
+  },
+  "Posterior nucleus of vagus nerve.r": {
+   "key": "Posterior nucleus of vagus nerve",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Заднее ядро блуждающего нерва",
+   "la": "Nucleus posterior nervi vagi",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Posterior nucleus of vagus nerve"
+  },
+  "Nucleus of hypoglossal nerve.r": {
+   "key": "Nucleus of hypoglossal nerve",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.017,
+   "view": [
+    0.004,
+    -0.521,
+    0.854
+   ],
+   "ru": "Ядро подъязычного нерва",
+   "la": "Nucleus nervi hypoglossi",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Nucleus of hypoglossal nerve"
+  },
+  "Nucleus ambiguus.r": {
+   "key": "Nucleus ambiguus",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Двойное ядро",
+   "la": "Nucleus ambiguus",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Nucleus ambiguus"
+  },
+  "Nucleus ambiguus.l": {
+   "key": "Nucleus ambiguus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Двойное ядро",
+   "la": "Nucleus ambiguus",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Nucleus ambiguus"
+  },
+  "Medulla oblongata.r": {
+   "key": "Medulla oblongata",
+   "side": "r",
+   "layer": "brain",
+   "exposure": 0.483,
+   "view": [
+    -0.62,
+    -0.669,
+    0.411
+   ],
+   "ru": "Продолговатый мозг",
+   "la": "Medulla oblongata",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Medulla oblongata"
+  },
+  "Inferior salivatory nucleus.l": {
+   "key": "Inferior salivatory nucleus",
+   "side": "l",
+   "layer": "brain",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Нижнее слюноотделительное ядро",
+   "la": "Nucleus salivatorius inferior",
+   "kind": "c",
+   "region": "b_stem",
+   "en": "Inferior salivatory nucleus"
+  }
+ }
+}
