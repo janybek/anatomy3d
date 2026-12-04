@@ -1,0 +1,4178 @@
+{
+ "regions": [
+  {
+   "key": "n_cranial",
+   "ru": "Черепные нервы",
+   "la": "Nervi craniales",
+   "layer": "nerves",
+   "en": "Cranial nerves"
+  },
+  {
+   "key": "n_upper",
+   "ru": "Плечевое сплетение и нервы верхней конечности",
+   "la": "Plexus brachialis",
+   "layer": "nerves",
+   "en": "Brachial plexus and nerves of upper limb"
+  },
+  {
+   "key": "n_trunk",
+   "ru": "Нервы туловища",
+   "la": "Nervi trunci",
+   "layer": "nerves",
+   "en": "Nerves of trunk"
+  },
+  {
+   "key": "n_lower",
+   "ru": "Поясничное и крестцовое сплетения",
+   "la": "Plexus lumbalis et plexus sacralis",
+   "layer": "nerves",
+   "en": "Lumbar and sacral plexuses"
+  }
+ ],
+ "order": [
+  "(Communicating branch of median nerve with ulnar nerve)",
+  "Abducens nerve (VI)",
+  "Accessory nerve (XI)",
+  "Anterior branch of medial antebrachial cutaneous nerve",
+  "Anterior branch of obturator nerve",
+  "Anterior cutaneous branches of femoral nerve",
+  "Anterior division of inferior trunk of brachial plexus",
+  "Anterior division of mandibular nerve",
+  "Anterior division of middle trunk of brachial plexus",
+  "Anterior division of superior trunk of brachial plexus",
+  "Anterior interosseous nerve of forearm",
+  "Anterior root of posterior femoral cutaneous nerve",
+  "Anterior root of spinal nerve",
+  "Axillary nerve",
+  "Buccal nerve",
+  "Cauda equina",
+  "Chorda tympani",
+  "Cochlear nerve",
+  "Common fibular nerve",
+  "Common palmar digital branches of median nerve",
+  "Common palmar digital branches of ulnar nerve",
+  "Common plantar digital branches of lateral plantar nerve",
+  "Common plantar digital branches of medial plantar nerve",
+  "Deep branch of radial nerve",
+  "Deep branch of ulnar nerve",
+  "Deep fibular nerve",
+  "Dorsal branch of ulnar nerve",
+  "Dorsal digital branches of deep fibular nerve",
+  "Dorsal digital branches of radial nerve",
+  "Dorsal digital branches of superficial fibular nerve",
+  "Dorsal digital branches of ulnar nerve",
+  "Dorsal scapular nerve",
+  "Facial nerve (VII)",
+  "Femoral branch of genitofemoral nerve",
+  "Femoral nerve",
+  "Genital branch of genitofemoral nerve",
+  "Genitofemoral nerve",
+  "Glossopharyngeal nerve (IX)",
+  "Hypoglossal nerve (XII)",
+  "Ilio-inguinal nerve",
+  "Iliohypogastric nerve",
+  "Inferior alveolar nerve",
+  "Inferior lateral brachial cutaneous nerve",
+  "Inferior subscapular nerve",
+  "Inferior trunk of brachial plexus",
+  "Infrapatellar branch of saphenous nerve",
+  "Intercostal nerves",
+  "Intermediate dorsal cutaneous nerve of foot",
+  "Lateral antebrachial cutaneous nerve",
+  "Lateral femoral cutaneous nerve",
+  "Lateral pectoral nerve",
+  "Lateral plantar nerve",
+  "Lingual nerve",
+  "Long thoracic nerve",
+  "Maxillary nerve",
+  "Medial antebrachial cutaneous nerve",
+  "Medial brachial cutaneous nerve",
+  "Medial crural cutaneous branches of saphenous nerve",
+  "Medial dorsal cutaneous nerve of foot",
+  "Medial pectoral nerve",
+  "Medial plantar nerve",
+  "Medial sural cutaneous nerve",
+  "Median nerve",
+  "Meningeal branch of maxillary nerve",
+  "Mental nerve",
+  "Middle trunk of brachial plexus",
+  "Muscular branches of axillary nerve",
+  "Muscular branches of deep fibular nerve",
+  "Muscular branches of median nerve",
+  "Muscular branches of radial nerve",
+  "Muscular branches of ulnar nerve",
+  "Musculocutaneous nerve",
+  "Nerve to mylohyoid muscle",
+  "Nerve to piriformis muscle",
+  "Nerve to quadratus femoris muscle",
+  "Obturator nerve",
+  "Oculomotor nerve (III)",
+  "Olfactory nerve (I)",
+  "Ophthalmic nerve",
+  "Optic nerve (II)",
+  "Palmar branch of median nerve",
+  "Palmar branch of ulnar nerve",
+  "Posterior antebrachial cutaneous nerve",
+  "Posterior branch of medial antebrachial cutaneous nerve",
+  "Posterior branch of obturator nerve",
+  "Posterior cord of brachial plexus",
+  "Posterior division of inferior trunk of brachial plexus",
+  "Posterior division of mandibular nerve",
+  "Posterior division of middle trunk of brachial plexus",
+  "Posterior division of superior trunk of brachial plexus",
+  "Posterior femoral cutaneous nerve",
+  "Posterior interosseous nerve of forearm",
+  "Posterior root of posterior femoral cutaneous nerve",
+  "Posterior root of spinal nerve",
+  "Proper palmar digital branches of median nerve",
+  "Proper palmar digital branches of ulnar nerve",
+  "Proper plantar digital branches of lateral plantar nerve",
+  "Proper plantar digital branches of medial plantar nerve",
+  "Pudendal nerve",
+  "Radial nerve",
+  "Roots of brachial plexus",
+  "Saphenous nerve",
+  "Sciatic nerve",
+  "Subclavian nerve",
+  "Superficial branch of radial nerve",
+  "Superficial branch of ulnar nerve",
+  "Superficial fibular nerve",
+  "Superior gluteal nerve",
+  "Superior lateral brachial cutaneous nerve",
+  "Superior subscapular nerve",
+  "Superior trunk of brachial plexus",
+  "Suprascapular nerve",
+  "Sural communicating branch of common fibular nerve",
+  "Sural nerve",
+  "Sympathetic nerves",
+  "Sympathetic trunk",
+  "Thoracodorsal nerve",
+  "Tibial nerve",
+  "Trigeminal nerve (V)",
+  "Trochlear nerve (IV)",
+  "Ulnar nerve",
+  "Vagus nerve (X)",
+  "Vestibular nerve",
+  "Vestibulocochlear nerve (VIII)",
+  "Sensory root of trigeminal nerve",
+  "Motor root of trigeminal nerve"
+ ],
+ "parts": {
+  "Olfactory nerve (I).r": {
+   "key": "Olfactory nerve (I)",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Обонятельный нерв (I)",
+   "la": "N. olfactorius (I)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Olfactory nerve (I)"
+  },
+  "Olfactory nerve (I).l": {
+   "key": "Olfactory nerve (I)",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Обонятельный нерв (I)",
+   "la": "N. olfactorius (I)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Olfactory nerve (I)"
+  },
+  "Optic nerve (II).r": {
+   "key": "Optic nerve (II)",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.167,
+   "view": [
+    -0.373,
+    -0.243,
+    0.895
+   ],
+   "ru": "Зрительный нерв (II)",
+   "la": "N. opticus (II)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Optic nerve (II)"
+  },
+  "Optic nerve (II).l": {
+   "key": "Optic nerve (II)",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.183,
+   "view": [
+    0.356,
+    -0.16,
+    0.921
+   ],
+   "ru": "Зрительный нерв (II)",
+   "la": "N. opticus (II)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Optic nerve (II)"
+  },
+  "Oculomotor nerve (III).r": {
+   "key": "Oculomotor nerve (III)",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.317,
+   "view": [
+    -0.556,
+    -0.127,
+    0.822
+   ],
+   "ru": "Глазодвигательный нерв (III)",
+   "la": "N. oculomotorius (III)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Oculomotor nerve (III)"
+  },
+  "Oculomotor nerve (III).l": {
+   "key": "Oculomotor nerve (III)",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.333,
+   "view": [
+    0.544,
+    -0.115,
+    0.831
+   ],
+   "ru": "Глазодвигательный нерв (III)",
+   "la": "N. oculomotorius (III)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Oculomotor nerve (III)"
+  },
+  "Sensory root of trigeminal nerve.r": {
+   "key": "Sensory root of trigeminal nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.133,
+   "view": [
+    -0.219,
+    -0.313,
+    -0.924
+   ],
+   "ru": "Чувствительный корешок тройничного нерва",
+   "la": "Radix sensoria n. trigemini",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Sensory root of trigeminal nerve"
+  },
+  "Sensory root of trigeminal nerve.l": {
+   "key": "Sensory root of trigeminal nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.217,
+   "view": [
+    0.214,
+    -0.581,
+    -0.785
+   ],
+   "ru": "Чувствительный корешок тройничного нерва",
+   "la": "Radix sensoria n. trigemini",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Sensory root of trigeminal nerve"
+  },
+  "Trigeminal nerve (V).r": {
+   "key": "Trigeminal nerve (V)",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.017,
+   "view": [
+    0.181,
+    -0.854,
+    0.488
+   ],
+   "ru": "Тройничный нерв (V)",
+   "la": "N. trigeminus (V)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Trigeminal nerve (V)"
+  },
+  "Inferior alveolar nerve.r": {
+   "key": "Inferior alveolar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.033,
+   "view": [
+    0.413,
+    -0.902,
+    0.126
+   ],
+   "ru": "Нижний альвеолярный нерв",
+   "la": "N. alveolaris inferior",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Inferior alveolar nerve"
+  },
+  "Mental nerve.r": {
+   "key": "Mental nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.367,
+   "view": [
+    -0.727,
+    -0.077,
+    0.682
+   ],
+   "ru": "Подбородочный нерв",
+   "la": "N. mentalis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Mental nerve"
+  },
+  "Nerve to mylohyoid muscle.r": {
+   "key": "Nerve to mylohyoid muscle",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.683,
+   "view": [
+    -0.082,
+    -0.979,
+    0.186
+   ],
+   "ru": "Челюстно-подъязычный нерв",
+   "la": "N. mylohyoideus",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Nerve to mylohyoid muscle"
+  },
+  "Buccal nerve.r": {
+   "key": "Buccal nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.517,
+   "view": [
+    -0.922,
+    -0.045,
+    0.385
+   ],
+   "ru": "Щёчный нерв",
+   "la": "N. buccalis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Buccal nerve"
+  },
+  "Posterior division of mandibular nerve.r": {
+   "key": "Posterior division of mandibular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.317,
+   "view": [
+    -0.751,
+    0.034,
+    0.659
+   ],
+   "ru": "Задний ствол нижнечелюстного нерва",
+   "la": "Divisio posterior n. mandibularis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Posterior division of mandibular nerve"
+  },
+  "Anterior division of mandibular nerve.r": {
+   "key": "Anterior division of mandibular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.519,
+   "view": [
+    0.351,
+    -0.932,
+    -0.088
+   ],
+   "ru": "Передний ствол нижнечелюстного нерва",
+   "la": "Divisio anterior n. mandibularis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Anterior division of mandibular nerve"
+  },
+  "Lingual nerve.r": {
+   "key": "Lingual nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.533,
+   "view": [
+    0.535,
+    -0.842,
+    -0.067
+   ],
+   "ru": "Язычный нерв",
+   "la": "N. lingualis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Lingual nerve"
+  },
+  "Maxillary nerve.r": {
+   "key": "Maxillary nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.3,
+   "view": [
+    -0.598,
+    -0.15,
+    0.788
+   ],
+   "ru": "Верхнечелюстной нерв",
+   "la": "N. maxillaris",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Maxillary nerve"
+  },
+  "Ophthalmic nerve.r": {
+   "key": "Ophthalmic nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.6,
+   "view": [
+    -0.24,
+    -0.308,
+    0.921
+   ],
+   "ru": "Глазной нерв",
+   "la": "N. ophthalmicus",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Ophthalmic nerve"
+  },
+  "Meningeal branch of maxillary nerve.r": {
+   "key": "Meningeal branch of maxillary nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.583,
+   "view": [
+    -0.985,
+    0.169,
+    0.042
+   ],
+   "ru": "Менингеальная ветвь верхнечелюстного нерва",
+   "la": "R. meningeus n. maxillaris",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Meningeal branch of maxillary nerve"
+  },
+  "Trigeminal nerve (V).l": {
+   "key": "Trigeminal nerve (V)",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.083,
+   "view": [
+    0.427,
+    -0.904,
+    -0.012
+   ],
+   "ru": "Тройничный нерв (V)",
+   "la": "N. trigeminus (V)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Trigeminal nerve (V)"
+  },
+  "Mental nerve.l": {
+   "key": "Mental nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.333,
+   "view": [
+    0.586,
+    -0.278,
+    0.761
+   ],
+   "ru": "Подбородочный нерв",
+   "la": "N. mentalis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Mental nerve"
+  },
+  "Nerve to mylohyoid muscle.l": {
+   "key": "Nerve to mylohyoid muscle",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.733,
+   "view": [
+    -0.132,
+    -0.963,
+    0.234
+   ],
+   "ru": "Челюстно-подъязычный нерв",
+   "la": "N. mylohyoideus",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Nerve to mylohyoid muscle"
+  },
+  "Buccal nerve.l": {
+   "key": "Buccal nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.717,
+   "view": [
+    0.839,
+    -0.132,
+    0.527
+   ],
+   "ru": "Щёчный нерв",
+   "la": "N. buccalis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Buccal nerve"
+  },
+  "Posterior division of mandibular nerve.l": {
+   "key": "Posterior division of mandibular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.3,
+   "view": [
+    0.366,
+    -0.509,
+    0.779
+   ],
+   "ru": "Задний ствол нижнечелюстного нерва",
+   "la": "Divisio posterior n. mandibularis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Posterior division of mandibular nerve"
+  },
+  "Anterior division of mandibular nerve.l": {
+   "key": "Anterior division of mandibular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.222,
+   "view": [
+    0.939,
+    -0.158,
+    0.306
+   ],
+   "ru": "Передний ствол нижнечелюстного нерва",
+   "la": "Divisio anterior n. mandibularis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Anterior division of mandibular nerve"
+  },
+  "Lingual nerve.l": {
+   "key": "Lingual nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.417,
+   "view": [
+    -0.367,
+    -0.901,
+    0.233
+   ],
+   "ru": "Язычный нерв",
+   "la": "N. lingualis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Lingual nerve"
+  },
+  "Maxillary nerve.l": {
+   "key": "Maxillary nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.317,
+   "view": [
+    0.532,
+    -0.029,
+    0.846
+   ],
+   "ru": "Верхнечелюстной нерв",
+   "la": "N. maxillaris",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Maxillary nerve"
+  },
+  "Ophthalmic nerve.l": {
+   "key": "Ophthalmic nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.617,
+   "view": [
+    0.559,
+    -0.046,
+    0.828
+   ],
+   "ru": "Глазной нерв",
+   "la": "N. ophthalmicus",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Ophthalmic nerve"
+  },
+  "Meningeal branch of maxillary nerve.l": {
+   "key": "Meningeal branch of maxillary nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.55,
+   "view": [
+    0.97,
+    0.236,
+    0.06
+   ],
+   "ru": "Менингеальная ветвь верхнечелюстного нерва",
+   "la": "R. meningeus n. maxillaris",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Meningeal branch of maxillary nerve"
+  },
+  "Inferior alveolar nerve.l": {
+   "key": "Inferior alveolar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.067,
+   "view": [
+    -0.387,
+    -0.81,
+    -0.441
+   ],
+   "ru": "Нижний альвеолярный нерв",
+   "la": "N. alveolaris inferior",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Inferior alveolar nerve"
+  },
+  "Motor root of trigeminal nerve.l": {
+   "key": "Motor root of trigeminal nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.217,
+   "view": [
+    -0.13,
+    -0.688,
+    -0.714
+   ],
+   "ru": "Двигательный корешок тройничного нерва",
+   "la": "Radix motoria n. trigemini",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Motor root of trigeminal nerve"
+  },
+  "Motor root of trigeminal nerve.r": {
+   "key": "Motor root of trigeminal nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Двигательный корешок тройничного нерва",
+   "la": "Radix motoria n. trigemini",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Motor root of trigeminal nerve"
+  },
+  "Chorda tympani.r": {
+   "key": "Chorda tympani",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.183,
+   "view": [
+    -0.868,
+    -0.465,
+    -0.177
+   ],
+   "ru": "Барабанная струна",
+   "la": "Chorda tympani",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Chorda tympani"
+  },
+  "Chorda tympani.l": {
+   "key": "Chorda tympani",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.45,
+   "view": [
+    -0.339,
+    -0.924,
+    -0.18
+   ],
+   "ru": "Барабанная струна",
+   "la": "Chorda tympani",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Chorda tympani"
+  },
+  "Facial nerve (VII).r": {
+   "key": "Facial nerve (VII)",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.683,
+   "view": [
+    -0.904,
+    -0.189,
+    0.383
+   ],
+   "ru": "Лицевой нерв (VII)",
+   "la": "N. facialis (VII)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Facial nerve (VII)"
+  },
+  "Facial nerve (VII).l": {
+   "key": "Facial nerve (VII)",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.633,
+   "view": [
+    0.958,
+    -0.17,
+    0.233
+   ],
+   "ru": "Лицевой нерв (VII)",
+   "la": "N. facialis (VII)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Facial nerve (VII)"
+  },
+  "Vestibular nerve.l": {
+   "key": "Vestibular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Преддверный нерв",
+   "la": "N. vestibularis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Vestibular nerve"
+  },
+  "Cochlear nerve": {
+   "key": "Cochlear nerve",
+   "side": null,
+   "layer": "nerves",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Улитковый нерв",
+   "la": "N. cochlearis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Cochlear nerve"
+  },
+  "Vestibular nerve.r": {
+   "key": "Vestibular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Преддверный нерв",
+   "la": "N. vestibularis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Vestibular nerve"
+  },
+  "Cochlear nerve.l": {
+   "key": "Cochlear nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Улитковый нерв",
+   "la": "N. cochlearis",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Cochlear nerve"
+  },
+  "Vestibulocochlear nerve (VIII).l": {
+   "key": "Vestibulocochlear nerve (VIII)",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.067,
+   "view": [
+    -0.057,
+    -0.756,
+    -0.653
+   ],
+   "ru": "Преддверно-улитковый нерв (VIII)",
+   "la": "N. vestibulocochlearis (VIII)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Vestibulocochlear nerve (VIII)"
+  },
+  "Vestibulocochlear nerve (VIII).r": {
+   "key": "Vestibulocochlear nerve (VIII)",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.033,
+   "view": [
+    0.376,
+    -0.758,
+    -0.532
+   ],
+   "ru": "Преддверно-улитковый нерв (VIII)",
+   "la": "N. vestibulocochlearis (VIII)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Vestibulocochlear nerve (VIII)"
+  },
+  "Glossopharyngeal nerve (IX).r": {
+   "key": "Glossopharyngeal nerve (IX)",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.467,
+   "view": [
+    -0.885,
+    0.038,
+    -0.464
+   ],
+   "ru": "Языкоглоточный нерв (IX)",
+   "la": "N. glossopharyngeus (IX)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Glossopharyngeal nerve (IX)"
+  },
+  "Glossopharyngeal nerve (IX).l": {
+   "key": "Glossopharyngeal nerve (IX)",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.4,
+   "view": [
+    0.998,
+    -0.059,
+    0.03
+   ],
+   "ru": "Языкоглоточный нерв (IX)",
+   "la": "N. glossopharyngeus (IX)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Glossopharyngeal nerve (IX)"
+  },
+  "Vagus nerve (X).r": {
+   "key": "Vagus nerve (X)",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.7,
+   "view": [
+    0.689,
+    -0.697,
+    0.199
+   ],
+   "ru": "Блуждающий нерв (X)",
+   "la": "N. vagus (X)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Vagus nerve (X)"
+  },
+  "Vagus nerve (X).l": {
+   "key": "Vagus nerve (X)",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.6,
+   "view": [
+    0.878,
+    -0.349,
+    0.327
+   ],
+   "ru": "Блуждающий нерв (X)",
+   "la": "N. vagus (X)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Vagus nerve (X)"
+  },
+  "Accessory nerve (XI).r": {
+   "key": "Accessory nerve (XI)",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.75,
+   "view": [
+    -0.805,
+    0.02,
+    -0.593
+   ],
+   "ru": "Добавочный нерв (XI)",
+   "la": "N. accessorius (XI)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Accessory nerve (XI)"
+  },
+  "Accessory nerve (XI).l": {
+   "key": "Accessory nerve (XI)",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.717,
+   "view": [
+    0.7,
+    0.067,
+    -0.711
+   ],
+   "ru": "Добавочный нерв (XI)",
+   "la": "N. accessorius (XI)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Accessory nerve (XI)"
+  },
+  "Hypoglossal nerve (XII).r": {
+   "key": "Hypoglossal nerve (XII)",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.417,
+   "view": [
+    0.445,
+    -0.72,
+    -0.533
+   ],
+   "ru": "Подъязычный нерв (XII)",
+   "la": "N. hypoglossus (XII)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Hypoglossal nerve (XII)"
+  },
+  "Hypoglossal nerve (XII).l": {
+   "key": "Hypoglossal nerve (XII)",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.383,
+   "view": [
+    -0.458,
+    -0.788,
+    -0.412
+   ],
+   "ru": "Подъязычный нерв (XII)",
+   "la": "N. hypoglossus (XII)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Hypoglossal nerve (XII)"
+  },
+  "Abducens nerve (VI).r": {
+   "key": "Abducens nerve (VI)",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.05,
+   "view": [
+    -0.516,
+    0.135,
+    0.846
+   ],
+   "ru": "Отводящий нерв (VI)",
+   "la": "N. abducens (VI)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Abducens nerve (VI)"
+  },
+  "Trochlear nerve (IV).r": {
+   "key": "Trochlear nerve (IV)",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.133,
+   "view": [
+    -0.12,
+    -0.338,
+    0.934
+   ],
+   "ru": "Блоковый нерв (IV)",
+   "la": "N. trochlearis (IV)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Trochlear nerve (IV)"
+  },
+  "Abducens nerve (VI).l": {
+   "key": "Abducens nerve (VI)",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.083,
+   "view": [
+    -0.088,
+    0.128,
+    0.988
+   ],
+   "ru": "Отводящий нерв (VI)",
+   "la": "N. abducens (VI)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Abducens nerve (VI)"
+  },
+  "Trochlear nerve (IV).l": {
+   "key": "Trochlear nerve (IV)",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.05,
+   "view": [
+    0.146,
+    -0.399,
+    0.905
+   ],
+   "ru": "Блоковый нерв (IV)",
+   "la": "N. trochlearis (IV)",
+   "kind": "n",
+   "region": "n_cranial",
+   "en": "Trochlear nerve (IV)"
+  },
+  "Superior trunk of brachial plexus.r": {
+   "key": "Superior trunk of brachial plexus",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.611,
+   "view": [
+    -0.726,
+    0.681,
+    -0.093
+   ],
+   "ru": "Верхний ствол плечевого сплетения",
+   "la": "Truncus superior plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Superior trunk of brachial plexus"
+  },
+  "Posterior division of superior trunk of brachial plexus.r": {
+   "key": "Posterior division of superior trunk of brachial plexus",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.694,
+   "view": [
+    -0.364,
+    0.777,
+    -0.513
+   ],
+   "ru": "Задний отдел верхнего ствола плечевого сплетения",
+   "la": "Divisio posterior trunci superioris plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior division of superior trunk of brachial plexus"
+  },
+  "Superior trunk of brachial plexus.l": {
+   "key": "Superior trunk of brachial plexus",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.639,
+   "view": [
+    0.785,
+    0.603,
+    -0.141
+   ],
+   "ru": "Верхний ствол плечевого сплетения",
+   "la": "Truncus superior plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Superior trunk of brachial plexus"
+  },
+  "Posterior division of superior trunk of brachial plexus.l": {
+   "key": "Posterior division of superior trunk of brachial plexus",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.75,
+   "view": [
+    0.437,
+    0.776,
+    -0.455
+   ],
+   "ru": "Задний отдел верхнего ствола плечевого сплетения",
+   "la": "Divisio posterior trunci superioris plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior division of superior trunk of brachial plexus"
+  },
+  "Anterior division of superior trunk of brachial plexus.l": {
+   "key": "Anterior division of superior trunk of brachial plexus",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.667,
+   "view": [
+    0.414,
+    0.882,
+    -0.225
+   ],
+   "ru": "Передний отдел верхнего ствола плечевого сплетения",
+   "la": "Divisio anterior trunci superioris plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Anterior division of superior trunk of brachial plexus"
+  },
+  "Middle trunk of brachial plexus.r": {
+   "key": "Middle trunk of brachial plexus",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.556,
+   "view": [
+    -0.609,
+    0.783,
+    -0.13
+   ],
+   "ru": "Средний ствол плечевого сплетения",
+   "la": "Truncus medius plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Middle trunk of brachial plexus"
+  },
+  "Anterior division of middle trunk of brachial plexus.r": {
+   "key": "Anterior division of middle trunk of brachial plexus",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.528,
+   "view": [
+    -0.539,
+    0.831,
+    -0.14
+   ],
+   "ru": "Передний отдел среднего ствола плечевого сплетения",
+   "la": "Divisio anterior trunci medii plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Anterior division of middle trunk of brachial plexus"
+  },
+  "Posterior division of middle trunk of brachial plexus.r": {
+   "key": "Posterior division of middle trunk of brachial plexus",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.694,
+   "view": [
+    -0.183,
+    0.96,
+    -0.21
+   ],
+   "ru": "Задний отдел среднего ствола плечевого сплетения",
+   "la": "Divisio posterior trunci medii plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior division of middle trunk of brachial plexus"
+  },
+  "Middle trunk of brachial plexus.l": {
+   "key": "Middle trunk of brachial plexus",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.639,
+   "view": [
+    0.662,
+    0.748,
+    -0.045
+   ],
+   "ru": "Средний ствол плечевого сплетения",
+   "la": "Truncus medius plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Middle trunk of brachial plexus"
+  },
+  "Anterior division of middle trunk of brachial plexus.l": {
+   "key": "Anterior division of middle trunk of brachial plexus",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.583,
+   "view": [
+    0.486,
+    0.818,
+    -0.309
+   ],
+   "ru": "Передний отдел среднего ствола плечевого сплетения",
+   "la": "Divisio anterior trunci medii plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Anterior division of middle trunk of brachial plexus"
+  },
+  "Posterior division of middle trunk of brachial plexus.l": {
+   "key": "Posterior division of middle trunk of brachial plexus",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.75,
+   "view": [
+    0.219,
+    0.967,
+    -0.132
+   ],
+   "ru": "Задний отдел среднего ствола плечевого сплетения",
+   "la": "Divisio posterior trunci medii plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior division of middle trunk of brachial plexus"
+  },
+  "Inferior trunk of brachial plexus.r": {
+   "key": "Inferior trunk of brachial plexus",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.685,
+   "view": [
+    -0.612,
+    0.771,
+    0.178
+   ],
+   "ru": "Нижний ствол плечевого сплетения",
+   "la": "Truncus inferior plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Inferior trunk of brachial plexus"
+  },
+  "Inferior trunk of brachial plexus.l": {
+   "key": "Inferior trunk of brachial plexus",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.704,
+   "view": [
+    0.605,
+    0.777,
+    0.173
+   ],
+   "ru": "Нижний ствол плечевого сплетения",
+   "la": "Truncus inferior plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Inferior trunk of brachial plexus"
+  },
+  "Anterior division of inferior trunk of brachial plexus.l": {
+   "key": "Anterior division of inferior trunk of brachial plexus",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.63,
+   "view": [
+    0.512,
+    0.852,
+    0.111
+   ],
+   "ru": "Передний отдел нижнего ствола плечевого сплетения",
+   "la": "Divisio anterior trunci inferioris plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Anterior division of inferior trunk of brachial plexus"
+  },
+  "Posterior division of inferior trunk of brachial plexus.l": {
+   "key": "Posterior division of inferior trunk of brachial plexus",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.583,
+   "view": [
+    0.549,
+    0.785,
+    0.287
+   ],
+   "ru": "Задний отдел нижнего ствола плечевого сплетения",
+   "la": "Divisio posterior trunci inferioris plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior division of inferior trunk of brachial plexus"
+  },
+  "Roots of brachial plexus.r": {
+   "key": "Roots of brachial plexus",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.683,
+   "view": [
+    -0.851,
+    0.334,
+    -0.406
+   ],
+   "ru": "Корешки плечевого сплетения",
+   "la": "Radices plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Roots of brachial plexus"
+  },
+  "Roots of brachial plexus.l": {
+   "key": "Roots of brachial plexus",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.583,
+   "view": [
+    0.948,
+    0.31,
+    0.068
+   ],
+   "ru": "Корешки плечевого сплетения",
+   "la": "Radices plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Roots of brachial plexus"
+  },
+  "Dorsal scapular nerve.r": {
+   "key": "Dorsal scapular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.95,
+   "view": [
+    0.003,
+    0.309,
+    -0.951
+   ],
+   "ru": "Дорсальный нерв лопатки",
+   "la": "N. dorsalis scapulae",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Dorsal scapular nerve"
+  },
+  "Long thoracic nerve.r": {
+   "key": "Long thoracic nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.783,
+   "view": [
+    -0.936,
+    -0.321,
+    -0.146
+   ],
+   "ru": "Длинный грудной нерв",
+   "la": "N. thoracicus longus",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Long thoracic nerve"
+  },
+  "Suprascapular nerve.r": {
+   "key": "Suprascapular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    -0.191,
+    0.416,
+    -0.889
+   ],
+   "ru": "Надлопаточный нерв",
+   "la": "N. suprascapularis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Suprascapular nerve"
+  },
+  "Subclavian nerve.r": {
+   "key": "Subclavian nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.55,
+   "view": [
+    -0.58,
+    0.28,
+    0.765
+   ],
+   "ru": "Подключичный нерв",
+   "la": "N. subclavius",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Subclavian nerve"
+  },
+  "Dorsal scapular nerve.l": {
+   "key": "Dorsal scapular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.983,
+   "view": [
+    -0.135,
+    0.351,
+    -0.927
+   ],
+   "ru": "Дорсальный нерв лопатки",
+   "la": "N. dorsalis scapulae",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Dorsal scapular nerve"
+  },
+  "Long thoracic nerve.l": {
+   "key": "Long thoracic nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.783,
+   "view": [
+    0.953,
+    0.025,
+    -0.301
+   ],
+   "ru": "Длинный грудной нерв",
+   "la": "N. thoracicus longus",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Long thoracic nerve"
+  },
+  "Suprascapular nerve.l": {
+   "key": "Suprascapular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.9,
+   "view": [
+    0.422,
+    0.471,
+    -0.775
+   ],
+   "ru": "Надлопаточный нерв",
+   "la": "N. suprascapularis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Suprascapular nerve"
+  },
+  "Subclavian nerve.l": {
+   "key": "Subclavian nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.633,
+   "view": [
+    0.56,
+    0.328,
+    0.761
+   ],
+   "ru": "Подключичный нерв",
+   "la": "N. subclavius",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Subclavian nerve"
+  },
+  "Axillary nerve.r": {
+   "key": "Axillary nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.9,
+   "view": [
+    -0.907,
+    -0.318,
+    -0.276
+   ],
+   "ru": "Подмышечный нерв",
+   "la": "N. axillaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Axillary nerve"
+  },
+  "Posterior cord of brachial plexus.r": {
+   "key": "Posterior cord of brachial plexus",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.722,
+   "view": [
+    -0.344,
+    0.829,
+    0.44
+   ],
+   "ru": "Задний пучок плечевого сплетения",
+   "la": "Fasciculus posterior plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior cord of brachial plexus"
+  },
+  "Axillary nerve.l": {
+   "key": "Axillary nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.9,
+   "view": [
+    0.828,
+    -0.066,
+    -0.557
+   ],
+   "ru": "Подмышечный нерв",
+   "la": "N. axillaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Axillary nerve"
+  },
+  "Posterior cord of brachial plexus.l": {
+   "key": "Posterior cord of brachial plexus",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.722,
+   "view": [
+    0.573,
+    0.678,
+    0.462
+   ],
+   "ru": "Задний пучок плечевого сплетения",
+   "la": "Fasciculus posterior plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior cord of brachial plexus"
+  },
+  "Lateral pectoral nerve.r": {
+   "key": "Lateral pectoral nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.867,
+   "view": [
+    -0.254,
+    0.12,
+    0.96
+   ],
+   "ru": "Латеральный грудной нерв",
+   "la": "N. pectoralis lateralis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Lateral pectoral nerve"
+  },
+  "Lateral pectoral nerve.l": {
+   "key": "Lateral pectoral nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.883,
+   "view": [
+    0.489,
+    0.035,
+    0.872
+   ],
+   "ru": "Латеральный грудной нерв",
+   "la": "N. pectoralis lateralis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Lateral pectoral nerve"
+  },
+  "Musculocutaneous nerve.r": {
+   "key": "Musculocutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    -0.594,
+    0.117,
+    0.796
+   ],
+   "ru": "Мышечно-кожный нерв",
+   "la": "N. musculocutaneus",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Musculocutaneous nerve"
+  },
+  "Lateral antebrachial cutaneous nerve.r": {
+   "key": "Lateral antebrachial cutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    -0.791,
+    0.127,
+    0.598
+   ],
+   "ru": "Латеральный кожный нерв предплечья",
+   "la": "N. cutaneus antebrachii lateralis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Lateral antebrachial cutaneous nerve"
+  },
+  "Musculocutaneous nerve.l": {
+   "key": "Musculocutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.85,
+   "view": [
+    0.638,
+    0.232,
+    0.734
+   ],
+   "ru": "Мышечно-кожный нерв",
+   "la": "N. musculocutaneus",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Musculocutaneous nerve"
+  },
+  "Lateral antebrachial cutaneous nerve.l": {
+   "key": "Lateral antebrachial cutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.75,
+   "view": [
+    0.953,
+    0.046,
+    0.299
+   ],
+   "ru": "Латеральный кожный нерв предплечья",
+   "la": "N. cutaneus antebrachii lateralis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Lateral antebrachial cutaneous nerve"
+  },
+  "Deep branch of radial nerve.r": {
+   "key": "Deep branch of radial nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.933,
+   "view": [
+    -0.742,
+    -0.168,
+    -0.649
+   ],
+   "ru": "Глубокая ветвь лучевого нерва",
+   "la": "R. profundus n. radialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Deep branch of radial nerve"
+  },
+  "Posterior interosseous nerve of forearm.r": {
+   "key": "Posterior interosseous nerve of forearm",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.95,
+   "view": [
+    -0.582,
+    -0.251,
+    -0.774
+   ],
+   "ru": "Задний межкостный нерв предплечья",
+   "la": "N. interosseus antebrachii posterior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior interosseous nerve of forearm"
+  },
+  "Deep branch of radial nerve.l": {
+   "key": "Deep branch of radial nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.933,
+   "view": [
+    0.459,
+    -0.18,
+    -0.87
+   ],
+   "ru": "Глубокая ветвь лучевого нерва",
+   "la": "R. profundus n. radialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Deep branch of radial nerve"
+  },
+  "Posterior interosseous nerve of forearm.l": {
+   "key": "Posterior interosseous nerve of forearm",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.9,
+   "view": [
+    0.797,
+    -0.219,
+    -0.563
+   ],
+   "ru": "Задний межкостный нерв предплечья",
+   "la": "N. interosseus antebrachii posterior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior interosseous nerve of forearm"
+  },
+  "Superficial branch of radial nerve.r": {
+   "key": "Superficial branch of radial nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.867,
+   "view": [
+    -0.656,
+    0.306,
+    0.69
+   ],
+   "ru": "Поверхностная ветвь лучевого нерва",
+   "la": "R. superficialis n. radialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Superficial branch of radial nerve"
+  },
+  "Dorsal digital branches of radial nerve.r": {
+   "key": "Dorsal digital branches of radial nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.883,
+   "view": [
+    -0.414,
+    -0.531,
+    -0.739
+   ],
+   "ru": "Тыльные пальцевые ветви лучевого нерва",
+   "la": "Rr. digitales dorsales n. radialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Dorsal digital branches of radial nerve"
+  },
+  "Superficial branch of radial nerve.l": {
+   "key": "Superficial branch of radial nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.783,
+   "view": [
+    0.794,
+    0.145,
+    0.591
+   ],
+   "ru": "Поверхностная ветвь лучевого нерва",
+   "la": "R. superficialis n. radialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Superficial branch of radial nerve"
+  },
+  "Dorsal digital branches of radial nerve.l": {
+   "key": "Dorsal digital branches of radial nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.95,
+   "view": [
+    0.592,
+    -0.56,
+    -0.579
+   ],
+   "ru": "Тыльные пальцевые ветви лучевого нерва",
+   "la": "Rr. digitales dorsales n. radialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Dorsal digital branches of radial nerve"
+  },
+  "Posterior antebrachial cutaneous nerve.r": {
+   "key": "Posterior antebrachial cutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 1.0,
+   "view": [
+    -0.839,
+    -0.078,
+    -0.539
+   ],
+   "ru": "Задний кожный нерв предплечья",
+   "la": "N. cutaneus antebrachii posterior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior antebrachial cutaneous nerve"
+  },
+  "Radial nerve.r": {
+   "key": "Radial nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.867,
+   "view": [
+    -0.915,
+    -0.055,
+    -0.4
+   ],
+   "ru": "Лучевой нерв",
+   "la": "N. radialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Radial nerve"
+  },
+  "Inferior lateral brachial cutaneous nerve.r": {
+   "key": "Inferior lateral brachial cutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.944,
+   "view": [
+    -0.995,
+    -0.039,
+    -0.091
+   ],
+   "ru": "Нижний латеральный кожный нерв плеча",
+   "la": "N. cutaneus brachii lateralis inferior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Inferior lateral brachial cutaneous nerve"
+  },
+  "Muscular branches of radial nerve.r": {
+   "key": "Muscular branches of radial nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.883,
+   "view": [
+    -0.733,
+    -0.067,
+    -0.677
+   ],
+   "ru": "Мышечные ветви лучевого нерва",
+   "la": "Rr. musculares n. radialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Muscular branches of radial nerve"
+  },
+  "Posterior antebrachial cutaneous nerve.l": {
+   "key": "Posterior antebrachial cutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 1.0,
+   "view": [
+    0.765,
+    0.092,
+    -0.637
+   ],
+   "ru": "Задний кожный нерв предплечья",
+   "la": "N. cutaneus antebrachii posterior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior antebrachial cutaneous nerve"
+  },
+  "Radial nerve.l": {
+   "key": "Radial nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.817,
+   "view": [
+    0.998,
+    0.049,
+    0.04
+   ],
+   "ru": "Лучевой нерв",
+   "la": "N. radialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Radial nerve"
+  },
+  "Inferior lateral brachial cutaneous nerve.l": {
+   "key": "Inferior lateral brachial cutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.944,
+   "view": [
+    0.976,
+    0.095,
+    -0.195
+   ],
+   "ru": "Нижний латеральный кожный нерв плеча",
+   "la": "N. cutaneus brachii lateralis inferior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Inferior lateral brachial cutaneous nerve"
+  },
+  "Muscular branches of radial nerve.l": {
+   "key": "Muscular branches of radial nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.867,
+   "view": [
+    0.703,
+    0.099,
+    -0.705
+   ],
+   "ru": "Мышечные ветви лучевого нерва",
+   "la": "Rr. musculares n. radialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Muscular branches of radial nerve"
+  },
+  "Superior lateral brachial cutaneous nerve.r": {
+   "key": "Superior lateral brachial cutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.983,
+   "view": [
+    -0.739,
+    0.213,
+    -0.64
+   ],
+   "ru": "Верхний латеральный кожный нерв плеча",
+   "la": "N. cutaneus brachii lateralis superior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Superior lateral brachial cutaneous nerve"
+  },
+  "Muscular branches of axillary nerve.r": {
+   "key": "Muscular branches of axillary nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.783,
+   "view": [
+    -0.772,
+    0.094,
+    -0.629
+   ],
+   "ru": "Мышечные ветви подмышечного нерва",
+   "la": "Rr. musculares n. axillaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Muscular branches of axillary nerve"
+  },
+  "Superior lateral brachial cutaneous nerve.l": {
+   "key": "Superior lateral brachial cutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.967,
+   "view": [
+    0.758,
+    0.266,
+    -0.596
+   ],
+   "ru": "Верхний латеральный кожный нерв плеча",
+   "la": "N. cutaneus brachii lateralis superior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Superior lateral brachial cutaneous nerve"
+  },
+  "Muscular branches of axillary nerve.l": {
+   "key": "Muscular branches of axillary nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.883,
+   "view": [
+    0.824,
+    0.133,
+    -0.551
+   ],
+   "ru": "Мышечные ветви подмышечного нерва",
+   "la": "Rr. musculares n. axillaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Muscular branches of axillary nerve"
+  },
+  "Anterior branch of medial antebrachial cutaneous nerve.r": {
+   "key": "Anterior branch of medial antebrachial cutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.983,
+   "view": [
+    -0.011,
+    -0.008,
+    1.0
+   ],
+   "ru": "Передняя ветвь медиального кожного нерва предплечья",
+   "la": "R. anterior n. cutanei antebrachii medialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Anterior branch of medial antebrachial cutaneous nerve"
+  },
+  "Posterior branch of medial antebrachial cutaneous nerve.r": {
+   "key": "Posterior branch of medial antebrachial cutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.9,
+   "view": [
+    0.271,
+    -0.418,
+    -0.867
+   ],
+   "ru": "Задняя ветвь медиального кожного нерва предплечья",
+   "la": "R. posterior n. cutanei antebrachii medialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior branch of medial antebrachial cutaneous nerve"
+  },
+  "Medial antebrachial cutaneous nerve.r": {
+   "key": "Medial antebrachial cutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.817,
+   "view": [
+    -0.549,
+    -0.03,
+    0.835
+   ],
+   "ru": "Медиальный кожный нерв предплечья",
+   "la": "N. cutaneus antebrachii medialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Medial antebrachial cutaneous nerve"
+  },
+  "Anterior branch of medial antebrachial cutaneous nerve.l": {
+   "key": "Anterior branch of medial antebrachial cutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.967,
+   "view": [
+    0.142,
+    -0.141,
+    0.98
+   ],
+   "ru": "Передняя ветвь медиального кожного нерва предплечья",
+   "la": "R. anterior n. cutanei antebrachii medialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Anterior branch of medial antebrachial cutaneous nerve"
+  },
+  "Posterior branch of medial antebrachial cutaneous nerve.l": {
+   "key": "Posterior branch of medial antebrachial cutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.967,
+   "view": [
+    -0.19,
+    -0.669,
+    -0.718
+   ],
+   "ru": "Задняя ветвь медиального кожного нерва предплечья",
+   "la": "R. posterior n. cutanei antebrachii medialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior branch of medial antebrachial cutaneous nerve"
+  },
+  "Medial antebrachial cutaneous nerve.l": {
+   "key": "Medial antebrachial cutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.8,
+   "view": [
+    0.464,
+    -0.096,
+    0.88
+   ],
+   "ru": "Медиальный кожный нерв предплечья",
+   "la": "N. cutaneus antebrachii medialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Medial antebrachial cutaneous nerve"
+  },
+  "Dorsal digital branches of ulnar nerve.r": {
+   "key": "Dorsal digital branches of ulnar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.917,
+   "view": [
+    0.539,
+    -0.756,
+    -0.372
+   ],
+   "ru": "Тыльные пальцевые ветви локтевого нерва",
+   "la": "Rr. digitales dorsales n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Dorsal digital branches of ulnar nerve"
+  },
+  "Dorsal branch of ulnar nerve.r": {
+   "key": "Dorsal branch of ulnar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.733,
+   "view": [
+    0.742,
+    -0.031,
+    -0.67
+   ],
+   "ru": "Тыльная ветвь локтевого нерва",
+   "la": "R. dorsalis n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Dorsal branch of ulnar nerve"
+  },
+  "Dorsal digital branches of ulnar nerve.l": {
+   "key": "Dorsal digital branches of ulnar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.867,
+   "view": [
+    -0.228,
+    -0.912,
+    -0.341
+   ],
+   "ru": "Тыльные пальцевые ветви локтевого нерва",
+   "la": "Rr. digitales dorsales n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Dorsal digital branches of ulnar nerve"
+  },
+  "Dorsal branch of ulnar nerve.l": {
+   "key": "Dorsal branch of ulnar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.717,
+   "view": [
+    -0.984,
+    -0.125,
+    -0.129
+   ],
+   "ru": "Тыльная ветвь локтевого нерва",
+   "la": "R. dorsalis n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Dorsal branch of ulnar nerve"
+  },
+  "Proper palmar digital branches of ulnar nerve.r": {
+   "key": "Proper palmar digital branches of ulnar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    0.04,
+    0.204,
+    0.978
+   ],
+   "ru": "Собственные ладонные пальцевые ветви локтевого нерва",
+   "la": "Rr. digitales palmares proprii n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Proper palmar digital branches of ulnar nerve"
+  },
+  "Proper palmar digital branches of ulnar nerve.l": {
+   "key": "Proper palmar digital branches of ulnar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.833,
+   "view": [
+    -0.219,
+    0.014,
+    0.976
+   ],
+   "ru": "Собственные ладонные пальцевые ветви локтевого нерва",
+   "la": "Rr. digitales palmares proprii n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Proper palmar digital branches of ulnar nerve"
+  },
+  "Common palmar digital branches of ulnar nerve.r": {
+   "key": "Common palmar digital branches of ulnar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.8,
+   "view": [
+    -0.083,
+    0.37,
+    0.925
+   ],
+   "ru": "Общие ладонные пальцевые ветви локтевого нерва",
+   "la": "Rr. digitales palmares communes n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Common palmar digital branches of ulnar nerve"
+  },
+  "Superficial branch of ulnar nerve.r": {
+   "key": "Superficial branch of ulnar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.867,
+   "view": [
+    0.173,
+    0.337,
+    0.926
+   ],
+   "ru": "Поверхностная ветвь локтевого нерва",
+   "la": "R. superficialis n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Superficial branch of ulnar nerve"
+  },
+  "Common palmar digital branches of ulnar nerve.l": {
+   "key": "Common palmar digital branches of ulnar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.7,
+   "view": [
+    0.163,
+    0.203,
+    0.966
+   ],
+   "ru": "Общие ладонные пальцевые ветви локтевого нерва",
+   "la": "Rr. digitales palmares communes n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Common palmar digital branches of ulnar nerve"
+  },
+  "Superficial branch of ulnar nerve.l": {
+   "key": "Superficial branch of ulnar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.883,
+   "view": [
+    -0.33,
+    0.167,
+    0.929
+   ],
+   "ru": "Поверхностная ветвь локтевого нерва",
+   "la": "R. superficialis n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Superficial branch of ulnar nerve"
+  },
+  "Palmar branch of ulnar nerve.r": {
+   "key": "Palmar branch of ulnar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.883,
+   "view": [
+    0.138,
+    0.111,
+    0.984
+   ],
+   "ru": "Ладонная ветвь локтевого нерва",
+   "la": "R. palmaris n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Palmar branch of ulnar nerve"
+  },
+  "Deep branch of ulnar nerve.r": {
+   "key": "Deep branch of ulnar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.833,
+   "view": [
+    -0.08,
+    0.254,
+    0.964
+   ],
+   "ru": "Глубокая ветвь локтевого нерва",
+   "la": "R. profundus n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Deep branch of ulnar nerve"
+  },
+  "Muscular branches of ulnar nerve.r": {
+   "key": "Muscular branches of ulnar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.933,
+   "view": [
+    0.254,
+    -0.861,
+    -0.44
+   ],
+   "ru": "Мышечные ветви локтевого нерва",
+   "la": "Rr. musculares n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Muscular branches of ulnar nerve"
+  },
+  "Ulnar nerve.r": {
+   "key": "Ulnar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    0.063,
+    -0.293,
+    -0.954
+   ],
+   "ru": "Локтевой нерв",
+   "la": "N. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Ulnar nerve"
+  },
+  "Palmar branch of ulnar nerve.l": {
+   "key": "Palmar branch of ulnar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.9,
+   "view": [
+    -0.121,
+    0.076,
+    0.99
+   ],
+   "ru": "Ладонная ветвь локтевого нерва",
+   "la": "R. palmaris n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Palmar branch of ulnar nerve"
+  },
+  "Deep branch of ulnar nerve.l": {
+   "key": "Deep branch of ulnar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.85,
+   "view": [
+    0.127,
+    0.184,
+    0.975
+   ],
+   "ru": "Глубокая ветвь локтевого нерва",
+   "la": "R. profundus n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Deep branch of ulnar nerve"
+  },
+  "Muscular branches of ulnar nerve.l": {
+   "key": "Muscular branches of ulnar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.933,
+   "view": [
+    -0.488,
+    -0.869,
+    -0.084
+   ],
+   "ru": "Мышечные ветви локтевого нерва",
+   "la": "Rr. musculares n. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Muscular branches of ulnar nerve"
+  },
+  "Ulnar nerve.l": {
+   "key": "Ulnar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.783,
+   "view": [
+    -0.929,
+    -0.24,
+    -0.28
+   ],
+   "ru": "Локтевой нерв",
+   "la": "N. ulnaris",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Ulnar nerve"
+  },
+  "Medial brachial cutaneous nerve.r": {
+   "key": "Medial brachial cutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.95,
+   "view": [
+    -0.391,
+    -0.39,
+    -0.834
+   ],
+   "ru": "Медиальный кожный нерв плеча",
+   "la": "N. cutaneus brachii medialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Medial brachial cutaneous nerve"
+  },
+  "Medial brachial cutaneous nerve.l": {
+   "key": "Medial brachial cutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.933,
+   "view": [
+    0.652,
+    -0.032,
+    -0.757
+   ],
+   "ru": "Медиальный кожный нерв плеча",
+   "la": "N. cutaneus brachii medialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Medial brachial cutaneous nerve"
+  },
+  "Proper palmar digital branches of median nerve.r": {
+   "key": "Proper palmar digital branches of median nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.95,
+   "view": [
+    -0.748,
+    0.161,
+    0.644
+   ],
+   "ru": "Собственные ладонные пальцевые ветви срединного нерва",
+   "la": "Rr. digitales palmares proprii n. mediani",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Proper palmar digital branches of median nerve"
+  },
+  "Proper palmar digital branches of median nerve.l": {
+   "key": "Proper palmar digital branches of median nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.8,
+   "view": [
+    0.03,
+    -0.748,
+    0.663
+   ],
+   "ru": "Собственные ладонные пальцевые ветви срединного нерва",
+   "la": "Rr. digitales palmares proprii n. mediani",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Proper palmar digital branches of median nerve"
+  },
+  "Common palmar digital branches of median nerve.r": {
+   "key": "Common palmar digital branches of median nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    -0.135,
+    0.154,
+    0.979
+   ],
+   "ru": "Общие ладонные пальцевые ветви срединного нерва",
+   "la": "Rr. digitales palmares communes n. mediani",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Common palmar digital branches of median nerve"
+  },
+  "(Communicating branch of median nerve with ulnar nerve).r": {
+   "key": "(Communicating branch of median nerve with ulnar nerve)",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.741,
+   "view": [
+    0.36,
+    0.269,
+    0.893
+   ],
+   "ru": "Соединительная ветвь срединного нерва с локтевым нервом",
+   "la": "R. communicans ulnaris n. mediani",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Communicating branch of median nerve with ulnar nerve"
+  },
+  "Median nerve.r": {
+   "key": "Median nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.8,
+   "view": [
+    0.328,
+    -0.58,
+    0.746
+   ],
+   "ru": "Срединный нерв",
+   "la": "N. medianus",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Median nerve"
+  },
+  "Anterior interosseous nerve of forearm.r": {
+   "key": "Anterior interosseous nerve of forearm",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.95,
+   "view": [
+    -0.783,
+    -0.372,
+    0.499
+   ],
+   "ru": "Передний межкостный нерв предплечья",
+   "la": "N. interosseus antebrachii anterior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Anterior interosseous nerve of forearm"
+  },
+  "Palmar branch of median nerve.r": {
+   "key": "Palmar branch of median nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.883,
+   "view": [
+    -0.141,
+    0.261,
+    0.955
+   ],
+   "ru": "Ладонная ветвь срединного нерва",
+   "la": "R. palmaris n. mediani",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Palmar branch of median nerve"
+  },
+  "Muscular branches of median nerve.r": {
+   "key": "Muscular branches of median nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.917,
+   "view": [
+    0.282,
+    -0.315,
+    0.907
+   ],
+   "ru": "Мышечные ветви срединного нерва",
+   "la": "Rr. musculares n. mediani",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Muscular branches of median nerve"
+  },
+  "Common palmar digital branches of median nerve.l": {
+   "key": "Common palmar digital branches of median nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.833,
+   "view": [
+    0.203,
+    0.153,
+    0.967
+   ],
+   "ru": "Общие ладонные пальцевые ветви срединного нерва",
+   "la": "Rr. digitales palmares communes n. mediani",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Common palmar digital branches of median nerve"
+  },
+  "(Communicating branch of median nerve with ulnar nerve).l": {
+   "key": "(Communicating branch of median nerve with ulnar nerve)",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.741,
+   "view": [
+    -0.301,
+    0.222,
+    0.927
+   ],
+   "ru": "Соединительная ветвь срединного нерва с локтевым нервом",
+   "la": "R. communicans ulnaris n. mediani",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Communicating branch of median nerve with ulnar nerve"
+  },
+  "Median nerve.l": {
+   "key": "Median nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.783,
+   "view": [
+    -0.204,
+    -0.209,
+    0.956
+   ],
+   "ru": "Срединный нерв",
+   "la": "N. medianus",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Median nerve"
+  },
+  "Anterior interosseous nerve of forearm.l": {
+   "key": "Anterior interosseous nerve of forearm",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.933,
+   "view": [
+    -0.028,
+    -0.167,
+    0.986
+   ],
+   "ru": "Передний межкостный нерв предплечья",
+   "la": "N. interosseus antebrachii anterior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Anterior interosseous nerve of forearm"
+  },
+  "Palmar branch of median nerve.l": {
+   "key": "Palmar branch of median nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.95,
+   "view": [
+    0.309,
+    0.35,
+    0.885
+   ],
+   "ru": "Ладонная ветвь срединного нерва",
+   "la": "R. palmaris n. mediani",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Palmar branch of median nerve"
+  },
+  "Muscular branches of median nerve.l": {
+   "key": "Muscular branches of median nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.9,
+   "view": [
+    -0.078,
+    -0.212,
+    0.974
+   ],
+   "ru": "Мышечные ветви срединного нерва",
+   "la": "Rr. musculares n. mediani",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Muscular branches of median nerve"
+  },
+  "Intercostal nerves.r": {
+   "key": "Intercostal nerves",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.617,
+   "view": [
+    -0.319,
+    -0.943,
+    0.092
+   ],
+   "ru": "Межрёберные нервы",
+   "la": "Nn. intercostales",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Intercostal nerves"
+  },
+  "Intercostal nerves.l": {
+   "key": "Intercostal nerves",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.633,
+   "view": [
+    0.049,
+    -0.549,
+    0.835
+   ],
+   "ru": "Межрёберные нервы",
+   "la": "Nn. intercostales",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Intercostal nerves"
+  },
+  "Iliohypogastric nerve.r": {
+   "key": "Iliohypogastric nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    -0.971,
+    -0.198,
+    -0.136
+   ],
+   "ru": "Подвздошно-подчревный нерв",
+   "la": "N. iliohypogastricus",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Iliohypogastric nerve"
+  },
+  "Iliohypogastric nerve.l": {
+   "key": "Iliohypogastric nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.717,
+   "view": [
+    0.563,
+    -0.428,
+    -0.707
+   ],
+   "ru": "Подвздошно-подчревный нерв",
+   "la": "N. iliohypogastricus",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Iliohypogastric nerve"
+  },
+  "Ilio-inguinal nerve.r": {
+   "key": "Ilio-inguinal nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    -0.175,
+    0.093,
+    0.98
+   ],
+   "ru": "Подвздошно-паховый нерв",
+   "la": "N. ilioinguinalis",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Ilio-inguinal nerve"
+  },
+  "Ilio-inguinal nerve.l": {
+   "key": "Ilio-inguinal nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.833,
+   "view": [
+    0.24,
+    -0.056,
+    0.969
+   ],
+   "ru": "Подвздошно-паховый нерв",
+   "la": "N. ilioinguinalis",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Ilio-inguinal nerve"
+  },
+  "Infrapatellar branch of saphenous nerve.r": {
+   "key": "Infrapatellar branch of saphenous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.963,
+   "view": [
+    0.101,
+    -0.224,
+    0.969
+   ],
+   "ru": "Поднадколенниковая ветвь подкожного нерва",
+   "la": "R. infrapatellaris n. sapheni",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Infrapatellar branch of saphenous nerve"
+  },
+  "Saphenous nerve.r": {
+   "key": "Saphenous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.717,
+   "view": [
+    0.809,
+    -0.549,
+    0.21
+   ],
+   "ru": "Подкожный нерв",
+   "la": "N. saphenus",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Saphenous nerve"
+  },
+  "Medial crural cutaneous branches of saphenous nerve.r": {
+   "key": "Medial crural cutaneous branches of saphenous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.63,
+   "view": [
+    0.303,
+    -0.849,
+    0.432
+   ],
+   "ru": "Медиальные кожные ветви голени подкожного нерва",
+   "la": "Rr. cutanei cruris mediales n. sapheni",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Medial crural cutaneous branches of saphenous nerve"
+  },
+  "Sural nerve.r": {
+   "key": "Sural nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.8,
+   "view": [
+    -0.826,
+    0.42,
+    -0.375
+   ],
+   "ru": "Икроножный нерв",
+   "la": "N. suralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Sural nerve"
+  },
+  "Sural communicating branch of common fibular nerve.r": {
+   "key": "Sural communicating branch of common fibular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    -0.637,
+    -0.13,
+    -0.76
+   ],
+   "ru": "Малоберцовая соединительная ветвь общего малоберцового нерва",
+   "la": "R. communicans fibularis n. fibularis communis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Sural communicating branch of common fibular nerve"
+  },
+  "Medial sural cutaneous nerve.r": {
+   "key": "Medial sural cutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.667,
+   "view": [
+    0.093,
+    -0.172,
+    -0.981
+   ],
+   "ru": "Медиальный кожный нерв икры",
+   "la": "N. cutaneus surae medialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Medial sural cutaneous nerve"
+  },
+  "Infrapatellar branch of saphenous nerve.l": {
+   "key": "Infrapatellar branch of saphenous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.963,
+   "view": [
+    -0.072,
+    -0.329,
+    0.942
+   ],
+   "ru": "Поднадколенниковая ветвь подкожного нерва",
+   "la": "R. infrapatellaris n. sapheni",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Infrapatellar branch of saphenous nerve"
+  },
+  "Saphenous nerve.l": {
+   "key": "Saphenous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.85,
+   "view": [
+    -0.846,
+    -0.066,
+    0.53
+   ],
+   "ru": "Подкожный нерв",
+   "la": "N. saphenus",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Saphenous nerve"
+  },
+  "Medial crural cutaneous branches of saphenous nerve.l": {
+   "key": "Medial crural cutaneous branches of saphenous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.63,
+   "view": [
+    -0.094,
+    -0.936,
+    0.339
+   ],
+   "ru": "Медиальные кожные ветви голени подкожного нерва",
+   "la": "Rr. cutanei cruris mediales n. sapheni",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Medial crural cutaneous branches of saphenous nerve"
+  },
+  "Sural nerve.l": {
+   "key": "Sural nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    0.924,
+    0.081,
+    -0.374
+   ],
+   "ru": "Икроножный нерв",
+   "la": "N. suralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Sural nerve"
+  },
+  "Sural communicating branch of common fibular nerve.l": {
+   "key": "Sural communicating branch of common fibular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.8,
+   "view": [
+    0.495,
+    -0.14,
+    -0.857
+   ],
+   "ru": "Малоберцовая соединительная ветвь общего малоберцового нерва",
+   "la": "R. communicans fibularis n. fibularis communis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Sural communicating branch of common fibular nerve"
+  },
+  "Medial sural cutaneous nerve.l": {
+   "key": "Medial sural cutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.667,
+   "view": [
+    -0.2,
+    -0.205,
+    -0.958
+   ],
+   "ru": "Медиальный кожный нерв икры",
+   "la": "N. cutaneus surae medialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Medial sural cutaneous nerve"
+  },
+  "Anterior cutaneous branches of femoral nerve.r": {
+   "key": "Anterior cutaneous branches of femoral nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.717,
+   "view": [
+    0.396,
+    -0.173,
+    0.902
+   ],
+   "ru": "Передние кожные ветви бедренного нерва",
+   "la": "Rr. cutanei anteriores n. femoralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Anterior cutaneous branches of femoral nerve"
+  },
+  "Anterior cutaneous branches of femoral nerve.l": {
+   "key": "Anterior cutaneous branches of femoral nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    -0.113,
+    -0.198,
+    0.974
+   ],
+   "ru": "Передние кожные ветви бедренного нерва",
+   "la": "Rr. cutanei anteriores n. femoralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Anterior cutaneous branches of femoral nerve"
+  },
+  "Femoral nerve.r": {
+   "key": "Femoral nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.817,
+   "view": [
+    -0.312,
+    0.009,
+    0.95
+   ],
+   "ru": "Бедренный нерв",
+   "la": "N. femoralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Femoral nerve"
+  },
+  "Lateral femoral cutaneous nerve.r": {
+   "key": "Lateral femoral cutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.983,
+   "view": [
+    -0.859,
+    -0.127,
+    0.496
+   ],
+   "ru": "Латеральный кожный нерв бедра",
+   "la": "N. cutaneus femoris lateralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Lateral femoral cutaneous nerve"
+  },
+  "Femoral nerve.l": {
+   "key": "Femoral nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.817,
+   "view": [
+    0.232,
+    -0.237,
+    0.943
+   ],
+   "ru": "Бедренный нерв",
+   "la": "N. femoralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Femoral nerve"
+  },
+  "Lateral femoral cutaneous nerve.l": {
+   "key": "Lateral femoral cutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.983,
+   "view": [
+    0.982,
+    -0.13,
+    -0.135
+   ],
+   "ru": "Латеральный кожный нерв бедра",
+   "la": "N. cutaneus femoris lateralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Lateral femoral cutaneous nerve"
+  },
+  "Obturator nerve.r": {
+   "key": "Obturator nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.817,
+   "view": [
+    -0.727,
+    0.557,
+    -0.402
+   ],
+   "ru": "Запирательный нерв",
+   "la": "N. obturatorius",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Obturator nerve"
+  },
+  "Posterior branch of obturator nerve.r": {
+   "key": "Posterior branch of obturator nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.917,
+   "view": [
+    0.124,
+    -0.9,
+    -0.418
+   ],
+   "ru": "Задняя ветвь запирательного нерва",
+   "la": "R. posterior n. obturatorii",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Posterior branch of obturator nerve"
+  },
+  "Anterior branch of obturator nerve.r": {
+   "key": "Anterior branch of obturator nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.9,
+   "view": [
+    0.407,
+    -0.681,
+    -0.609
+   ],
+   "ru": "Передняя ветвь запирательного нерва",
+   "la": "R. anterior n. obturatorii",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Anterior branch of obturator nerve"
+  },
+  "Obturator nerve.l": {
+   "key": "Obturator nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.833,
+   "view": [
+    0.47,
+    0.149,
+    0.87
+   ],
+   "ru": "Запирательный нерв",
+   "la": "N. obturatorius",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Obturator nerve"
+  },
+  "Posterior branch of obturator nerve.l": {
+   "key": "Posterior branch of obturator nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.933,
+   "view": [
+    -0.53,
+    -0.729,
+    -0.433
+   ],
+   "ru": "Задняя ветвь запирательного нерва",
+   "la": "R. posterior n. obturatorii",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Posterior branch of obturator nerve"
+  },
+  "Anterior branch of obturator nerve.l": {
+   "key": "Anterior branch of obturator nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.867,
+   "view": [
+    -0.524,
+    -0.687,
+    -0.503
+   ],
+   "ru": "Передняя ветвь запирательного нерва",
+   "la": "R. anterior n. obturatorii",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Anterior branch of obturator nerve"
+  },
+  "Genitofemoral nerve.r": {
+   "key": "Genitofemoral nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.817,
+   "view": [
+    -0.685,
+    -0.652,
+    -0.324
+   ],
+   "ru": "Бедренно-половой нерв",
+   "la": "N. genitofemoralis",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Genitofemoral nerve"
+  },
+  "Femoral branch of genitofemoral nerve.r": {
+   "key": "Femoral branch of genitofemoral nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.933,
+   "view": [
+    -0.235,
+    -0.225,
+    0.946
+   ],
+   "ru": "Бедренная ветвь бедренно-полового нерва",
+   "la": "R. femoralis n. genitofemoralis",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Femoral branch of genitofemoral nerve"
+  },
+  "Genital branch of genitofemoral nerve.r": {
+   "key": "Genital branch of genitofemoral nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.867,
+   "view": [
+    0.276,
+    -0.273,
+    0.922
+   ],
+   "ru": "Половая ветвь бедренно-полового нерва",
+   "la": "R. genitalis n. genitofemoralis",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Genital branch of genitofemoral nerve"
+  },
+  "Genitofemoral nerve.l": {
+   "key": "Genitofemoral nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    0.984,
+    -0.177,
+    0.021
+   ],
+   "ru": "Бедренно-половой нерв",
+   "la": "N. genitofemoralis",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Genitofemoral nerve"
+  },
+  "Femoral branch of genitofemoral nerve.l": {
+   "key": "Femoral branch of genitofemoral nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.917,
+   "view": [
+    0.131,
+    -0.243,
+    0.961
+   ],
+   "ru": "Бедренная ветвь бедренно-полового нерва",
+   "la": "R. femoralis n. genitofemoralis",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Femoral branch of genitofemoral nerve"
+  },
+  "Genital branch of genitofemoral nerve.l": {
+   "key": "Genital branch of genitofemoral nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.933,
+   "view": [
+    -0.175,
+    -0.142,
+    0.974
+   ],
+   "ru": "Половая ветвь бедренно-полового нерва",
+   "la": "R. genitalis n. genitofemoralis",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Genital branch of genitofemoral nerve"
+  },
+  "Dorsal digital branches of superficial fibular nerve.r": {
+   "key": "Dorsal digital branches of superficial fibular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.7,
+   "view": [
+    0.173,
+    0.831,
+    0.528
+   ],
+   "ru": "Тыльные пальцевые ветви поверхностного малоберцового нерва",
+   "la": "Rr. digitales dorsales n. fibularis superficialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Dorsal digital branches of superficial fibular nerve"
+  },
+  "Superficial fibular nerve.r": {
+   "key": "Superficial fibular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.967,
+   "view": [
+    -0.99,
+    -0.02,
+    0.139
+   ],
+   "ru": "Поверхностный малоберцовый нерв",
+   "la": "N. fibularis superficialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Superficial fibular nerve"
+  },
+  "Medial dorsal cutaneous nerve of foot.r": {
+   "key": "Medial dorsal cutaneous nerve of foot",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.65,
+   "view": [
+    -0.248,
+    0.798,
+    0.549
+   ],
+   "ru": "Медиальный тыльный кожный нерв стопы",
+   "la": "N. cutaneus dorsalis medialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Medial dorsal cutaneous nerve of foot"
+  },
+  "Intermediate dorsal cutaneous nerve of foot.r": {
+   "key": "Intermediate dorsal cutaneous nerve of foot",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    -0.856,
+    0.507,
+    0.103
+   ],
+   "ru": "Промежуточный тыльный кожный нерв стопы",
+   "la": "N. cutaneus dorsalis intermedius",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Intermediate dorsal cutaneous nerve of foot"
+  },
+  "Dorsal digital branches of superficial fibular nerve.l": {
+   "key": "Dorsal digital branches of superficial fibular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.75,
+   "view": [
+    0.479,
+    0.604,
+    0.637
+   ],
+   "ru": "Тыльные пальцевые ветви поверхностного малоберцового нерва",
+   "la": "Rr. digitales dorsales n. fibularis superficialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Dorsal digital branches of superficial fibular nerve"
+  },
+  "Superficial fibular nerve.l": {
+   "key": "Superficial fibular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.9,
+   "view": [
+    0.982,
+    -0.103,
+    0.157
+   ],
+   "ru": "Поверхностный малоберцовый нерв",
+   "la": "N. fibularis superficialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Superficial fibular nerve"
+  },
+  "Medial dorsal cutaneous nerve of foot.l": {
+   "key": "Medial dorsal cutaneous nerve of foot",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.617,
+   "view": [
+    0.195,
+    0.8,
+    0.567
+   ],
+   "ru": "Медиальный тыльный кожный нерв стопы",
+   "la": "N. cutaneus dorsalis medialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Medial dorsal cutaneous nerve of foot"
+  },
+  "Intermediate dorsal cutaneous nerve of foot.l": {
+   "key": "Intermediate dorsal cutaneous nerve of foot",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.867,
+   "view": [
+    0.816,
+    0.564,
+    0.125
+   ],
+   "ru": "Промежуточный тыльный кожный нерв стопы",
+   "la": "N. cutaneus dorsalis intermedius",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Intermediate dorsal cutaneous nerve of foot"
+  },
+  "Dorsal digital branches of deep fibular nerve.r": {
+   "key": "Dorsal digital branches of deep fibular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.85,
+   "view": [
+    -0.054,
+    0.711,
+    0.701
+   ],
+   "ru": "Тыльные пальцевые ветви глубокого малоберцового нерва",
+   "la": "Rr. digitales dorsales n. fibularis profundi",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Dorsal digital branches of deep fibular nerve"
+  },
+  "Muscular branches of deep fibular nerve.r": {
+   "key": "Muscular branches of deep fibular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.633,
+   "view": [
+    -0.814,
+    0.519,
+    0.26
+   ],
+   "ru": "Мышечные ветви глубокого малоберцового нерва",
+   "la": "Rr. musculares n. fibularis profundi",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Muscular branches of deep fibular nerve"
+  },
+  "Deep fibular nerve.r": {
+   "key": "Deep fibular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.85,
+   "view": [
+    -0.676,
+    0.241,
+    0.697
+   ],
+   "ru": "Глубокий малоберцовый нерв",
+   "la": "N. fibularis profundus",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Deep fibular nerve"
+  },
+  "Dorsal digital branches of deep fibular nerve.l": {
+   "key": "Dorsal digital branches of deep fibular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.9,
+   "view": [
+    -0.019,
+    0.815,
+    0.579
+   ],
+   "ru": "Тыльные пальцевые ветви глубокого малоберцового нерва",
+   "la": "Rr. digitales dorsales n. fibularis profundi",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Dorsal digital branches of deep fibular nerve"
+  },
+  "Muscular branches of deep fibular nerve.l": {
+   "key": "Muscular branches of deep fibular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.65,
+   "view": [
+    0.768,
+    0.585,
+    0.26
+   ],
+   "ru": "Мышечные ветви глубокого малоберцового нерва",
+   "la": "Rr. musculares n. fibularis profundi",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Muscular branches of deep fibular nerve"
+  },
+  "Deep fibular nerve.l": {
+   "key": "Deep fibular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.817,
+   "view": [
+    0.652,
+    0.651,
+    0.388
+   ],
+   "ru": "Глубокий малоберцовый нерв",
+   "la": "N. fibularis profundus",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Deep fibular nerve"
+  },
+  "Sciatic nerve.r": {
+   "key": "Sciatic nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    -0.184,
+    -0.219,
+    -0.958
+   ],
+   "ru": "Седалищный нерв",
+   "la": "N. ischiadicus",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Sciatic nerve"
+  },
+  "Tibial nerve.r": {
+   "key": "Tibial nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.883,
+   "view": [
+    0.081,
+    0.046,
+    -0.996
+   ],
+   "ru": "Большеберцовый нерв",
+   "la": "N. tibialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Tibial nerve"
+  },
+  "Proper plantar digital branches of medial plantar nerve.r": {
+   "key": "Proper plantar digital branches of medial plantar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.8,
+   "view": [
+    0.008,
+    -0.971,
+    0.239
+   ],
+   "ru": "Собственные подошвенные пальцевые ветви медиального подошвенного нерва",
+   "la": "Rr. digitales plantares proprii n. plantaris medialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Proper plantar digital branches of medial plantar nerve"
+  },
+  "Common plantar digital branches of lateral plantar nerve.r": {
+   "key": "Common plantar digital branches of lateral plantar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.8,
+   "view": [
+    0.121,
+    -0.987,
+    -0.11
+   ],
+   "ru": "Общие подошвенные пальцевые ветви латерального подошвенного нерва",
+   "la": "Rr. digitales plantares communes n. plantaris lateralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Common plantar digital branches of lateral plantar nerve"
+  },
+  "Lateral plantar nerve.r": {
+   "key": "Lateral plantar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.9,
+   "view": [
+    0.453,
+    -0.891,
+    0.015
+   ],
+   "ru": "Латеральный подошвенный нерв",
+   "la": "N. plantaris lateralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Lateral plantar nerve"
+  },
+  "Medial plantar nerve.r": {
+   "key": "Medial plantar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.85,
+   "view": [
+    0.476,
+    -0.879,
+    0.01
+   ],
+   "ru": "Медиальный подошвенный нерв",
+   "la": "N. plantaris medialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Medial plantar nerve"
+  },
+  "Common fibular nerve.r": {
+   "key": "Common fibular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.817,
+   "view": [
+    -0.622,
+    0.08,
+    -0.779
+   ],
+   "ru": "Общий малоберцовый нерв",
+   "la": "N. fibularis communis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Common fibular nerve"
+  },
+  "Sciatic nerve.l": {
+   "key": "Sciatic nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.75,
+   "view": [
+    0.157,
+    -0.143,
+    -0.977
+   ],
+   "ru": "Седалищный нерв",
+   "la": "N. ischiadicus",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Sciatic nerve"
+  },
+  "Tibial nerve.l": {
+   "key": "Tibial nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.883,
+   "view": [
+    -0.054,
+    0.057,
+    -0.997
+   ],
+   "ru": "Большеберцовый нерв",
+   "la": "N. tibialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Tibial nerve"
+  },
+  "Proper plantar digital branches of medial plantar nerve.l": {
+   "key": "Proper plantar digital branches of medial plantar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.783,
+   "view": [
+    -0.08,
+    -0.997,
+    -0.023
+   ],
+   "ru": "Собственные подошвенные пальцевые ветви медиального подошвенного нерва",
+   "la": "Rr. digitales plantares proprii n. plantaris medialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Proper plantar digital branches of medial plantar nerve"
+  },
+  "Common plantar digital branches of lateral plantar nerve.l": {
+   "key": "Common plantar digital branches of lateral plantar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.783,
+   "view": [
+    -0.1,
+    -0.96,
+    -0.26
+   ],
+   "ru": "Общие подошвенные пальцевые ветви латерального подошвенного нерва",
+   "la": "Rr. digitales plantares communes n. plantaris lateralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Common plantar digital branches of lateral plantar nerve"
+  },
+  "Lateral plantar nerve.l": {
+   "key": "Lateral plantar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.917,
+   "view": [
+    -0.368,
+    -0.927,
+    -0.075
+   ],
+   "ru": "Латеральный подошвенный нерв",
+   "la": "N. plantaris lateralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Lateral plantar nerve"
+  },
+  "Medial plantar nerve.l": {
+   "key": "Medial plantar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.817,
+   "view": [
+    -0.672,
+    -0.739,
+    -0.041
+   ],
+   "ru": "Медиальный подошвенный нерв",
+   "la": "N. plantaris medialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Medial plantar nerve"
+  },
+  "Common fibular nerve.l": {
+   "key": "Common fibular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.8,
+   "view": [
+    0.671,
+    0.181,
+    -0.719
+   ],
+   "ru": "Общий малоберцовый нерв",
+   "la": "N. fibularis communis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Common fibular nerve"
+  },
+  "Proper plantar digital branches of lateral plantar nerve.r": {
+   "key": "Proper plantar digital branches of lateral plantar nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.85,
+   "view": [
+    -0.897,
+    -0.301,
+    0.324
+   ],
+   "ru": "Собственные подошвенные пальцевые ветви латерального подошвенного нерва",
+   "la": "Rr. digitales plantares proprii n. plantaris lateralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Proper plantar digital branches of lateral plantar nerve"
+  },
+  "Proper plantar digital branches of lateral plantar nerve.l": {
+   "key": "Proper plantar digital branches of lateral plantar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.817,
+   "view": [
+    0.377,
+    -0.897,
+    0.23
+   ],
+   "ru": "Собственные подошвенные пальцевые ветви латерального подошвенного нерва",
+   "la": "Rr. digitales plantares proprii n. plantaris lateralis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Proper plantar digital branches of lateral plantar nerve"
+  },
+  "Common plantar digital branches of medial plantar nerve": {
+   "key": "Common plantar digital branches of medial plantar nerve",
+   "side": null,
+   "layer": "nerves",
+   "exposure": 0.917,
+   "view": [
+    0.492,
+    -0.869,
+    -0.05
+   ],
+   "ru": "Общие подошвенные пальцевые ветви медиального подошвенного нерва",
+   "la": "Rr. digitales plantares communes n. plantaris medialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Common plantar digital branches of medial plantar nerve"
+  },
+  "Common plantar digital branches of medial plantar nerve.l": {
+   "key": "Common plantar digital branches of medial plantar nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.917,
+   "view": [
+    -0.367,
+    -0.919,
+    -0.146
+   ],
+   "ru": "Общие подошвенные пальцевые ветви медиального подошвенного нерва",
+   "la": "Rr. digitales plantares communes n. plantaris medialis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Common plantar digital branches of medial plantar nerve"
+  },
+  "Sympathetic nerves.r": {
+   "key": "Sympathetic nerves",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.617,
+   "view": [
+    -0.532,
+    -0.315,
+    -0.786
+   ],
+   "ru": "Симпатические нервы",
+   "la": "Nn. sympathici",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Sympathetic nerves"
+  },
+  "Sympathetic trunk.r": {
+   "key": "Sympathetic trunk",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.6,
+   "view": [
+    -1.0,
+    -0.026,
+    0.005
+   ],
+   "ru": "Симпатический ствол",
+   "la": "Truncus sympathicus",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Sympathetic trunk"
+  },
+  "Sympathetic nerves.l": {
+   "key": "Sympathetic nerves",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.583,
+   "view": [
+    0.397,
+    -0.14,
+    -0.907
+   ],
+   "ru": "Симпатические нервы",
+   "la": "Nn. sympathici",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Sympathetic nerves"
+  },
+  "Sympathetic trunk.l": {
+   "key": "Sympathetic trunk",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.467,
+   "view": [
+    0.803,
+    -0.259,
+    0.537
+   ],
+   "ru": "Симпатический ствол",
+   "la": "Truncus sympathicus",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Sympathetic trunk"
+  },
+  "Cauda equina": {
+   "key": "Cauda equina",
+   "side": null,
+   "layer": "nerves",
+   "exposure": 0.35,
+   "view": [
+    0.141,
+    -0.118,
+    -0.983
+   ],
+   "ru": "Конский хвост",
+   "la": "Cauda equina",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Cauda equina"
+  },
+  "Posterior root of spinal nerve.r": {
+   "key": "Posterior root of spinal nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.383,
+   "view": [
+    -0.011,
+    -0.164,
+    -0.986
+   ],
+   "ru": "Задний корешок спинномозгового нерва",
+   "la": "Radix posterior n. spinalis",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Posterior root of spinal nerve"
+  },
+  "Anterior root of spinal nerve.r": {
+   "key": "Anterior root of spinal nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.367,
+   "view": [
+    -0.644,
+    -0.247,
+    -0.724
+   ],
+   "ru": "Передний корешок спинномозгового нерва",
+   "la": "Radix anterior n. spinalis",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Anterior root of spinal nerve"
+  },
+  "Anterior division of superior trunk of brachial plexus.r": {
+   "key": "Anterior division of superior trunk of brachial plexus",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.75,
+   "view": [
+    -0.558,
+    0.828,
+    -0.06
+   ],
+   "ru": "Передний отдел верхнего ствола плечевого сплетения",
+   "la": "Divisio anterior trunci superioris plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Anterior division of superior trunk of brachial plexus"
+  },
+  "Anterior division of inferior trunk of brachial plexus.r": {
+   "key": "Anterior division of inferior trunk of brachial plexus",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.648,
+   "view": [
+    -0.686,
+    0.692,
+    0.227
+   ],
+   "ru": "Передний отдел нижнего ствола плечевого сплетения",
+   "la": "Divisio anterior trunci inferioris plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Anterior division of inferior trunk of brachial plexus"
+  },
+  "Posterior division of inferior trunk of brachial plexus.r": {
+   "key": "Posterior division of inferior trunk of brachial plexus",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.556,
+   "view": [
+    -0.615,
+    0.666,
+    0.422
+   ],
+   "ru": "Задний отдел нижнего ствола плечевого сплетения",
+   "la": "Divisio posterior trunci inferioris plexus brachialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Posterior division of inferior trunk of brachial plexus"
+  },
+  "Medial pectoral nerve.r": {
+   "key": "Medial pectoral nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.817,
+   "view": [
+    -0.523,
+    0.382,
+    0.762
+   ],
+   "ru": "Медиальный грудной нерв",
+   "la": "N. pectoralis medialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Medial pectoral nerve"
+  },
+  "Medial pectoral nerve.l": {
+   "key": "Medial pectoral nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.867,
+   "view": [
+    0.432,
+    0.432,
+    0.792
+   ],
+   "ru": "Медиальный грудной нерв",
+   "la": "N. pectoralis medialis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Medial pectoral nerve"
+  },
+  "Superior subscapular nerve.r": {
+   "key": "Superior subscapular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.65,
+   "view": [
+    0.61,
+    0.774,
+    0.17
+   ],
+   "ru": "Верхний подлопаточный нерв",
+   "la": "N. subscapularis superior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Superior subscapular nerve"
+  },
+  "Inferior subscapular nerve.r": {
+   "key": "Inferior subscapular nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.6,
+   "view": [
+    -0.709,
+    -0.531,
+    0.465
+   ],
+   "ru": "Нижний подлопаточный нерв",
+   "la": "N. subscapularis inferior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Inferior subscapular nerve"
+  },
+  "Thoracodorsal nerve.r": {
+   "key": "Thoracodorsal nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.917,
+   "view": [
+    -0.708,
+    -0.304,
+    -0.638
+   ],
+   "ru": "Грудоспинной нерв",
+   "la": "N. thoracodorsalis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Thoracodorsal nerve"
+  },
+  "Thoracodorsal nerve.l": {
+   "key": "Thoracodorsal nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.933,
+   "view": [
+    0.796,
+    -0.543,
+    -0.269
+   ],
+   "ru": "Грудоспинной нерв",
+   "la": "N. thoracodorsalis",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Thoracodorsal nerve"
+  },
+  "Superior gluteal nerve.l": {
+   "key": "Superior gluteal nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.75,
+   "view": [
+    0.835,
+    -0.01,
+    -0.55
+   ],
+   "ru": "Верхний ягодичный нерв",
+   "la": "N. gluteus superior",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Superior gluteal nerve"
+  },
+  "Superior gluteal nerve.r": {
+   "key": "Superior gluteal nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.683,
+   "view": [
+    -0.85,
+    -0.024,
+    -0.526
+   ],
+   "ru": "Верхний ягодичный нерв",
+   "la": "N. gluteus superior",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Superior gluteal nerve"
+  },
+  "Nerve to piriformis muscle.r": {
+   "key": "Nerve to piriformis muscle",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.817,
+   "view": [
+    -0.708,
+    -0.039,
+    -0.705
+   ],
+   "ru": "Нерв грушевидной мышцы",
+   "la": "N. musculi piriformis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Nerve to piriformis muscle"
+  },
+  "Nerve to piriformis muscle.l": {
+   "key": "Nerve to piriformis muscle",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.817,
+   "view": [
+    0.803,
+    -0.18,
+    -0.569
+   ],
+   "ru": "Нерв грушевидной мышцы",
+   "la": "N. musculi piriformis",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Nerve to piriformis muscle"
+  },
+  "Nerve to quadratus femoris muscle.r": {
+   "key": "Nerve to quadratus femoris muscle",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.767,
+   "view": [
+    -0.551,
+    -0.17,
+    -0.817
+   ],
+   "ru": "Нерв квадратной мышцы бедра",
+   "la": "N. musculi quadrati femoris",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Nerve to quadratus femoris muscle"
+  },
+  "Nerve to quadratus femoris muscle.l": {
+   "key": "Nerve to quadratus femoris muscle",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.717,
+   "view": [
+    0.454,
+    -0.338,
+    -0.824
+   ],
+   "ru": "Нерв квадратной мышцы бедра",
+   "la": "N. musculi quadrati femoris",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Nerve to quadratus femoris muscle"
+  },
+  "Posterior femoral cutaneous nerve.r": {
+   "key": "Posterior femoral cutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.683,
+   "view": [
+    0.165,
+    -0.382,
+    -0.909
+   ],
+   "ru": "Задний кожный нерв бедра",
+   "la": "N. cutaneus femoris posterior",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Posterior femoral cutaneous nerve"
+  },
+  "Anterior root of posterior femoral cutaneous nerve.r": {
+   "key": "Anterior root of posterior femoral cutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.783,
+   "view": [
+    -0.186,
+    -0.932,
+    -0.311
+   ],
+   "ru": "Передний корешок заднего кожного нерва бедра",
+   "la": "Radix anterior n. cutanei femoris posterioris",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Anterior root of posterior femoral cutaneous nerve"
+  },
+  "Posterior root of posterior femoral cutaneous nerve.r": {
+   "key": "Posterior root of posterior femoral cutaneous nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.75,
+   "view": [
+    -0.142,
+    0.164,
+    -0.976
+   ],
+   "ru": "Задний корешок заднего кожного нерва бедра",
+   "la": "Radix posterior n. cutanei femoris posterioris",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Posterior root of posterior femoral cutaneous nerve"
+  },
+  "Posterior root of posterior femoral cutaneous nerve.l": {
+   "key": "Posterior root of posterior femoral cutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.633,
+   "view": [
+    0.167,
+    0.252,
+    -0.953
+   ],
+   "ru": "Задний корешок заднего кожного нерва бедра",
+   "la": "Radix posterior n. cutanei femoris posterioris",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Posterior root of posterior femoral cutaneous nerve"
+  },
+  "Pudendal nerve.l": {
+   "key": "Pudendal nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.583,
+   "view": [
+    -0.289,
+    -0.915,
+    -0.281
+   ],
+   "ru": "Половой нерв",
+   "la": "N. pudendus",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Pudendal nerve"
+  },
+  "Pudendal nerve.r": {
+   "key": "Pudendal nerve",
+   "side": "r",
+   "layer": "nerves",
+   "exposure": 0.733,
+   "view": [
+    0.15,
+    -0.793,
+    -0.591
+   ],
+   "ru": "Половой нерв",
+   "la": "N. pudendus",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Pudendal nerve"
+  },
+  "Posterior root of spinal nerve.l": {
+   "key": "Posterior root of spinal nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.55,
+   "view": [
+    0.465,
+    -0.321,
+    -0.825
+   ],
+   "ru": "Задний корешок спинномозгового нерва",
+   "la": "Radix posterior n. spinalis",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Posterior root of spinal nerve"
+  },
+  "Anterior root of spinal nerve.l": {
+   "key": "Anterior root of spinal nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.417,
+   "view": [
+    0.184,
+    -0.525,
+    -0.831
+   ],
+   "ru": "Передний корешок спинномозгового нерва",
+   "la": "Radix anterior n. spinalis",
+   "kind": "n",
+   "region": "n_trunk",
+   "en": "Anterior root of spinal nerve"
+  },
+  "Posterior femoral cutaneous nerve.l": {
+   "key": "Posterior femoral cutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.75,
+   "view": [
+    0.338,
+    -0.24,
+    -0.91
+   ],
+   "ru": "Задний кожный нерв бедра",
+   "la": "N. cutaneus femoris posterior",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Posterior femoral cutaneous nerve"
+  },
+  "Anterior root of posterior femoral cutaneous nerve.l": {
+   "key": "Anterior root of posterior femoral cutaneous nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.783,
+   "view": [
+    0.424,
+    -0.9,
+    0.098
+   ],
+   "ru": "Передний корешок заднего кожного нерва бедра",
+   "la": "Radix anterior n. cutanei femoris posterioris",
+   "kind": "n",
+   "region": "n_lower",
+   "en": "Anterior root of posterior femoral cutaneous nerve"
+  },
+  "Superior subscapular nerve.l": {
+   "key": "Superior subscapular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.75,
+   "view": [
+    -0.715,
+    0.554,
+    0.425
+   ],
+   "ru": "Верхний подлопаточный нерв",
+   "la": "N. subscapularis superior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Superior subscapular nerve"
+  },
+  "Inferior subscapular nerve.l": {
+   "key": "Inferior subscapular nerve",
+   "side": "l",
+   "layer": "nerves",
+   "exposure": 0.583,
+   "view": [
+    0.054,
+    -0.954,
+    0.295
+   ],
+   "ru": "Нижний подлопаточный нерв",
+   "la": "N. subscapularis inferior",
+   "kind": "n",
+   "region": "n_upper",
+   "en": "Inferior subscapular nerve"
+  }
+ }
+}

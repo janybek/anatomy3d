@@ -1,0 +1,3871 @@
+{
+ "regions": [
+  {
+   "key": "v_head",
+   "ru": "Вены головы и шеи",
+   "la": "Venae capitis et colli",
+   "layer": "veins",
+   "en": "Veins of head and neck"
+  },
+  {
+   "key": "v_thorax",
+   "ru": "Вены груди",
+   "la": "Venae thoracis",
+   "layer": "veins",
+   "en": "Veins of thorax"
+  },
+  {
+   "key": "v_abdomen",
+   "ru": "Вены живота и таза",
+   "la": "Venae abdominis et pelvis",
+   "layer": "veins",
+   "en": "Veins of abdomen and pelvis"
+  },
+  {
+   "key": "v_upper",
+   "ru": "Вены верхней конечности",
+   "la": "Venae membri superioris",
+   "layer": "veins",
+   "en": "Veins of upper limb"
+  },
+  {
+   "key": "v_lower",
+   "ru": "Вены нижней конечности",
+   "la": "Venae membri inferioris",
+   "layer": "veins",
+   "en": "Veins of lower limb"
+  }
+ ],
+ "order": [
+  "Accessory hemi-azygos vein",
+  "Angular vein",
+  "Anterior circumflex humeral vein",
+  "Anterior division of retromandibular vein",
+  "Anterior intercavernous sinus",
+  "Anterior jugular vein",
+  "Anterior tibial veins",
+  "Anterior vein of left lung",
+  "Anterior vein of right lung",
+  "Apical vein of right lung",
+  "Apicoposterior vein of left lung",
+  "Axillary vein",
+  "Azygos vein",
+  "Basilic vein",
+  "Brachial veins",
+  "Cephalic vein",
+  "Circumflex scapular vein",
+  "Common facial vein",
+  "Common iliac vein",
+  "Coronary sinus",
+  "Deep dorsal vein of penis",
+  "Deep femoral vein",
+  "Deep venous palmar arch",
+  "Dorsal digital veins of foot",
+  "Dorsal digital veins of hand",
+  "Dorsal metatarsal veins",
+  "Dorsal venous arch of foot",
+  "Dorsal venous network of hand",
+  "External iliac vein",
+  "External jugular vein",
+  "External pudendal veins",
+  "Facial vein",
+  "Femoral vein",
+  "Fibular veins",
+  "Genicular veins",
+  "Great cardiac vein",
+  "Great saphenous vein",
+  "Hemi-azygos vein",
+  "Hepatic portal vein",
+  "Hepatic veins",
+  "Iliolumbar vein",
+  "Inferior basal vein of left lung",
+  "Inferior basal vein of right lung",
+  "Inferior epigastric vein",
+  "Inferior gluteal veins",
+  "Inferior labial veins",
+  "Inferior lingular vein of left lung",
+  "Inferior mesenteric vein",
+  "Inferior ophthalmic vein",
+  "Inferior petrosal sinus",
+  "Inferior sagittal sinus",
+  "Inferior vein of left ventricle",
+  "Inferior vena cava (abdominal part)",
+  "Inferior vena cava (thoracic part)",
+  "Intercapitular veins of foot",
+  "Internal iliac vein",
+  "Internal jugular vein",
+  "Internal pudendal vein",
+  "Internal thoracic veins",
+  "Intrarenal veins of left kidney",
+  "Intrarenal veins of right kidney",
+  "Lateral circumflex femoral veins",
+  "Lateral plantar veins",
+  "Lateral sacral veins",
+  "Lateral thoracic vein",
+  "Lateral vein of right lung",
+  "Left ascending lumbar vein",
+  "Left brachiocephalic vein",
+  "Left gastro-omental vein",
+  "Left inferior pulmonary vein",
+  "Left renal vein",
+  "Left subclavian vein",
+  "Left subcostal vein",
+  "Left superior intercostal vein",
+  "Left superior pulmonary vein",
+  "Left testicular vein",
+  "Lingual vein",
+  "Lingular vein of left lung",
+  "Lumbar veins",
+  "Maxillary veins",
+  "Medial circumflex femoral veins",
+  "Medial plantar veins",
+  "Medial vein of right lung",
+  "Median antebrachial vein",
+  "Median cubital vein",
+  "Middle cardiac vein",
+  "Middle colic vein",
+  "Musculophrenic veins",
+  "Occipital sinus",
+  "Occipital vein",
+  "Palmar digital veins",
+  "Perforating veins",
+  "Plantar digital veins",
+  "Plantar metatarsal veins",
+  "Plantar venous arch",
+  "Popliteal vein",
+  "Posterior auricular vein",
+  "Posterior circumflex humeral vein",
+  "Posterior division of retromandibular vein",
+  "Posterior intercavernous sinus",
+  "Posterior tibial veins",
+  "Posterior vein of right lung",
+  "Radial veins",
+  "Retromandibular vein",
+  "Right ascending lumbar vein",
+  "Right brachiocephalic vein",
+  "Right colic vein",
+  "Right gastro-omental vein",
+  "Right inferior pulmonary vein",
+  "Right renal vein",
+  "Right subclavian vein",
+  "Right subcostal vein",
+  "Right superior intercostal vein",
+  "Right superior phrenic vein",
+  "Right superior pulmonary vein",
+  "Right testicular vein",
+  "Sigmoid sinus",
+  "Sigmoid veins",
+  "Small saphenous vein",
+  "Splenic vein",
+  "Straight sinus",
+  "Submental vein",
+  "Subscapular vein",
+  "Superficial dorsal veins of penis",
+  "Superficial epigastric vein",
+  "Superficial temporal veins",
+  "Superficial venous palmar arch",
+  "Superior basal vein of left lung",
+  "Superior basal vein of right lung",
+  "Superior epigastric veins",
+  "Superior gluteal veins",
+  "Superior labial vein",
+  "Superior lingular vein of left lung",
+  "Superior mesenteric vein",
+  "Superior ophthalmic vein",
+  "Superior petrosal sinus",
+  "Superior sagittal sinus",
+  "Superior thyroid vein",
+  "Superior vein of left lung",
+  "Superior vein of right lung",
+  "Superior vena cava",
+  "Suprascapular vein",
+  "Thoracodorsal vein",
+  "Transverse sinus",
+  "Ulnar veins",
+  "Vertebral vein",
+  "Basilar venous plexus",
+  "Cavernous sinus"
+ ],
+ "parts": {
+  "Right superior pulmonary vein": {
+   "key": "Right superior pulmonary vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.467,
+   "view": [
+    -0.773,
+    0.368,
+    0.517
+   ],
+   "ru": "Правая верхняя лёгочная вена",
+   "la": "V. pulmonalis superior dextra",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Right superior pulmonary vein"
+  },
+  "Medial vein of right lung": {
+   "key": "Medial vein of right lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.683,
+   "view": [
+    -0.6,
+    -0.527,
+    0.602
+   ],
+   "ru": "Медиальная вена правого лёгкого",
+   "la": "V. medialis pulmonis dextri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Medial vein of right lung"
+  },
+  "Apical vein of right lung": {
+   "key": "Apical vein of right lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.633,
+   "view": [
+    -0.609,
+    0.621,
+    0.493
+   ],
+   "ru": "Верхушечная вена правого лёгкого",
+   "la": "V. apicalis pulmonis dextri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Apical vein of right lung"
+  },
+  "Posterior vein of right lung": {
+   "key": "Posterior vein of right lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.85,
+   "view": [
+    -0.728,
+    0.57,
+    0.382
+   ],
+   "ru": "Задняя вена правого лёгкого",
+   "la": "V. posterior pulmonis dextri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Posterior vein of right lung"
+  },
+  "Anterior vein of right lung": {
+   "key": "Anterior vein of right lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.633,
+   "view": [
+    -0.558,
+    0.314,
+    0.768
+   ],
+   "ru": "Передняя вена правого лёгкого",
+   "la": "V. anterior pulmonis dextri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Anterior vein of right lung"
+  },
+  "Lateral vein of right lung": {
+   "key": "Lateral vein of right lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.85,
+   "view": [
+    -0.512,
+    0.086,
+    0.854
+   ],
+   "ru": "Латеральная вена правого лёгкого",
+   "la": "V. lateralis pulmonis dextri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Lateral vein of right lung"
+  },
+  "Inferior basal vein of right lung": {
+   "key": "Inferior basal vein of right lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.833,
+   "view": [
+    -0.501,
+    -0.841,
+    -0.204
+   ],
+   "ru": "Нижняя базальная вена правого лёгкого",
+   "la": "V. basalis inferior pulmonis dextri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Inferior basal vein of right lung"
+  },
+  "Superior vein of right lung": {
+   "key": "Superior vein of right lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.7,
+   "view": [
+    -0.261,
+    -0.645,
+    -0.719
+   ],
+   "ru": "Верхняя вена правого лёгкого",
+   "la": "V. superior pulmonis dextri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Superior vein of right lung"
+  },
+  "Superior basal vein of right lung": {
+   "key": "Superior basal vein of right lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.8,
+   "view": [
+    -0.87,
+    -0.375,
+    0.319
+   ],
+   "ru": "Верхняя базальная вена правого лёгкого",
+   "la": "V. basalis superior pulmonis dextri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Superior basal vein of right lung"
+  },
+  "Anterior vein of left lung": {
+   "key": "Anterior vein of left lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.633,
+   "view": [
+    0.338,
+    0.467,
+    0.817
+   ],
+   "ru": "Передняя вена левого лёгкого",
+   "la": "V. anterior pulmonis sinistri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Anterior vein of left lung"
+  },
+  "Apicoposterior vein of left lung": {
+   "key": "Apicoposterior vein of left lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.7,
+   "view": [
+    0.534,
+    0.328,
+    0.779
+   ],
+   "ru": "Верхушечно-задняя вена левого лёгкого",
+   "la": "V. apicoposterior pulmonis sinistri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Apicoposterior vein of left lung"
+  },
+  "Inferior lingular vein of left lung": {
+   "key": "Inferior lingular vein of left lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.85,
+   "view": [
+    0.594,
+    -0.395,
+    0.701
+   ],
+   "ru": "Нижняя язычковая вена левого лёгкого",
+   "la": "V. lingularis inferior pulmonis sinistri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Inferior lingular vein of left lung"
+  },
+  "Superior lingular vein of left lung": {
+   "key": "Superior lingular vein of left lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.667,
+   "view": [
+    0.476,
+    0.382,
+    0.792
+   ],
+   "ru": "Верхняя язычковая вена левого лёгкого",
+   "la": "V. lingularis superior pulmonis sinistri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Superior lingular vein of left lung"
+  },
+  "Superior basal vein of left lung": {
+   "key": "Superior basal vein of left lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.833,
+   "view": [
+    0.467,
+    -0.884,
+    0.009
+   ],
+   "ru": "Верхняя базальная вена левого лёгкого",
+   "la": "V. basalis superior pulmonis sinistri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Superior basal vein of left lung"
+  },
+  "Superior vein of left lung": {
+   "key": "Superior vein of left lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.783,
+   "view": [
+    0.527,
+    -0.819,
+    0.229
+   ],
+   "ru": "Верхняя вена левого лёгкого",
+   "la": "V. superior pulmonis sinistri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Superior vein of left lung"
+  },
+  "Inferior basal vein of left lung": {
+   "key": "Inferior basal vein of left lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.85,
+   "view": [
+    0.461,
+    -0.638,
+    -0.617
+   ],
+   "ru": "Нижняя базальная вена левого лёгкого",
+   "la": "V. basalis inferior pulmonis sinistri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Inferior basal vein of left lung"
+  },
+  "Great cardiac vein": {
+   "key": "Great cardiac vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.45,
+   "view": [
+    0.437,
+    0.29,
+    0.851
+   ],
+   "ru": "Большая вена сердца",
+   "la": "V. cardiaca magna",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Great cardiac vein"
+  },
+  "Middle cardiac vein": {
+   "key": "Middle cardiac vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.383,
+   "view": [
+    0.064,
+    -0.947,
+    0.315
+   ],
+   "ru": "Средняя вена сердца",
+   "la": "V. cardiaca media",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Middle cardiac vein"
+  },
+  "Coronary sinus": {
+   "key": "Coronary sinus",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.167,
+   "view": [
+    0.172,
+    -0.877,
+    -0.449
+   ],
+   "ru": "Венечный синус",
+   "la": "Sinus coronarius",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Coronary sinus"
+  },
+  "Inferior vein of left ventricle": {
+   "key": "Inferior vein of left ventricle",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.417,
+   "view": [
+    0.757,
+    -0.645,
+    -0.104
+   ],
+   "ru": "Нижняя вена левого желудочка",
+   "la": "V. ventriculi sinistri inferior",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Inferior vein of left ventricle"
+  },
+  "Accessory hemi-azygos vein": {
+   "key": "Accessory hemi-azygos vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.333,
+   "view": [
+    0.976,
+    -0.214,
+    0.042
+   ],
+   "ru": "Добавочная полунепарная вена",
+   "la": "V. hemiazygos accessoria",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Accessory hemi-azygos vein"
+  },
+  "Left ascending lumbar vein": {
+   "key": "Left ascending lumbar vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.467,
+   "view": [
+    0.882,
+    -0.16,
+    0.443
+   ],
+   "ru": "Левая восходящая поясничная вена",
+   "la": "V. lumbalis ascendens sinistra",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Left ascending lumbar vein"
+  },
+  "Hemi-azygos vein": {
+   "key": "Hemi-azygos vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.467,
+   "view": [
+    0.938,
+    -0.298,
+    0.174
+   ],
+   "ru": "Полунепарная вена",
+   "la": "V. hemiazygos",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Hemi-azygos vein"
+  },
+  "Left subcostal vein": {
+   "key": "Left subcostal vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.867,
+   "view": [
+    -0.19,
+    -0.447,
+    -0.874
+   ],
+   "ru": "Левая подрёберная вена",
+   "la": "V. subcostalis sinistra",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Left subcostal vein"
+  },
+  "Azygos vein": {
+   "key": "Azygos vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.55,
+   "view": [
+    -0.973,
+    -0.231,
+    0.015
+   ],
+   "ru": "Непарная вена",
+   "la": "V. azygos",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Azygos vein"
+  },
+  "Right ascending lumbar vein": {
+   "key": "Right ascending lumbar vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.433,
+   "view": [
+    -0.369,
+    -0.165,
+    0.915
+   ],
+   "ru": "Правая восходящая поясничная вена",
+   "la": "V. lumbalis ascendens dextra",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Right ascending lumbar vein"
+  },
+  "Right superior phrenic vein": {
+   "key": "Right superior phrenic vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.95,
+   "view": [
+    -0.878,
+    -0.315,
+    0.36
+   ],
+   "ru": "Правая верхняя диафрагмальная вена",
+   "la": "V. phrenica superior dextra",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Right superior phrenic vein"
+  },
+  "Right subcostal vein": {
+   "key": "Right subcostal vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.883,
+   "view": [
+    -0.152,
+    -0.591,
+    -0.792
+   ],
+   "ru": "Правая подрёберная вена",
+   "la": "V. subcostalis dextra",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Right subcostal vein"
+  },
+  "Vertebral vein.r": {
+   "key": "Vertebral vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.667,
+   "view": [
+    -0.965,
+    -0.046,
+    -0.257
+   ],
+   "ru": "Позвоночная вена",
+   "la": "V. vertebralis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Vertebral vein"
+  },
+  "Vertebral vein.l": {
+   "key": "Vertebral vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.683,
+   "view": [
+    0.977,
+    -0.178,
+    -0.112
+   ],
+   "ru": "Позвоночная вена",
+   "la": "V. vertebralis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Vertebral vein"
+  },
+  "Internal thoracic veins.l": {
+   "key": "Internal thoracic veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.217,
+   "view": [
+    0.804,
+    0.589,
+    0.088
+   ],
+   "ru": "Внутренние грудные вены",
+   "la": "Vv. thoracicae internae",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Internal thoracic veins"
+  },
+  "Musculophrenic veins.l": {
+   "key": "Musculophrenic veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.683,
+   "view": [
+    0.926,
+    0.131,
+    -0.354
+   ],
+   "ru": "Мышечно-диафрагмальные вены",
+   "la": "Vv. musculophrenicae",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Musculophrenic veins"
+  },
+  "Internal thoracic veins.r": {
+   "key": "Internal thoracic veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.383,
+   "view": [
+    -0.933,
+    0.352,
+    0.078
+   ],
+   "ru": "Внутренние грудные вены",
+   "la": "Vv. thoracicae internae",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Internal thoracic veins"
+  },
+  "Superior epigastric veins.r": {
+   "key": "Superior epigastric veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.717,
+   "view": [
+    0.353,
+    -0.234,
+    0.906
+   ],
+   "ru": "Верхние надчревные вены",
+   "la": "Vv. epigastricae superiores",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Superior epigastric veins"
+  },
+  "Musculophrenic veins.r": {
+   "key": "Musculophrenic veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.683,
+   "view": [
+    -0.897,
+    -0.111,
+    -0.427
+   ],
+   "ru": "Мышечно-диафрагмальные вены",
+   "la": "Vv. musculophrenicae",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Musculophrenic veins"
+  },
+  "Superior epigastric veins.l": {
+   "key": "Superior epigastric veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.767,
+   "view": [
+    -0.179,
+    -0.305,
+    0.935
+   ],
+   "ru": "Верхние надчревные вены",
+   "la": "Vv. epigastricae superiores",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Superior epigastric veins"
+  },
+  "Right brachiocephalic vein": {
+   "key": "Right brachiocephalic vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.63,
+   "view": [
+    -0.488,
+    0.734,
+    0.472
+   ],
+   "ru": "Правая плечеголовная вена",
+   "la": "V. brachiocephalica dextra",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Right brachiocephalic vein"
+  },
+  "Left superior intercostal vein": {
+   "key": "Left superior intercostal vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.6,
+   "view": [
+    0.143,
+    -0.732,
+    0.666
+   ],
+   "ru": "Левая верхняя межрёберная вена",
+   "la": "V. intercostalis superior sinistra",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Left superior intercostal vein"
+  },
+  "Right superior intercostal vein": {
+   "key": "Right superior intercostal vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.417,
+   "view": [
+    -0.556,
+    -0.473,
+    0.684
+   ],
+   "ru": "Правая верхняя межрёберная вена",
+   "la": "V. intercostalis superior dextra",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Right superior intercostal vein"
+  },
+  "Left brachiocephalic vein": {
+   "key": "Left brachiocephalic vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.517,
+   "view": [
+    -0.103,
+    0.86,
+    0.5
+   ],
+   "ru": "Левая плечеголовная вена",
+   "la": "V. brachiocephalica sinistra",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Left brachiocephalic vein"
+  },
+  "Superior vena cava": {
+   "key": "Superior vena cava",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.361,
+   "view": [
+    -0.805,
+    0.381,
+    0.454
+   ],
+   "ru": "Верхняя полая вена",
+   "la": "V. cava superior",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Superior vena cava"
+  },
+  "Posterior division of retromandibular vein.r": {
+   "key": "Posterior division of retromandibular vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.741,
+   "view": [
+    -0.962,
+    -0.27,
+    0.04
+   ],
+   "ru": "Задняя ветвь занижнечелюстной вены",
+   "la": "Divisio posterior v. retromandibularis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Posterior division of retromandibular vein"
+  },
+  "Angular vein.r": {
+   "key": "Angular vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.25,
+   "view": [
+    -0.333,
+    -0.175,
+    0.926
+   ],
+   "ru": "Угловая вена",
+   "la": "V. angularis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Angular vein"
+  },
+  "Submental vein.r": {
+   "key": "Submental vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.383,
+   "view": [
+    -0.148,
+    -0.679,
+    0.719
+   ],
+   "ru": "Подподбородочная вена",
+   "la": "V. submentalis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Submental vein"
+  },
+  "Inferior labial veins.r": {
+   "key": "Inferior labial veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.65,
+   "view": [
+    -0.749,
+    -0.295,
+    0.593
+   ],
+   "ru": "Нижние губные вены",
+   "la": "Vv. labiales inferiores",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Inferior labial veins"
+  },
+  "Superior labial vein.r": {
+   "key": "Superior labial vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.583,
+   "view": [
+    -0.539,
+    -0.227,
+    0.811
+   ],
+   "ru": "Верхняя губная вена",
+   "la": "V. labialis superior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Superior labial vein"
+  },
+  "Facial vein.r": {
+   "key": "Facial vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.55,
+   "view": [
+    -0.799,
+    -0.21,
+    0.563
+   ],
+   "ru": "Лицевая вена",
+   "la": "V. facialis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Facial vein"
+  },
+  "Inferior ophthalmic vein.r": {
+   "key": "Inferior ophthalmic vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.15,
+   "view": [
+    -0.277,
+    0.004,
+    0.961
+   ],
+   "ru": "Нижняя глазная вена",
+   "la": "V. ophthalmica inferior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Inferior ophthalmic vein"
+  },
+  "Superior thyroid vein.r": {
+   "key": "Superior thyroid vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.783,
+   "view": [
+    -0.707,
+    -0.116,
+    0.698
+   ],
+   "ru": "Верхняя щитовидная вена",
+   "la": "V. thyroidea superior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Superior thyroid vein"
+  },
+  "Occipital vein.r": {
+   "key": "Occipital vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.65,
+   "view": [
+    -0.477,
+    -0.148,
+    -0.867
+   ],
+   "ru": "Затылочная вена",
+   "la": "V. occipitalis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Occipital vein"
+  },
+  "Superficial temporal veins.r": {
+   "key": "Superficial temporal veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.833,
+   "view": [
+    -0.906,
+    0.13,
+    0.403
+   ],
+   "ru": "Поверхностные височные вены",
+   "la": "Vv. temporales superficiales",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Superficial temporal veins"
+  },
+  "Posterior auricular vein.r": {
+   "key": "Posterior auricular vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.8,
+   "view": [
+    -0.989,
+    -0.145,
+    0.002
+   ],
+   "ru": "Задняя ушная вена",
+   "la": "V. auricularis posterior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Posterior auricular vein"
+  },
+  "Maxillary veins.r": {
+   "key": "Maxillary veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.467,
+   "view": [
+    -0.895,
+    -0.108,
+    0.432
+   ],
+   "ru": "Верхнечелюстные вены",
+   "la": "Vv. maxillares",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Maxillary veins"
+  },
+  "Lingual vein.r": {
+   "key": "Lingual vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.45,
+   "view": [
+    0.096,
+    -0.979,
+    0.181
+   ],
+   "ru": "Язычная вена",
+   "la": "V. lingualis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Lingual vein"
+  },
+  "Posterior division of retromandibular vein.l": {
+   "key": "Posterior division of retromandibular vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.722,
+   "view": [
+    0.968,
+    -0.251,
+    0.0
+   ],
+   "ru": "Задняя ветвь занижнечелюстной вены",
+   "la": "Divisio posterior v. retromandibularis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Posterior division of retromandibular vein"
+  },
+  "Angular vein.l": {
+   "key": "Angular vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.183,
+   "view": [
+    0.328,
+    0.026,
+    0.944
+   ],
+   "ru": "Угловая вена",
+   "la": "V. angularis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Angular vein"
+  },
+  "Submental vein.l": {
+   "key": "Submental vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.317,
+   "view": [
+    -0.202,
+    -0.681,
+    0.704
+   ],
+   "ru": "Подподбородочная вена",
+   "la": "V. submentalis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Submental vein"
+  },
+  "Inferior labial veins.l": {
+   "key": "Inferior labial veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.417,
+   "view": [
+    0.468,
+    -0.295,
+    0.833
+   ],
+   "ru": "Нижние губные вены",
+   "la": "Vv. labiales inferiores",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Inferior labial veins"
+  },
+  "Superior labial vein.l": {
+   "key": "Superior labial vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.633,
+   "view": [
+    0.486,
+    -0.144,
+    0.862
+   ],
+   "ru": "Верхняя губная вена",
+   "la": "V. labialis superior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Superior labial vein"
+  },
+  "Facial vein.l": {
+   "key": "Facial vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.6,
+   "view": [
+    0.687,
+    -0.276,
+    0.672
+   ],
+   "ru": "Лицевая вена",
+   "la": "V. facialis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Facial vein"
+  },
+  "Inferior ophthalmic vein.l": {
+   "key": "Inferior ophthalmic vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.183,
+   "view": [
+    0.096,
+    0.199,
+    0.975
+   ],
+   "ru": "Нижняя глазная вена",
+   "la": "V. ophthalmica inferior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Inferior ophthalmic vein"
+  },
+  "Superior thyroid vein.l": {
+   "key": "Superior thyroid vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.833,
+   "view": [
+    0.738,
+    -0.074,
+    0.671
+   ],
+   "ru": "Верхняя щитовидная вена",
+   "la": "V. thyroidea superior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Superior thyroid vein"
+  },
+  "Occipital vein.l": {
+   "key": "Occipital vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.683,
+   "view": [
+    0.622,
+    -0.231,
+    -0.749
+   ],
+   "ru": "Затылочная вена",
+   "la": "V. occipitalis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Occipital vein"
+  },
+  "Superficial temporal veins.l": {
+   "key": "Superficial temporal veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.833,
+   "view": [
+    0.96,
+    0.186,
+    0.21
+   ],
+   "ru": "Поверхностные височные вены",
+   "la": "Vv. temporales superficiales",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Superficial temporal veins"
+  },
+  "Posterior auricular vein.l": {
+   "key": "Posterior auricular vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.817,
+   "view": [
+    1.0,
+    -0.007,
+    -0.01
+   ],
+   "ru": "Задняя ушная вена",
+   "la": "V. auricularis posterior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Posterior auricular vein"
+  },
+  "Maxillary veins.l": {
+   "key": "Maxillary veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.433,
+   "view": [
+    0.909,
+    -0.31,
+    0.28
+   ],
+   "ru": "Верхнечелюстные вены",
+   "la": "Vv. maxillares",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Maxillary veins"
+  },
+  "Lingual vein.l": {
+   "key": "Lingual vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.467,
+   "view": [
+    -0.591,
+    -0.798,
+    -0.117
+   ],
+   "ru": "Язычная вена",
+   "la": "V. lingualis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Lingual vein"
+  },
+  "Common facial vein.r": {
+   "key": "Common facial vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.407,
+   "view": [
+    -0.795,
+    -0.513,
+    0.324
+   ],
+   "ru": "Общая лицевая вена",
+   "la": "V. facialis communis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Common facial vein"
+  },
+  "Common facial vein.l": {
+   "key": "Common facial vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.481,
+   "view": [
+    0.665,
+    -0.567,
+    0.486
+   ],
+   "ru": "Общая лицевая вена",
+   "la": "V. facialis communis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Common facial vein"
+  },
+  "Internal jugular vein.r": {
+   "key": "Internal jugular vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.55,
+   "view": [
+    -0.675,
+    -0.196,
+    0.711
+   ],
+   "ru": "Внутренняя яремная вена",
+   "la": "V. jugularis interna",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Internal jugular vein"
+  },
+  "Internal jugular vein.l": {
+   "key": "Internal jugular vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.617,
+   "view": [
+    0.665,
+    -0.095,
+    0.741
+   ],
+   "ru": "Внутренняя яремная вена",
+   "la": "V. jugularis interna",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Internal jugular vein"
+  },
+  "Straight sinus": {
+   "key": "Straight sinus",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.05,
+   "view": [
+    0.168,
+    -0.896,
+    -0.412
+   ],
+   "ru": "Прямой синус",
+   "la": "Sinus rectus",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Straight sinus"
+  },
+  "Inferior sagittal sinus": {
+   "key": "Inferior sagittal sinus",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Нижний сагиттальный синус",
+   "la": "Sinus sagittalis inferior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Inferior sagittal sinus"
+  },
+  "Superior sagittal sinus": {
+   "key": "Superior sagittal sinus",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхний сагиттальный синус",
+   "la": "Sinus sagittalis superior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Superior sagittal sinus"
+  },
+  "Occipital sinus": {
+   "key": "Occipital sinus",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.2,
+   "view": [
+    0.121,
+    -0.971,
+    -0.209
+   ],
+   "ru": "Затылочный синус",
+   "la": "Sinus occipitalis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Occipital sinus"
+  },
+  "Superior petrosal sinus.r": {
+   "key": "Superior petrosal sinus",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхний каменистый синус",
+   "la": "Sinus petrosus superior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Superior petrosal sinus"
+  },
+  "Transverse sinus.r": {
+   "key": "Transverse sinus",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Поперечный синус",
+   "la": "Sinus transversus",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Transverse sinus"
+  },
+  "Superior petrosal sinus.l": {
+   "key": "Superior petrosal sinus",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхний каменистый синус",
+   "la": "Sinus petrosus superior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Superior petrosal sinus"
+  },
+  "Transverse sinus.l": {
+   "key": "Transverse sinus",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.017,
+   "view": [
+    0.004,
+    -0.521,
+    0.854
+   ],
+   "ru": "Поперечный синус",
+   "la": "Sinus transversus",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Transverse sinus"
+  },
+  "Sigmoid sinus.r": {
+   "key": "Sigmoid sinus",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.017,
+   "view": [
+    0.896,
+    -0.438,
+    0.074
+   ],
+   "ru": "Сигмовидный синус",
+   "la": "Sinus sigmoideus",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Sigmoid sinus"
+  },
+  "Sigmoid sinus.l": {
+   "key": "Sigmoid sinus",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.017,
+   "view": [
+    -0.931,
+    -0.271,
+    -0.245
+   ],
+   "ru": "Сигмовидный синус",
+   "la": "Sinus sigmoideus",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Sigmoid sinus"
+  },
+  "Anterior jugular vein.l": {
+   "key": "Anterior jugular vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.833,
+   "view": [
+    0.161,
+    0.315,
+    0.935
+   ],
+   "ru": "Передняя яремная вена",
+   "la": "V. jugularis anterior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Anterior jugular vein"
+  },
+  "Anterior jugular vein.r": {
+   "key": "Anterior jugular vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.817,
+   "view": [
+    -0.059,
+    0.394,
+    0.917
+   ],
+   "ru": "Передняя яремная вена",
+   "la": "V. jugularis anterior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Anterior jugular vein"
+  },
+  "Suprascapular vein.r": {
+   "key": "Suprascapular vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.6,
+   "view": [
+    -0.375,
+    0.898,
+    0.232
+   ],
+   "ru": "Надлопаточная вена",
+   "la": "V. suprascapularis",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Suprascapular vein"
+  },
+  "External jugular vein.r": {
+   "key": "External jugular vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.883,
+   "view": [
+    -0.918,
+    0.061,
+    0.391
+   ],
+   "ru": "Наружная яремная вена",
+   "la": "V. jugularis externa",
+   "kind": "v",
+   "region": "v_head",
+   "en": "External jugular vein"
+  },
+  "Suprascapular vein.l": {
+   "key": "Suprascapular vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.617,
+   "view": [
+    0.428,
+    0.878,
+    -0.216
+   ],
+   "ru": "Надлопаточная вена",
+   "la": "V. suprascapularis",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Suprascapular vein"
+  },
+  "External jugular vein.l": {
+   "key": "External jugular vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.9,
+   "view": [
+    0.999,
+    0.027,
+    -0.027
+   ],
+   "ru": "Наружная яремная вена",
+   "la": "V. jugularis externa",
+   "kind": "v",
+   "region": "v_head",
+   "en": "External jugular vein"
+  },
+  "Anterior division of retromandibular vein.l": {
+   "key": "Anterior division of retromandibular vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.574,
+   "view": [
+    0.983,
+    -0.186,
+    0.001
+   ],
+   "ru": "Передняя ветвь занижнечелюстной вены",
+   "la": "R. anterior v. retromandibularis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Anterior division of retromandibular vein"
+  },
+  "Dorsal digital veins of hand.r": {
+   "key": "Dorsal digital veins of hand",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.75,
+   "view": [
+    0.006,
+    -0.734,
+    0.679
+   ],
+   "ru": "Дорсальные пальцевые вены кисти",
+   "la": "Vv. digitales dorsales manus",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Dorsal digital veins of hand"
+  },
+  "Dorsal digital veins of hand.l": {
+   "key": "Dorsal digital veins of hand",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.7,
+   "view": [
+    0.464,
+    0.16,
+    0.871
+   ],
+   "ru": "Дорсальные пальцевые вены кисти",
+   "la": "Vv. digitales dorsales manus",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Dorsal digital veins of hand"
+  },
+  "Dorsal venous network of hand.r": {
+   "key": "Dorsal venous network of hand",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.9,
+   "view": [
+    -0.067,
+    -0.296,
+    -0.953
+   ],
+   "ru": "Дорсальная венозная сеть кисти",
+   "la": "Rete venosum dorsale manus",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Dorsal venous network of hand"
+  },
+  "Dorsal venous network of hand.l": {
+   "key": "Dorsal venous network of hand",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.767,
+   "view": [
+    -0.028,
+    -0.432,
+    -0.901
+   ],
+   "ru": "Дорсальная венозная сеть кисти",
+   "la": "Rete venosum dorsale manus",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Dorsal venous network of hand"
+  },
+  "Cephalic vein.r": {
+   "key": "Cephalic vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.933,
+   "view": [
+    -0.913,
+    0.217,
+    0.347
+   ],
+   "ru": "Латеральная подкожная вена руки",
+   "la": "V. cephalica",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Cephalic vein"
+  },
+  "Cephalic vein.l": {
+   "key": "Cephalic vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 1.0,
+   "view": [
+    0.97,
+    0.13,
+    0.205
+   ],
+   "ru": "Латеральная подкожная вена руки",
+   "la": "V. cephalica",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Cephalic vein"
+  },
+  "Thoracodorsal vein.r": {
+   "key": "Thoracodorsal vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.817,
+   "view": [
+    -0.774,
+    0.053,
+    0.631
+   ],
+   "ru": "Грудоспинная вена",
+   "la": "V. thoracodorsalis",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Thoracodorsal vein"
+  },
+  "Circumflex scapular vein.r": {
+   "key": "Circumflex scapular vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.583,
+   "view": [
+    -0.865,
+    -0.232,
+    -0.445
+   ],
+   "ru": "Вена, огибающая лопатку",
+   "la": "V. circumflexa scapulae",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Circumflex scapular vein"
+  },
+  "Thoracodorsal vein.l": {
+   "key": "Thoracodorsal vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.833,
+   "view": [
+    0.882,
+    -0.121,
+    0.456
+   ],
+   "ru": "Грудоспинная вена",
+   "la": "V. thoracodorsalis",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Thoracodorsal vein"
+  },
+  "Circumflex scapular vein.l": {
+   "key": "Circumflex scapular vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.667,
+   "view": [
+    0.894,
+    0.122,
+    -0.431
+   ],
+   "ru": "Вена, огибающая лопатку",
+   "la": "V. circumflexa scapulae",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Circumflex scapular vein"
+  },
+  "Median cubital vein.r": {
+   "key": "Median cubital vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.733,
+   "view": [
+    -0.42,
+    -0.095,
+    0.903
+   ],
+   "ru": "Промежуточная вена локтя",
+   "la": "V. intermedia cubiti",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Median cubital vein"
+  },
+  "Median antebrachial vein.r": {
+   "key": "Median antebrachial vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.783,
+   "view": [
+    -0.16,
+    0.157,
+    0.975
+   ],
+   "ru": "Промежуточная вена предплечья",
+   "la": "V. intermedia antebrachii",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Median antebrachial vein"
+  },
+  "Median cubital vein.l": {
+   "key": "Median cubital vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.767,
+   "view": [
+    0.562,
+    0.115,
+    0.819
+   ],
+   "ru": "Промежуточная вена локтя",
+   "la": "V. intermedia cubiti",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Median cubital vein"
+  },
+  "Median antebrachial vein.l": {
+   "key": "Median antebrachial vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.9,
+   "view": [
+    0.349,
+    0.251,
+    0.903
+   ],
+   "ru": "Промежуточная вена предплечья",
+   "la": "V. intermedia antebrachii",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Median antebrachial vein"
+  },
+  "Basilic vein.r": {
+   "key": "Basilic vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.967,
+   "view": [
+    0.856,
+    -0.347,
+    0.384
+   ],
+   "ru": "Медиальная подкожная вена руки",
+   "la": "V. basilica",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Basilic vein"
+  },
+  "Basilic vein.l": {
+   "key": "Basilic vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.967,
+   "view": [
+    -0.73,
+    -0.494,
+    -0.472
+   ],
+   "ru": "Медиальная подкожная вена руки",
+   "la": "V. basilica",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Basilic vein"
+  },
+  "Superficial venous palmar arch.r": {
+   "key": "Superficial venous palmar arch",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.683,
+   "view": [
+    0.014,
+    0.296,
+    0.955
+   ],
+   "ru": "Поверхностная венозная ладонная дуга",
+   "la": "Arcus venosus palmaris superficialis",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Superficial venous palmar arch"
+  },
+  "Palmar digital veins.r": {
+   "key": "Palmar digital veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.767,
+   "view": [
+    0.05,
+    0.346,
+    0.937
+   ],
+   "ru": "Ладонные пальцевые вены",
+   "la": "Vv. digitales palmares",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Palmar digital veins"
+  },
+  "Superficial venous palmar arch.l": {
+   "key": "Superficial venous palmar arch",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.6,
+   "view": [
+    0.203,
+    0.023,
+    0.979
+   ],
+   "ru": "Поверхностная венозная ладонная дуга",
+   "la": "Arcus venosus palmaris superficialis",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Superficial venous palmar arch"
+  },
+  "Palmar digital veins.l": {
+   "key": "Palmar digital veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.683,
+   "view": [
+    -0.115,
+    -0.02,
+    0.993
+   ],
+   "ru": "Ладонные пальцевые вены",
+   "la": "Vv. digitales palmares",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Palmar digital veins"
+  },
+  "Ulnar veins.r": {
+   "key": "Ulnar veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.867,
+   "view": [
+    -0.035,
+    0.103,
+    0.994
+   ],
+   "ru": "Локтевые вены",
+   "la": "Vv. ulnares",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Ulnar veins"
+  },
+  "Ulnar veins.l": {
+   "key": "Ulnar veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.883,
+   "view": [
+    0.118,
+    0.135,
+    0.984
+   ],
+   "ru": "Локтевые вены",
+   "la": "Vv. ulnares",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Ulnar veins"
+  },
+  "Deep venous palmar arch.r": {
+   "key": "Deep venous palmar arch",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.667,
+   "view": [
+    -0.467,
+    0.14,
+    0.873
+   ],
+   "ru": "Глубокая венозная ладонная дуга",
+   "la": "Arcus venosus palmaris profundus",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Deep venous palmar arch"
+  },
+  "Deep venous palmar arch.l": {
+   "key": "Deep venous palmar arch",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.583,
+   "view": [
+    0.851,
+    -0.018,
+    0.525
+   ],
+   "ru": "Глубокая венозная ладонная дуга",
+   "la": "Arcus venosus palmaris profundus",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Deep venous palmar arch"
+  },
+  "Radial veins.r": {
+   "key": "Radial veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.767,
+   "view": [
+    -0.805,
+    0.334,
+    0.49
+   ],
+   "ru": "Лучевые вены",
+   "la": "Vv. radiales",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Radial veins"
+  },
+  "Radial veins.l": {
+   "key": "Radial veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.75,
+   "view": [
+    0.874,
+    0.255,
+    0.415
+   ],
+   "ru": "Лучевые вены",
+   "la": "Vv. radiales",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Radial veins"
+  },
+  "Brachial veins.r": {
+   "key": "Brachial veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.883,
+   "view": [
+    -0.676,
+    -0.144,
+    0.722
+   ],
+   "ru": "Плечевые вены",
+   "la": "Vv. brachiales",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Brachial veins"
+  },
+  "Brachial veins.l": {
+   "key": "Brachial veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.9,
+   "view": [
+    0.844,
+    -0.002,
+    0.536
+   ],
+   "ru": "Плечевые вены",
+   "la": "Vv. brachiales",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Brachial veins"
+  },
+  "Anterior circumflex humeral vein.r": {
+   "key": "Anterior circumflex humeral vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.75,
+   "view": [
+    -0.472,
+    0.227,
+    0.852
+   ],
+   "ru": "Передняя вена, огибающая плечевую кость",
+   "la": "V. circumflexa humeri anterior",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Anterior circumflex humeral vein"
+  },
+  "Posterior circumflex humeral vein.r": {
+   "key": "Posterior circumflex humeral vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.333,
+   "view": [
+    -0.554,
+    0.026,
+    0.832
+   ],
+   "ru": "Задняя вена, огибающая плечевую кость",
+   "la": "V. circumflexa posterior humeri",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Posterior circumflex humeral vein"
+  },
+  "Lateral thoracic vein.r": {
+   "key": "Lateral thoracic vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 1.0,
+   "view": [
+    -0.618,
+    -0.049,
+    0.784
+   ],
+   "ru": "Латеральная грудная вена",
+   "la": "V. thoracica lateralis",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Lateral thoracic vein"
+  },
+  "Axillary vein.r": {
+   "key": "Axillary vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.817,
+   "view": [
+    -0.629,
+    0.14,
+    0.765
+   ],
+   "ru": "Подмышечная вена",
+   "la": "V. axillaris",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Axillary vein"
+  },
+  "Anterior circumflex humeral vein.l": {
+   "key": "Anterior circumflex humeral vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.75,
+   "view": [
+    0.541,
+    0.155,
+    0.826
+   ],
+   "ru": "Передняя вена, огибающая плечевую кость",
+   "la": "V. circumflexa humeri anterior",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Anterior circumflex humeral vein"
+  },
+  "Posterior circumflex humeral vein.l": {
+   "key": "Posterior circumflex humeral vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.367,
+   "view": [
+    0.635,
+    -0.154,
+    0.757
+   ],
+   "ru": "Задняя вена, огибающая плечевую кость",
+   "la": "V. circumflexa posterior humeri",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Posterior circumflex humeral vein"
+  },
+  "Lateral thoracic vein.l": {
+   "key": "Lateral thoracic vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 1.0,
+   "view": [
+    0.64,
+    -0.171,
+    0.749
+   ],
+   "ru": "Латеральная грудная вена",
+   "la": "V. thoracica lateralis",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Lateral thoracic vein"
+  },
+  "Axillary vein.l": {
+   "key": "Axillary vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.883,
+   "view": [
+    0.566,
+    0.076,
+    0.821
+   ],
+   "ru": "Подмышечная вена",
+   "la": "V. axillaris",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Axillary vein"
+  },
+  "Left subclavian vein": {
+   "key": "Left subclavian vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.55,
+   "view": [
+    0.501,
+    0.519,
+    0.693
+   ],
+   "ru": "Левая подключичная вена",
+   "la": "V. subclavia sinistra",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Left subclavian vein"
+  },
+  "Right subclavian vein": {
+   "key": "Right subclavian vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.6,
+   "view": [
+    -0.517,
+    0.517,
+    0.682
+   ],
+   "ru": "Правая подключичная вена",
+   "la": "V. subclavia dextra",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Right subclavian vein"
+  },
+  "Hepatic veins": {
+   "key": "Hepatic veins",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.483,
+   "view": [
+    -0.228,
+    -0.877,
+    0.423
+   ],
+   "ru": "Печёночные вены",
+   "la": "Vv. hepaticae",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Hepatic veins"
+  },
+  "Intrarenal veins of right kidney": {
+   "key": "Intrarenal veins of right kidney",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.883,
+   "view": [
+    -0.807,
+    -0.536,
+    -0.249
+   ],
+   "ru": "Внутрипочечные вены правой почки",
+   "la": "Vv. intrarenales renis dextri",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Intrarenal veins of right kidney"
+  },
+  "Right renal vein": {
+   "key": "Right renal vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.55,
+   "view": [
+    -0.85,
+    -0.108,
+    0.516
+   ],
+   "ru": "Правая почечная вена",
+   "la": "V. renalis dextra",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Right renal vein"
+  },
+  "Intrarenal veins of left kidney": {
+   "key": "Intrarenal veins of left kidney",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.867,
+   "view": [
+    0.494,
+    -0.764,
+    -0.416
+   ],
+   "ru": "Внутрипочечные вены левой почки",
+   "la": "Vv. intrarenales renis sinistri",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Intrarenal veins of left kidney"
+  },
+  "Left renal vein": {
+   "key": "Left renal vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.417,
+   "view": [
+    0.246,
+    -0.105,
+    0.964
+   ],
+   "ru": "Левая почечная вена",
+   "la": "V. renalis sinistra",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Left renal vein"
+  },
+  "Right testicular vein": {
+   "key": "Right testicular vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.683,
+   "view": [
+    -0.4,
+    -0.464,
+    0.791
+   ],
+   "ru": "Правая яичковая вена",
+   "la": "V. testicularis dextra",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Right testicular vein"
+  },
+  "Lateral sacral veins.r": {
+   "key": "Lateral sacral veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.583,
+   "view": [
+    0.096,
+    -0.608,
+    0.788
+   ],
+   "ru": "Латеральные крестцовые вены",
+   "la": "Vv. sacrales laterales",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Lateral sacral veins"
+  },
+  "Lateral sacral veins.l": {
+   "key": "Lateral sacral veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.7,
+   "view": [
+    -0.133,
+    -0.25,
+    0.959
+   ],
+   "ru": "Латеральные крестцовые вены",
+   "la": "Vv. sacrales laterales",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Lateral sacral veins"
+  },
+  "Internal pudendal vein.r": {
+   "key": "Internal pudendal vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.65,
+   "view": [
+    0.542,
+    -0.452,
+    -0.708
+   ],
+   "ru": "Внутренняя половая вена",
+   "la": "V. pudenda interna",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Internal pudendal vein"
+  },
+  "Internal pudendal vein.l": {
+   "key": "Internal pudendal vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.583,
+   "view": [
+    -0.592,
+    -0.575,
+    -0.565
+   ],
+   "ru": "Внутренняя половая вена",
+   "la": "V. pudenda interna",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Internal pudendal vein"
+  },
+  "Deep dorsal vein of penis": {
+   "key": "Deep dorsal vein of penis",
+   "side": null,
+   "layer": "veins",
+   "exposure": 1.0,
+   "view": [
+    0.157,
+    -0.897,
+    0.414
+   ],
+   "ru": "Глубокая дорсальная вена полового члена",
+   "la": "V. dorsalis profunda penis",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Deep dorsal vein of penis"
+  },
+  "Inferior gluteal veins.r": {
+   "key": "Inferior gluteal veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.767,
+   "view": [
+    0.29,
+    -0.604,
+    -0.743
+   ],
+   "ru": "Нижние ягодичные вены",
+   "la": "Vv. gluteae inferiores",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Inferior gluteal veins"
+  },
+  "Internal iliac vein.r": {
+   "key": "Internal iliac vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.574,
+   "view": [
+    0.353,
+    -0.157,
+    0.922
+   ],
+   "ru": "Внутренняя подвздошная вена",
+   "la": "V. iliaca interna",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Internal iliac vein"
+  },
+  "Superior gluteal veins.r": {
+   "key": "Superior gluteal veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.633,
+   "view": [
+    -0.606,
+    -0.181,
+    -0.774
+   ],
+   "ru": "Верхние ягодичные вены",
+   "la": "Vv. gluteae superiores",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Superior gluteal veins"
+  },
+  "Inferior gluteal veins.l": {
+   "key": "Inferior gluteal veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.667,
+   "view": [
+    -0.288,
+    -0.21,
+    -0.934
+   ],
+   "ru": "Нижние ягодичные вены",
+   "la": "Vv. gluteae inferiores",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Inferior gluteal veins"
+  },
+  "Internal iliac vein.l": {
+   "key": "Internal iliac vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.574,
+   "view": [
+    -0.225,
+    -0.14,
+    0.964
+   ],
+   "ru": "Внутренняя подвздошная вена",
+   "la": "V. iliaca interna",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Internal iliac vein"
+  },
+  "Superior gluteal veins.l": {
+   "key": "Superior gluteal veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.7,
+   "view": [
+    0.416,
+    -0.229,
+    -0.88
+   ],
+   "ru": "Верхние ягодичные вены",
+   "la": "Vv. gluteae superiores",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Superior gluteal veins"
+  },
+  "Inferior epigastric vein.r": {
+   "key": "Inferior epigastric vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.95,
+   "view": [
+    0.03,
+    -0.199,
+    0.979
+   ],
+   "ru": "Нижняя надчревная вена",
+   "la": "V. epigastrica inferior",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Inferior epigastric vein"
+  },
+  "Inferior epigastric vein.l": {
+   "key": "Inferior epigastric vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.967,
+   "view": [
+    -0.118,
+    -0.084,
+    0.989
+   ],
+   "ru": "Нижняя надчревная вена",
+   "la": "V. epigastrica inferior",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Inferior epigastric vein"
+  },
+  "External iliac vein.r": {
+   "key": "External iliac vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.833,
+   "view": [
+    0.227,
+    -0.106,
+    0.968
+   ],
+   "ru": "Наружная подвздошная вена",
+   "la": "V. iliaca externa",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "External iliac vein"
+  },
+  "External iliac vein.l": {
+   "key": "External iliac vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.796,
+   "view": [
+    -0.169,
+    -0.051,
+    0.984
+   ],
+   "ru": "Наружная подвздошная вена",
+   "la": "V. iliaca externa",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "External iliac vein"
+  },
+  "Common iliac vein.l": {
+   "key": "Common iliac vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.444,
+   "view": [
+    -0.103,
+    -0.408,
+    0.907
+   ],
+   "ru": "Общая подвздошная вена",
+   "la": "V. iliaca communis",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Common iliac vein"
+  },
+  "Common iliac vein.r": {
+   "key": "Common iliac vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.639,
+   "view": [
+    -0.103,
+    -0.296,
+    0.95
+   ],
+   "ru": "Общая подвздошная вена",
+   "la": "V. iliaca communis",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Common iliac vein"
+  },
+  "Iliolumbar vein.r": {
+   "key": "Iliolumbar vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.683,
+   "view": [
+    0.219,
+    0.893,
+    0.393
+   ],
+   "ru": "Подвздошно-поясничная вена",
+   "la": "V. iliolumbalis",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Iliolumbar vein"
+  },
+  "Iliolumbar vein.l": {
+   "key": "Iliolumbar vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.667,
+   "view": [
+    0.041,
+    0.826,
+    0.562
+   ],
+   "ru": "Подвздошно-поясничная вена",
+   "la": "V. iliolumbalis",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Iliolumbar vein"
+  },
+  "Inferior vena cava (thoracic part)": {
+   "key": "Inferior vena cava (thoracic part)",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.633,
+   "view": [
+    -0.4,
+    -0.719,
+    0.568
+   ],
+   "ru": "Нижняя полая вена (грудная часть)",
+   "la": "V. cava inferior (pars thoracica)",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Inferior vena cava (thoracic part)"
+  },
+  "Inferior vena cava (abdominal part)": {
+   "key": "Inferior vena cava (abdominal part)",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.667,
+   "view": [
+    -0.478,
+    -0.206,
+    0.854
+   ],
+   "ru": "Нижняя полая вена (брюшная часть)",
+   "la": "V. cava inferior (pars abdominalis)",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Inferior vena cava (abdominal part)"
+  },
+  "Lumbar veins.l": {
+   "key": "Lumbar veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.95,
+   "view": [
+    0.816,
+    -0.34,
+    -0.468
+   ],
+   "ru": "Поясничные вены",
+   "la": "Vv. lumbales",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Lumbar veins"
+  },
+  "Lumbar veins.r": {
+   "key": "Lumbar veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.833,
+   "view": [
+    -0.939,
+    -0.165,
+    -0.303
+   ],
+   "ru": "Поясничные вены",
+   "la": "Vv. lumbales",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Lumbar veins"
+  },
+  "Superficial dorsal veins of penis": {
+   "key": "Superficial dorsal veins of penis",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.933,
+   "view": [
+    0.184,
+    -0.413,
+    0.892
+   ],
+   "ru": "Поверхностные дорсальные вены полового члена",
+   "la": "Vv. dorsales superficiales penis",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Superficial dorsal veins of penis"
+  },
+  "Great saphenous vein.r": {
+   "key": "Great saphenous vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.9,
+   "view": [
+    0.944,
+    -0.266,
+    0.197
+   ],
+   "ru": "Большая подкожная вена ноги",
+   "la": "V. saphena magna",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Great saphenous vein"
+  },
+  "Superficial epigastric vein.r": {
+   "key": "Superficial epigastric vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.967,
+   "view": [
+    -0.182,
+    -0.158,
+    0.971
+   ],
+   "ru": "Поверхностная надчревная вена",
+   "la": "V. epigastrica superficialis",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Superficial epigastric vein"
+  },
+  "Great saphenous vein.l": {
+   "key": "Great saphenous vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.95,
+   "view": [
+    -0.937,
+    -0.096,
+    0.335
+   ],
+   "ru": "Большая подкожная вена ноги",
+   "la": "V. saphena magna",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Great saphenous vein"
+  },
+  "Superficial epigastric vein.l": {
+   "key": "Superficial epigastric vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.95,
+   "view": [
+    0.223,
+    0.193,
+    0.955
+   ],
+   "ru": "Поверхностная надчревная вена",
+   "la": "V. epigastrica superficialis",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Superficial epigastric vein"
+  },
+  "Deep femoral vein.r": {
+   "key": "Deep femoral vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.883,
+   "view": [
+    -0.558,
+    -0.262,
+    0.787
+   ],
+   "ru": "Глубокая вена бедра",
+   "la": "V. profunda femoris",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Deep femoral vein"
+  },
+  "Perforating veins.r": {
+   "key": "Perforating veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.617,
+   "view": [
+    -0.712,
+    0.066,
+    0.7
+   ],
+   "ru": "Прободающие вены",
+   "la": "Vv. perforantes",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Perforating veins"
+  },
+  "Deep femoral vein.l": {
+   "key": "Deep femoral vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.833,
+   "view": [
+    0.432,
+    -0.35,
+    0.831
+   ],
+   "ru": "Глубокая вена бедра",
+   "la": "V. profunda femoris",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Deep femoral vein"
+  },
+  "Anterior tibial veins.r": {
+   "key": "Anterior tibial veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.917,
+   "view": [
+    -0.988,
+    -0.029,
+    0.15
+   ],
+   "ru": "Передние большеберцовые вены",
+   "la": "Vv. tibiales anteriores",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Anterior tibial veins"
+  },
+  "Anterior tibial veins.l": {
+   "key": "Anterior tibial veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 1.0,
+   "view": [
+    0.734,
+    -0.012,
+    0.679
+   ],
+   "ru": "Передние большеберцовые вены",
+   "la": "Vv. tibiales anteriores",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Anterior tibial veins"
+  },
+  "Plantar digital veins.r": {
+   "key": "Plantar digital veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.767,
+   "view": [
+    -0.128,
+    -0.991,
+    0.04
+   ],
+   "ru": "Подошвенные пальцевые вены",
+   "la": "Vv. digitales plantares",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Plantar digital veins"
+  },
+  "Plantar metatarsal veins.r": {
+   "key": "Plantar metatarsal veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.8,
+   "view": [
+    0.134,
+    -0.981,
+    -0.142
+   ],
+   "ru": "Подошвенные плюсневые вены",
+   "la": "Vv. metatarsales plantares",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Plantar metatarsal veins"
+  },
+  "Plantar digital veins.l": {
+   "key": "Plantar digital veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.85,
+   "view": [
+    -0.065,
+    -0.981,
+    0.182
+   ],
+   "ru": "Подошвенные пальцевые вены",
+   "la": "Vv. digitales plantares",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Plantar digital veins"
+  },
+  "Plantar metatarsal veins.l": {
+   "key": "Plantar metatarsal veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.8,
+   "view": [
+    -0.193,
+    -0.973,
+    -0.13
+   ],
+   "ru": "Подошвенные плюсневые вены",
+   "la": "Vv. metatarsales plantares",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Plantar metatarsal veins"
+  },
+  "Plantar venous arch.r": {
+   "key": "Plantar venous arch",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.883,
+   "view": [
+    0.502,
+    -0.864,
+    -0.043
+   ],
+   "ru": "Подошвенная венозная дуга",
+   "la": "Arcus venosus plantaris",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Plantar venous arch"
+  },
+  "Plantar venous arch.l": {
+   "key": "Plantar venous arch",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.85,
+   "view": [
+    -0.425,
+    -0.894,
+    -0.142
+   ],
+   "ru": "Подошвенная венозная дуга",
+   "la": "Arcus venosus plantaris",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Plantar venous arch"
+  },
+  "Lateral plantar veins.r": {
+   "key": "Lateral plantar veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.85,
+   "view": [
+    0.13,
+    -0.966,
+    -0.225
+   ],
+   "ru": "Латеральные подошвенные вены",
+   "la": "Vv. plantares laterales",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Lateral plantar veins"
+  },
+  "Lateral plantar veins.l": {
+   "key": "Lateral plantar veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.883,
+   "view": [
+    -0.252,
+    -0.959,
+    -0.132
+   ],
+   "ru": "Латеральные подошвенные вены",
+   "la": "Vv. plantares laterales",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Lateral plantar veins"
+  },
+  "Posterior tibial veins.r": {
+   "key": "Posterior tibial veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.967,
+   "view": [
+    0.817,
+    -0.135,
+    -0.561
+   ],
+   "ru": "Задние большеберцовые вены",
+   "la": "Vv. tibiales posteriores",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Posterior tibial veins"
+  },
+  "Fibular veins.r": {
+   "key": "Fibular veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.8,
+   "view": [
+    0.115,
+    0.067,
+    -0.991
+   ],
+   "ru": "Малоберцовые вены",
+   "la": "Vv. fibulares",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Fibular veins"
+  },
+  "Medial plantar veins.r": {
+   "key": "Medial plantar veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.933,
+   "view": [
+    0.543,
+    -0.838,
+    -0.048
+   ],
+   "ru": "Медиальные подошвенные вены",
+   "la": "Vv. plantares mediales",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Medial plantar veins"
+  },
+  "Posterior tibial veins.l": {
+   "key": "Posterior tibial veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.967,
+   "view": [
+    -0.787,
+    -0.241,
+    -0.568
+   ],
+   "ru": "Задние большеберцовые вены",
+   "la": "Vv. tibiales posteriores",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Posterior tibial veins"
+  },
+  "Fibular veins.l": {
+   "key": "Fibular veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.8,
+   "view": [
+    0.165,
+    0.004,
+    -0.986
+   ],
+   "ru": "Малоберцовые вены",
+   "la": "Vv. fibulares",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Fibular veins"
+  },
+  "Medial plantar veins.l": {
+   "key": "Medial plantar veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.917,
+   "view": [
+    -0.608,
+    -0.794,
+    -0.021
+   ],
+   "ru": "Медиальные подошвенные вены",
+   "la": "Vv. plantares mediales",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Medial plantar veins"
+  },
+  "Dorsal venous arch of foot.r": {
+   "key": "Dorsal venous arch of foot",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.8,
+   "view": [
+    -0.621,
+    0.722,
+    0.305
+   ],
+   "ru": "Дорсальная венозная дуга стопы",
+   "la": "Arcus venosus dorsalis pedis",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Dorsal venous arch of foot"
+  },
+  "Intercapitular veins of foot.r": {
+   "key": "Intercapitular veins of foot",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.633,
+   "view": [
+    -0.335,
+    -0.928,
+    0.161
+   ],
+   "ru": "Межголовчатые вены стопы",
+   "la": "Vv. intercapitulares pedis",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Intercapitular veins of foot"
+  },
+  "Dorsal venous arch of foot.l": {
+   "key": "Dorsal venous arch of foot",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.783,
+   "view": [
+    0.638,
+    0.702,
+    0.318
+   ],
+   "ru": "Дорсальная венозная дуга стопы",
+   "la": "Arcus venosus dorsalis pedis",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Dorsal venous arch of foot"
+  },
+  "Intercapitular veins of foot.l": {
+   "key": "Intercapitular veins of foot",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.6,
+   "view": [
+    -0.536,
+    -0.84,
+    0.089
+   ],
+   "ru": "Межголовчатые вены стопы",
+   "la": "Vv. intercapitulares pedis",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Intercapitular veins of foot"
+  },
+  "Small saphenous vein.r": {
+   "key": "Small saphenous vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.85,
+   "view": [
+    -0.522,
+    -0.05,
+    -0.852
+   ],
+   "ru": "Малая подкожная вена ноги",
+   "la": "V. saphena parva",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Small saphenous vein"
+  },
+  "Small saphenous vein.l": {
+   "key": "Small saphenous vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.917,
+   "view": [
+    0.713,
+    0.013,
+    -0.701
+   ],
+   "ru": "Малая подкожная вена ноги",
+   "la": "V. saphena parva",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Small saphenous vein"
+  },
+  "Popliteal vein.r": {
+   "key": "Popliteal vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.65,
+   "view": [
+    -0.357,
+    0.04,
+    -0.933
+   ],
+   "ru": "Подколенная вена",
+   "la": "V. poplitea",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Popliteal vein"
+  },
+  "Genicular veins.r": {
+   "key": "Genicular veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.733,
+   "view": [
+    -0.959,
+    0.033,
+    0.283
+   ],
+   "ru": "Коленные вены",
+   "la": "Vv. geniculares",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Genicular veins"
+  },
+  "Popliteal vein.l": {
+   "key": "Popliteal vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.733,
+   "view": [
+    0.496,
+    0.154,
+    -0.855
+   ],
+   "ru": "Подколенная вена",
+   "la": "V. poplitea",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Popliteal vein"
+  },
+  "Genicular veins.l": {
+   "key": "Genicular veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.8,
+   "view": [
+    0.766,
+    -0.043,
+    0.642
+   ],
+   "ru": "Коленные вены",
+   "la": "Vv. geniculares",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Genicular veins"
+  },
+  "Femoral vein.r": {
+   "key": "Femoral vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.817,
+   "view": [
+    -0.102,
+    -0.347,
+    0.932
+   ],
+   "ru": "Бедренная вена",
+   "la": "V. femoralis",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Femoral vein"
+  },
+  "Lateral circumflex femoral veins.r": {
+   "key": "Lateral circumflex femoral veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.6,
+   "view": [
+    -0.961,
+    0.066,
+    -0.267
+   ],
+   "ru": "Латеральные вены, огибающие бедренную кость",
+   "la": "Vv. circumflexae femoris laterales",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Lateral circumflex femoral veins"
+  },
+  "Medial circumflex femoral veins.r": {
+   "key": "Medial circumflex femoral veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.883,
+   "view": [
+    -0.619,
+    -0.119,
+    -0.776
+   ],
+   "ru": "Медиальные вены, огибающие бедренную кость",
+   "la": "Vv. circumflexae femoris mediales",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Medial circumflex femoral veins"
+  },
+  "Femoral vein.l": {
+   "key": "Femoral vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.8,
+   "view": [
+    0.563,
+    -0.256,
+    0.786
+   ],
+   "ru": "Бедренная вена",
+   "la": "V. femoralis",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Femoral vein"
+  },
+  "Lateral circumflex femoral veins.l": {
+   "key": "Lateral circumflex femoral veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.633,
+   "view": [
+    0.775,
+    -0.13,
+    0.618
+   ],
+   "ru": "Латеральные вены, огибающие бедренную кость",
+   "la": "Vv. circumflexae femoris laterales",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Lateral circumflex femoral veins"
+  },
+  "Medial circumflex femoral veins.l": {
+   "key": "Medial circumflex femoral veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.833,
+   "view": [
+    0.583,
+    -0.193,
+    -0.789
+   ],
+   "ru": "Медиальные вены, огибающие бедренную кость",
+   "la": "Vv. circumflexae femoris mediales",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Medial circumflex femoral veins"
+  },
+  "Superior mesenteric vein": {
+   "key": "Superior mesenteric vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.85,
+   "view": [
+    -0.485,
+    -0.047,
+    0.873
+   ],
+   "ru": "Верхняя брыжеечная вена",
+   "la": "V. mesenterica superior",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Superior mesenteric vein"
+  },
+  "Middle colic vein": {
+   "key": "Middle colic vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.817,
+   "view": [
+    -0.56,
+    -0.795,
+    0.235
+   ],
+   "ru": "Средняя ободочная вена",
+   "la": "V. colica media",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Middle colic vein"
+  },
+  "Right colic vein": {
+   "key": "Right colic vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.683,
+   "view": [
+    -0.683,
+    -0.456,
+    0.571
+   ],
+   "ru": "Правая ободочная вена",
+   "la": "V. colica dextra",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Right colic vein"
+  },
+  "Right gastro-omental vein": {
+   "key": "Right gastro-omental vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.8,
+   "view": [
+    -0.051,
+    -0.022,
+    0.998
+   ],
+   "ru": "Правая желудочно-сальниковая вена",
+   "la": "V. gastroomentalis dextra",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Right gastro-omental vein"
+  },
+  "Left gastro-omental vein": {
+   "key": "Left gastro-omental vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.733,
+   "view": [
+    0.128,
+    -0.719,
+    0.683
+   ],
+   "ru": "Левая желудочно-сальниковая вена",
+   "la": "V. gastroomentalis sinistra",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Left gastro-omental vein"
+  },
+  "Sigmoid veins": {
+   "key": "Sigmoid veins",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.733,
+   "view": [
+    0.298,
+    0.081,
+    0.951
+   ],
+   "ru": "Сигмовидные вены",
+   "la": "Vv. sigmoideae",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Sigmoid veins"
+  },
+  "Splenic vein": {
+   "key": "Splenic vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.9,
+   "view": [
+    0.927,
+    -0.044,
+    0.373
+   ],
+   "ru": "Селезёночная вена",
+   "la": "V. splenica",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Splenic vein"
+  },
+  "Inferior mesenteric vein": {
+   "key": "Inferior mesenteric vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.75,
+   "view": [
+    0.328,
+    -0.196,
+    0.924
+   ],
+   "ru": "Нижняя брыжеечная вена",
+   "la": "V. mesenterica inferior",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Inferior mesenteric vein"
+  },
+  "Perforating veins.l": {
+   "key": "Perforating veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.6,
+   "view": [
+    0.639,
+    -0.057,
+    0.767
+   ],
+   "ru": "Прободающие вены",
+   "la": "Vv. perforantes",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Perforating veins"
+  },
+  "Dorsal metatarsal veins.r": {
+   "key": "Dorsal metatarsal veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.6,
+   "view": [
+    -0.64,
+    0.72,
+    0.269
+   ],
+   "ru": "Дорсальные плюсневые вены",
+   "la": "Vv. metatarsales dorsales",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Dorsal metatarsal veins"
+  },
+  "Dorsal digital veins of foot.r": {
+   "key": "Dorsal digital veins of foot",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.883,
+   "view": [
+    -0.228,
+    0.913,
+    0.339
+   ],
+   "ru": "Дорсальные пальцевые вены стопы",
+   "la": "Vv. digitales dorsales pedis",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Dorsal digital veins of foot"
+  },
+  "Dorsal metatarsal veins.l": {
+   "key": "Dorsal metatarsal veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.7,
+   "view": [
+    0.563,
+    0.782,
+    0.269
+   ],
+   "ru": "Дорсальные плюсневые вены",
+   "la": "Vv. metatarsales dorsales",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Dorsal metatarsal veins"
+  },
+  "Dorsal digital veins of foot.l": {
+   "key": "Dorsal digital veins of foot",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.783,
+   "view": [
+    0.385,
+    0.778,
+    0.497
+   ],
+   "ru": "Дорсальные пальцевые вены стопы",
+   "la": "Vv. digitales dorsales pedis",
+   "kind": "v",
+   "region": "v_lower",
+   "en": "Dorsal digital veins of foot"
+  },
+  "Left testicular vein": {
+   "key": "Left testicular vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.667,
+   "view": [
+    0.348,
+    -0.366,
+    0.863
+   ],
+   "ru": "Левая яичковая вена",
+   "la": "V. testicularis sinistra",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Left testicular vein"
+  },
+  "Hepatic portal vein": {
+   "key": "Hepatic portal vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.796,
+   "view": [
+    -0.119,
+    -0.38,
+    0.917
+   ],
+   "ru": "Воротная вена печени",
+   "la": "V. portae hepatis",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "Hepatic portal vein"
+  },
+  "External pudendal veins.r": {
+   "key": "External pudendal veins",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.767,
+   "view": [
+    0.092,
+    -0.176,
+    0.98
+   ],
+   "ru": "Наружные половые вены",
+   "la": "Vv. pudendae externae",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "External pudendal veins"
+  },
+  "External pudendal veins.l": {
+   "key": "External pudendal veins",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.817,
+   "view": [
+    0.054,
+    -0.165,
+    0.985
+   ],
+   "ru": "Наружные половые вены",
+   "la": "Vv. pudendae externae",
+   "kind": "v",
+   "region": "v_abdomen",
+   "en": "External pudendal veins"
+  },
+  "Subscapular vein.r": {
+   "key": "Subscapular vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.8,
+   "view": [
+    -0.815,
+    -0.551,
+    0.178
+   ],
+   "ru": "Подлопаточная вена",
+   "la": "V. subscapularis",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Subscapular vein"
+  },
+  "Subscapular vein.l": {
+   "key": "Subscapular vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.867,
+   "view": [
+    0.828,
+    -0.519,
+    -0.212
+   ],
+   "ru": "Подлопаточная вена",
+   "la": "V. subscapularis",
+   "kind": "v",
+   "region": "v_upper",
+   "en": "Subscapular vein"
+  },
+  "Retromandibular vein.l": {
+   "key": "Retromandibular vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.278,
+   "view": [
+    0.904,
+    -0.407,
+    0.13
+   ],
+   "ru": "Занижнечелюстная вена",
+   "la": "V. retromandibularis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Retromandibular vein"
+  },
+  "Anterior division of retromandibular vein.r": {
+   "key": "Anterior division of retromandibular vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.5,
+   "view": [
+    -0.976,
+    -0.178,
+    -0.128
+   ],
+   "ru": "Передняя ветвь занижнечелюстной вены",
+   "la": "R. anterior v. retromandibularis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Anterior division of retromandibular vein"
+  },
+  "Retromandibular vein.r": {
+   "key": "Retromandibular vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.352,
+   "view": [
+    -0.856,
+    -0.505,
+    0.112
+   ],
+   "ru": "Занижнечелюстная вена",
+   "la": "V. retromandibularis",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Retromandibular vein"
+  },
+  "Inferior petrosal sinus.r": {
+   "key": "Inferior petrosal sinus",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.017,
+   "view": [
+    0.608,
+    -0.646,
+    0.462
+   ],
+   "ru": "Нижний каменистый синус",
+   "la": "Sinus petrosus inferior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Inferior petrosal sinus"
+  },
+  "Inferior petrosal sinus.l": {
+   "key": "Inferior petrosal sinus",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.017,
+   "view": [
+    -0.13,
+    -0.688,
+    -0.714
+   ],
+   "ru": "Нижний каменистый синус",
+   "la": "Sinus petrosus inferior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Inferior petrosal sinus"
+  },
+  "Basilar venous plexus": {
+   "key": "Basilar venous plexus",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.017,
+   "view": [
+    -0.13,
+    -0.688,
+    -0.714
+   ],
+   "ru": "Базилярное венозное сплетение",
+   "la": "Plexus basilaris",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Basilar venous plexus"
+  },
+  "Cavernous sinus.r": {
+   "key": "Cavernous sinus",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Пещеристый синус",
+   "la": "Sinus cavernosus",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Cavernous sinus"
+  },
+  "Cavernous sinus.l": {
+   "key": "Cavernous sinus",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Пещеристый синус",
+   "la": "Sinus cavernosus",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Cavernous sinus"
+  },
+  "Posterior intercavernous sinus": {
+   "key": "Posterior intercavernous sinus",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Задний межпещеристый синус",
+   "la": "Sinus intercavernosus posterior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Posterior intercavernous sinus"
+  },
+  "Anterior intercavernous sinus": {
+   "key": "Anterior intercavernous sinus",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Передний межпещеристый синус",
+   "la": "Sinus intercavernosus anterior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Anterior intercavernous sinus"
+  },
+  "Superior ophthalmic vein.l": {
+   "key": "Superior ophthalmic vein",
+   "side": "l",
+   "layer": "veins",
+   "exposure": 0.267,
+   "view": [
+    0.4,
+    -0.331,
+    0.855
+   ],
+   "ru": "Верхняя глазная вена",
+   "la": "V. ophthalmica superior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Superior ophthalmic vein"
+  },
+  "Right inferior pulmonary vein": {
+   "key": "Right inferior pulmonary vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.183,
+   "view": [
+    -0.691,
+    -0.714,
+    0.113
+   ],
+   "ru": "Правая нижняя лёгочная вена",
+   "la": "V. pulmonalis inferior dextra",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Right inferior pulmonary vein"
+  },
+  "Left inferior pulmonary vein": {
+   "key": "Left inferior pulmonary vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.25,
+   "view": [
+    0.843,
+    -0.387,
+    -0.375
+   ],
+   "ru": "Левая нижняя лёгочная вена",
+   "la": "V. pulmonalis inferior sinistra",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Left inferior pulmonary vein"
+  },
+  "Left superior pulmonary vein": {
+   "key": "Left superior pulmonary vein",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.083,
+   "view": [
+    0.924,
+    -0.383,
+    0.001
+   ],
+   "ru": "Левая верхняя лёгочная вена",
+   "la": "V. pulmonalis superior sinistra",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Left superior pulmonary vein"
+  },
+  "Lingular vein of left lung": {
+   "key": "Lingular vein of left lung",
+   "side": null,
+   "layer": "veins",
+   "exposure": 0.333,
+   "view": [
+    0.953,
+    0.03,
+    0.301
+   ],
+   "ru": "Язычковая вена левого лёгкого",
+   "la": "V. lingularis pulmonis sinistri",
+   "kind": "v",
+   "region": "v_thorax",
+   "en": "Lingular vein of left lung"
+  },
+  "Superior ophthalmic vein.r": {
+   "key": "Superior ophthalmic vein",
+   "side": "r",
+   "layer": "veins",
+   "exposure": 0.183,
+   "view": [
+    -0.497,
+    -0.334,
+    0.801
+   ],
+   "ru": "Верхняя глазная вена",
+   "la": "V. ophthalmica superior",
+   "kind": "v",
+   "region": "v_head",
+   "en": "Superior ophthalmic vein"
+  }
+ }
+}

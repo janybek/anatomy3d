@@ -17,7 +17,7 @@
 <header class="top">
   <div class="brand">
     <span class="brand-la" data-i18n="brand">Тренажёр для студентов</span>
-    <span class="brand-ru" data-i18n="brandSub">анатомия 3D: кости, мышцы, латынь</span>
+    <span class="brand-ru" data-i18n="brandSub">анатомия 3D: кости, мышцы, сосуды, нервы, латынь</span>
   </div>
   <nav class="tabs" role="tablist">
     <button role="tab" class="tab" data-mode="atlas" aria-selected="true" data-i18n="tabAtlas">Атлас</button>
@@ -57,6 +57,24 @@
       <div class="layer-row" data-layer="repro">
         <span class="layer-name" data-i18n="L_repro">Половые органы</span>
         <span class="seg" role="group" data-i18n-aria="L_repro">
+          <button data-mode="off" aria-pressed="true" data-i18n="off">Нет</button><button data-mode="ghost" aria-pressed="false" data-i18n="ghost">Прозрачные</button><button data-mode="on" aria-pressed="false" data-i18n="on">Да</button>
+        </span>
+      </div>
+      <div class="layer-row" data-layer="arteries">
+        <span class="layer-name" data-i18n="L_arteries">Сердце и артерии</span>
+        <span class="seg" role="group" data-i18n-aria="L_arteries">
+          <button data-mode="off" aria-pressed="true" data-i18n="off">Нет</button><button data-mode="ghost" aria-pressed="false" data-i18n="ghost">Прозрачные</button><button data-mode="on" aria-pressed="false" data-i18n="on">Да</button>
+        </span>
+      </div>
+      <div class="layer-row" data-layer="veins">
+        <span class="layer-name" data-i18n="L_veins">Вены</span>
+        <span class="seg" role="group" data-i18n-aria="L_veins">
+          <button data-mode="off" aria-pressed="true" data-i18n="off">Нет</button><button data-mode="ghost" aria-pressed="false" data-i18n="ghost">Прозрачные</button><button data-mode="on" aria-pressed="false" data-i18n="on">Да</button>
+        </span>
+      </div>
+      <div class="layer-row" data-layer="nerves">
+        <span class="layer-name" data-i18n="L_nerves">Нервы</span>
+        <span class="seg" role="group" data-i18n-aria="L_nerves">
           <button data-mode="off" aria-pressed="true" data-i18n="off">Нет</button><button data-mode="ghost" aria-pressed="false" data-i18n="ghost">Прозрачные</button><button data-mode="on" aria-pressed="false" data-i18n="on">Да</button>
         </span>
       </div>
@@ -171,6 +189,8 @@
     <p>Женские половые органы и молочные железы: <b>Human Reference Atlas</b> (HuBMAP, NIH; на основе Visible Human Project,
       National Library of Medicine), лицензия CC BY 4.0. Модели упрощены и перенесены на мужской скелет Z-Anatomy:
       масштаб подобран по тазу и грудным позвонкам, поэтому положение органов <b>схематичное</b>.</p>
+    <p>Сосуды и нервы — из той же модели Z-Anatomy, построены как трубки. Тонкие сосуды и нервы для наглядности утолщены,
+      поэтому их толщина <b>схематичная</b>. Названия сосудов и нервов составлены заново и ждут проверки преподавателем.</p>
     <p>Учебный сайт. 3D-движок: three.js (MIT).</p>
   </div>
   <div lang="en" hidden>
@@ -184,6 +204,8 @@
     <p>Female genital organs and breasts: <b>Human Reference Atlas</b> (HuBMAP, NIH; based on the Visible Human Project,
       National Library of Medicine), CC BY 4.0 licence. The models are simplified and fitted to the male Z-Anatomy skeleton
       (scaled by the pelvis and thoracic vertebrae), so the position of the organs is <b>schematic</b>.</p>
+    <p>Vessels and nerves come from the same Z-Anatomy model and are drawn as tubes. Thin vessels and nerves are thickened
+      to be visible, so their thickness is <b>schematic</b>. Their names are awaiting review by a teacher.</p>
     <p>Educational site. 3D engine: three.js (MIT).</p>
   </div>
   <form method="dialog"><button class="primary" data-i18n="close">Закрыть</button></form>

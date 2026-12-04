@@ -1,0 +1,7136 @@
+{
+ "regions": [
+  {
+   "key": "a_heart",
+   "ru": "Сердце",
+   "la": "Cor",
+   "layer": "arteries",
+   "en": "Heart"
+  },
+  {
+   "key": "a_head",
+   "ru": "Артерии головы и шеи",
+   "la": "Arteriae capitis et colli",
+   "layer": "arteries",
+   "en": "Arteries of head and neck"
+  },
+  {
+   "key": "a_thorax",
+   "ru": "Артерии груди",
+   "la": "Arteriae thoracis",
+   "layer": "arteries",
+   "en": "Arteries of thorax"
+  },
+  {
+   "key": "a_abdomen",
+   "ru": "Артерии живота и таза",
+   "la": "Arteriae abdominis et pelvis",
+   "layer": "arteries",
+   "en": "Arteries of abdomen and pelvis"
+  },
+  {
+   "key": "a_upper",
+   "ru": "Артерии верхней конечности",
+   "la": "Arteriae membri superioris",
+   "layer": "arteries",
+   "en": "Arteries of upper limb"
+  },
+  {
+   "key": "a_lower",
+   "ru": "Артерии нижней конечности",
+   "la": "Arteriae membri inferioris",
+   "layer": "arteries",
+   "en": "Arteries of lower limb"
+  }
+ ],
+ "order": [
+  "(Deep branch of transverse cervical artery)",
+  "(Superficial branch of transverse cervical artery)",
+  "(Ulnar recurrent artery)",
+  "Abdominal aorta",
+  "Accessory branch of middle meningeal artery",
+  "Angular artery",
+  "Anterior basal segmental artery of left lung",
+  "Anterior basal segmental artery of right lung",
+  "Anterior branch of renal artery",
+  "Anterior cerebral artery",
+  "Anterior circumflex humeral artery",
+  "Anterior deep temporal artery",
+  "Anterior division of internal iliac artery",
+  "Anterior ethmoidal artery",
+  "Anterior inferior cerebellar artery",
+  "Anterior inferior pancreaticoduodenal artery",
+  "Anterior interventricular artery",
+  "Anterior segmental artery of left lung",
+  "Anterior segmental artery of right lung",
+  "Anterior septal branches of anterior ethmoidal artery",
+  "Anterior spinal artery",
+  "Anterior temporal branch",
+  "Anterior tibial artery",
+  "Aortic arch",
+  "Apical segmental artery of left lung",
+  "Apical segmental artery of right lung",
+  "Appendicular artery",
+  "Arcuate artery",
+  "Artery of central sulcus",
+  "Artery of precentral sulcus",
+  "Artery of pterygoid canal",
+  "Ascending aorta",
+  "Ascending branch of left colic artery",
+  "Ascending pharyngeal artery",
+  "Axillary artery",
+  "Basilar artery",
+  "Bifurcation of pulmonary trunk",
+  "Brachial artery",
+  "Brachiocephalic trunk",
+  "Branch to angular gyrus",
+  "Buccal artery",
+  "Calcaneal branches of fibular artery",
+  "Calcaneal branches of posterior tibial artery",
+  "Callosomarginal artery",
+  "Central retinal artery",
+  "Circumflex artery of heart",
+  "Circumflex scapular artery",
+  "Coeliac trunk",
+  "Colic branch of ileocolic artery",
+  "Common hepatic artery",
+  "Common iliac artery",
+  "Common interosseous artery",
+  "Common palmar digital arteries",
+  "Common plantar digital arteries",
+  "Costocervical trunk",
+  "Deep artery of penis",
+  "Deep brachial artery",
+  "Deep cervical artery",
+  "Deep external pudendal artery",
+  "Deep femoral artery",
+  "Deep palmar arch",
+  "Deep plantar artery",
+  "Descending branch of lateral circumflex femoral artery",
+  "Descending branch of left colic artery",
+  "Descending palatine artery",
+  "Distal lateral striate branches",
+  "Dorsal artery of penis",
+  "Dorsal carpal anastomosis",
+  "Dorsal carpal branch of ulnar artery",
+  "Dorsal digital arteries of foot",
+  "Dorsal digital arteries of hand",
+  "Dorsal metacarpal arteries",
+  "Dorsal metatarsal arteries",
+  "Dorsalis pedis artery",
+  "External carotid artery",
+  "External iliac artery",
+  "Facial artery",
+  "Femoral artery",
+  "Fibular artery",
+  "First posterior intercostal artery",
+  "Frontal branch of superficial temporal artery",
+  "Frontal branches of callosomarginal artery",
+  "Gastroduodenal artery",
+  "Greater palatine artery",
+  "Ileal branch of ileocolic artery",
+  "Ileocolic artery",
+  "Iliacus branch of iliolumbar artery",
+  "Iliolumbar artery",
+  "Inferior alveolar artery",
+  "Inferior epigastric artery",
+  "Inferior gluteal artery",
+  "Inferior labial artery",
+  "Inferior lateral genicular artery",
+  "Inferior lingular artery of left lung",
+  "Inferior lobar artery of right lung",
+  "Inferior medial genicular artery",
+  "Inferior mesenteric artery",
+  "Inferior pancreaticoduodenal artery",
+  "Inferior phrenic artery",
+  "Inferior suprarenal artery",
+  "Inferior thyroid artery",
+  "Inferior ulnar collateral artery",
+  "Infra-orbital artery",
+  "Insular branches of middle cerebral artery (M2-segment)",
+  "Internal carotid artery",
+  "Internal iliac artery",
+  "Internal pudendal artery",
+  "Internal thoracic artery",
+  "Intrarenal arteries of left kidney",
+  "Intrarenal arteries of right kidney",
+  "Lacrimal artery",
+  "Lateral basal segmental artery of left lung",
+  "Lateral basal segmental artery of right lung",
+  "Lateral circumflex femoral artery",
+  "Lateral frontobasal artery",
+  "Lateral occipital artery",
+  "Lateral plantar artery",
+  "Lateral pontine branches of basilar artery",
+  "Lateral segmental artery of right lung",
+  "Lateral tarsal artery",
+  "Lateral thoracic artery",
+  "Left colic artery",
+  "Left common carotid artery",
+  "Left coronary artery",
+  "Left gastric artery",
+  "Left pulmonary artery",
+  "Left renal artery",
+  "Left subclavian artery",
+  "Left testicular artery",
+  "Long posterior ciliary arteries",
+  "Lumbar arteries",
+  "Lumbar branch of iliolumbar artery",
+  "Marginal artery",
+  "Maxillary artery",
+  "Medial basal segmental artery of left lung",
+  "Medial basal segmental artery of right lung",
+  "Medial circumflex femoral artery",
+  "Medial occipital artery",
+  "Medial plantar artery",
+  "Medial pontine branches of basilar artery",
+  "Medial segmental artery of right lung",
+  "Median sacral artery",
+  "Mental branch of inferior alveolar artery",
+  "Middle cerebral artery (M1-segment)",
+  "Middle cerebral artery (M3-segment)",
+  "Middle colic artery",
+  "Middle collateral artery",
+  "Middle genicular artery",
+  "Middle lobar artery of right lung",
+  "Middle meningeal artery",
+  "Musculophrenic artery",
+  "Mylohyoid branch of inferior alveolar artery",
+  "Obturator artery",
+  "Occipital artery",
+  "Ophthalmic artery",
+  "Orbitofrontal branches of anterior cerebral artery",
+  "Palmar carpal branch of radial artery",
+  "Palmar metacarpal arteries",
+  "Parietal branches of middle cerebral artery",
+  "Parieto-occipital artery",
+  "Patellar anastomosis",
+  "Pectoral branches of thoraco-acromial artery",
+  "Perforating branches of plantar metatarsal arteries",
+  "Perforating femoral arteries",
+  "Pericallosal artery",
+  "Plantar arch",
+  "Plantar metatarsal arteries",
+  "Popliteal artery",
+  "Postcentral arterial branch",
+  "Posterior basal segmental artery of left lung",
+  "Posterior basal segmental artery of right lung",
+  "Posterior branch of renal artery",
+  "Posterior cerebral artery",
+  "Posterior circumflex humeral artery",
+  "Posterior communicating artery",
+  "Posterior deep temporal artery",
+  "Posterior division of internal iliac artery",
+  "Posterior ethmoidal artery",
+  "Posterior inferior cerebellar artery",
+  "Posterior intercostal arteries",
+  "Posterior interosseous artery",
+  "Posterior lateral nasal branches of sphenopalatine artery.",
+  "Posterior parietal artery",
+  "Posterior segmental artery of left lung",
+  "Posterior segmental artery of right lung",
+  "Posterior septal branches of sphenopalatine artery",
+  "Posterior superior alveolar artery",
+  "Posterior temporal branch",
+  "Posterior tibial artery",
+  "Prefrontal artery",
+  "Proper hepatic artery",
+  "Proper palmar digital arteries",
+  "Proper plantar digital arteries",
+  "Proximal lateral striate branches",
+  "Radial artery",
+  "Radial collateral artery",
+  "Recurrent interosseous artery",
+  "Right colic artery",
+  "Right common carotid artery",
+  "Right coronary artery",
+  "Right inferolateral branch of right coronary artery",
+  "Right pulmonary artery",
+  "Right renal artery",
+  "Right subclavian artery",
+  "Right testicular artery",
+  "Second posterior intercostal artery",
+  "Septal branches of anterior interventricular artery",
+  "Septal branches of posterior ethmoidal artery",
+  "Short posterior ciliary arteries",
+  "Sigmoid arteries",
+  "Spinal branch of iliolumbar artery",
+  "Splenic artery",
+  "Subcostal artery",
+  "Submental artery",
+  "Subscapular artery",
+  "Superficial branch of medial plantar artery",
+  "Superficial epigastric artery",
+  "Superficial external pudendal artery",
+  "Superficial palmar arch",
+  "Superficial temporal artery",
+  "Superior anorectal artery",
+  "Superior cerebellar artery",
+  "Superior epigastric artery",
+  "Superior gluteal artery",
+  "Superior labial artery",
+  "Superior lateral genicular artery",
+  "Superior lingular artery of left lung",
+  "Superior lobar artery of right lung",
+  "Superior medial genicular artery",
+  "Superior mesenteric artery",
+  "Superior phrenic arteries",
+  "Superior segmental artery of left lung",
+  "Superior segmental artery of right lung",
+  "Superior ulnar collateral artery",
+  "Supra-orbital artery",
+  "Suprascapular artery",
+  "Supratrochlear artery",
+  "Supreme intercostal artery",
+  "Temporal branches of middle cerebral artery",
+  "Temporo-occipital branch",
+  "Thoracic aorta",
+  "Thoraco-acromial artery",
+  "Thoracodorsal artery",
+  "Thyrocervical trunk",
+  "Transverse cervical artery",
+  "Transverse facial artery",
+  "Ulnar artery",
+  "Vertebral artery",
+  "Right atrium",
+  "Right ventricle",
+  "Left atrium",
+  "Left ventricle",
+  "Pulmonary trunk",
+  "Anterior communicating artery"
+ ],
+ "parts": {
+  "Right atrium": {
+   "key": "Right atrium",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.35,
+   "view": [
+    -0.913,
+    -0.274,
+    0.303
+   ],
+   "ru": "Правое предсердие",
+   "la": "Atrium dextrum",
+   "kind": "h",
+   "region": "a_heart",
+   "en": "Right atrium"
+  },
+  "Right ventricle": {
+   "key": "Right ventricle",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.333,
+   "view": [
+    0.176,
+    0.316,
+    0.932
+   ],
+   "ru": "Правый желудочек",
+   "la": "Ventriculus dexter",
+   "kind": "h",
+   "region": "a_heart",
+   "en": "Right ventricle"
+  },
+  "Left atrium": {
+   "key": "Left atrium",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.317,
+   "view": [
+    0.534,
+    0.736,
+    0.417
+   ],
+   "ru": "Левое предсердие",
+   "la": "Atrium sinistrum",
+   "kind": "h",
+   "region": "a_heart",
+   "en": "Left atrium"
+  },
+  "Left ventricle": {
+   "key": "Left ventricle",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.167,
+   "view": [
+    0.622,
+    -0.781,
+    -0.052
+   ],
+   "ru": "Левый желудочек",
+   "la": "Ventriculus sinister",
+   "kind": "h",
+   "region": "a_heart",
+   "en": "Left ventricle"
+  },
+  "Bifurcation of pulmonary trunk": {
+   "key": "Bifurcation of pulmonary trunk",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.35,
+   "view": [
+    0.495,
+    0.846,
+    0.197
+   ],
+   "ru": "Бифуркация лёгочного ствола",
+   "la": "Bifurcatio trunci pulmonalis",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Bifurcation of pulmonary trunk"
+  },
+  "Pulmonary trunk": {
+   "key": "Pulmonary trunk",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.567,
+   "view": [
+    0.438,
+    0.481,
+    0.759
+   ],
+   "ru": "Лёгочный ствол",
+   "la": "Truncus pulmonalis",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Pulmonary trunk"
+  },
+  "Superior lobar artery of right lung": {
+   "key": "Superior lobar artery of right lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.306,
+   "view": [
+    -0.921,
+    0.281,
+    0.269
+   ],
+   "ru": "Верхнедолевая артерия правого лёгкого",
+   "la": "A. lobaris superior pulmonis dextri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Superior lobar artery of right lung"
+  },
+  "Apical segmental artery of right lung": {
+   "key": "Apical segmental artery of right lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.667,
+   "view": [
+    -0.574,
+    0.761,
+    -0.303
+   ],
+   "ru": "Верхушечная сегментарная артерия правого лёгкого",
+   "la": "A. segmentalis apicalis pulmonis dextri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Apical segmental artery of right lung"
+  },
+  "Anterior segmental artery of right lung": {
+   "key": "Anterior segmental artery of right lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.667,
+   "view": [
+    -0.43,
+    0.368,
+    0.824
+   ],
+   "ru": "Передняя сегментарная артерия правого лёгкого",
+   "la": "A. segmentalis anterior pulmonis dextri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Anterior segmental artery of right lung"
+  },
+  "Posterior segmental artery of right lung": {
+   "key": "Posterior segmental artery of right lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    -0.271,
+    0.163,
+    0.949
+   ],
+   "ru": "Задняя сегментарная артерия правого лёгкого",
+   "la": "A. segmentalis posterior pulmonis dextri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Posterior segmental artery of right lung"
+  },
+  "Middle lobar artery of right lung": {
+   "key": "Middle lobar artery of right lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.667,
+   "view": [
+    -0.966,
+    -0.012,
+    0.259
+   ],
+   "ru": "Среднедолевая артерия правого лёгкого",
+   "la": "A. lobaris media pulmonis dextri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Middle lobar artery of right lung"
+  },
+  "Posterior basal segmental artery of right lung": {
+   "key": "Posterior basal segmental artery of right lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.883,
+   "view": [
+    -0.298,
+    -0.854,
+    -0.426
+   ],
+   "ru": "Задняя базальная сегментарная артерия правого лёгкого",
+   "la": "A. segmentalis basalis posterior pulmonis dextri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Posterior basal segmental artery of right lung"
+  },
+  "Inferior lobar artery of right lung": {
+   "key": "Inferior lobar artery of right lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.704,
+   "view": [
+    -0.966,
+    -0.171,
+    0.193
+   ],
+   "ru": "Нижняя долевая артерия правого лёгкого",
+   "la": "A. lobaris inferior pulmonis dextri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Inferior lobar artery of right lung"
+  },
+  "Lateral basal segmental artery of right lung": {
+   "key": "Lateral basal segmental artery of right lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.883,
+   "view": [
+    -0.797,
+    -0.553,
+    0.244
+   ],
+   "ru": "Латеральная базальная сегментарная артерия правого лёгкого",
+   "la": "A. segmentalis basalis lateralis pulmonis dextri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Lateral basal segmental artery of right lung"
+  },
+  "Anterior basal segmental artery of right lung": {
+   "key": "Anterior basal segmental artery of right lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.833,
+   "view": [
+    -0.909,
+    -0.246,
+    0.337
+   ],
+   "ru": "Передняя базальная сегментарная артерия правого лёгкого",
+   "la": "A. segmentalis basalis anterior pulmonis dextri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Anterior basal segmental artery of right lung"
+  },
+  "Medial basal segmental artery of right lung": {
+   "key": "Medial basal segmental artery of right lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    -0.532,
+    -0.846,
+    -0.042
+   ],
+   "ru": "Медиальная базальная сегментарная артерия правого лёгкого",
+   "la": "A. segmentalis basalis medialis pulmonis dextri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Medial basal segmental artery of right lung"
+  },
+  "Medial segmental artery of right lung": {
+   "key": "Medial segmental artery of right lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    -0.669,
+    0.045,
+    0.742
+   ],
+   "ru": "Медиальная сегментарная артерия правого лёгкого",
+   "la": "A. segmentalis medialis pulmonis dextri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Medial segmental artery of right lung"
+  },
+  "Lateral segmental artery of right lung": {
+   "key": "Lateral segmental artery of right lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    -0.551,
+    0.249,
+    0.796
+   ],
+   "ru": "Латеральная сегментарная артерия правого лёгкого",
+   "la": "A. segmentalis lateralis pulmonis dextri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Lateral segmental artery of right lung"
+  },
+  "Superior segmental artery of right lung": {
+   "key": "Superior segmental artery of right lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.733,
+   "view": [
+    -0.799,
+    -0.602,
+    0.003
+   ],
+   "ru": "Верхняя сегментарная артерия правого лёгкого",
+   "la": "A. segmentalis superior pulmonis dextri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Superior segmental artery of right lung"
+  },
+  "Superior lingular artery of left lung": {
+   "key": "Superior lingular artery of left lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.733,
+   "view": [
+    -0.03,
+    0.798,
+    0.602
+   ],
+   "ru": "Верхняя язычковая артерия левого лёгкого",
+   "la": "A. lingularis superior pulmonis sinistri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Superior lingular artery of left lung"
+  },
+  "Inferior lingular artery of left lung": {
+   "key": "Inferior lingular artery of left lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.833,
+   "view": [
+    0.573,
+    -0.163,
+    0.803
+   ],
+   "ru": "Нижняя язычковая артерия левого лёгкого",
+   "la": "A. lingularis inferior pulmonis sinistri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Inferior lingular artery of left lung"
+  },
+  "Apical segmental artery of left lung": {
+   "key": "Apical segmental artery of left lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.683,
+   "view": [
+    0.645,
+    0.726,
+    0.238
+   ],
+   "ru": "Верхушечная сегментарная артерия левого лёгкого",
+   "la": "A. segmentalis apicalis pulmonis sinistri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Apical segmental artery of left lung"
+  },
+  "Posterior segmental artery of left lung": {
+   "key": "Posterior segmental artery of left lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.7,
+   "view": [
+    -0.121,
+    0.959,
+    -0.257
+   ],
+   "ru": "Задняя сегментарная артерия левого лёгкого",
+   "la": "A. segmentalis posterior pulmonis sinistri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Posterior segmental artery of left lung"
+  },
+  "Anterior segmental artery of left lung": {
+   "key": "Anterior segmental artery of left lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.65,
+   "view": [
+    0.317,
+    0.68,
+    0.662
+   ],
+   "ru": "Передняя сегментарная артерия левого лёгкого",
+   "la": "A. segmentalis anterior pulmonis sinistri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Anterior segmental artery of left lung"
+  },
+  "Superior segmental artery of left lung": {
+   "key": "Superior segmental artery of left lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.733,
+   "view": [
+    0.186,
+    -0.571,
+    -0.8
+   ],
+   "ru": "Верхняя сегментарная артерия левого лёгкого",
+   "la": "A. segmentalis superior pulmonis sinistri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Superior segmental artery of left lung"
+  },
+  "Lateral basal segmental artery of left lung": {
+   "key": "Lateral basal segmental artery of left lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.883,
+   "view": [
+    0.711,
+    -0.387,
+    0.588
+   ],
+   "ru": "Латеральная базальная сегментарная артерия левого лёгкого",
+   "la": "A. segmentalis basalis lateralis pulmonis sinistri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Lateral basal segmental artery of left lung"
+  },
+  "Posterior basal segmental artery of left lung": {
+   "key": "Posterior basal segmental artery of left lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    0.55,
+    -0.757,
+    -0.351
+   ],
+   "ru": "Задняя базальная сегментарная артерия левого лёгкого",
+   "la": "A. segmentalis basalis posterior pulmonis sinistri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Posterior basal segmental artery of left lung"
+  },
+  "Medial basal segmental artery of left lung": {
+   "key": "Medial basal segmental artery of left lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.85,
+   "view": [
+    0.37,
+    -0.576,
+    -0.729
+   ],
+   "ru": "Медиальная базальная сегментарная артерия левого лёгкого",
+   "la": "A. segmentalis basalis medialis pulmonis sinistri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Medial basal segmental artery of left lung"
+  },
+  "Anterior basal segmental artery of left lung": {
+   "key": "Anterior basal segmental artery of left lung",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.917,
+   "view": [
+    0.621,
+    -0.748,
+    -0.235
+   ],
+   "ru": "Передняя базальная сегментарная артерия левого лёгкого",
+   "la": "A. segmentalis basalis anterior pulmonis sinistri",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Anterior basal segmental artery of left lung"
+  },
+  "Left pulmonary artery": {
+   "key": "Left pulmonary artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.7,
+   "view": [
+    0.94,
+    -0.298,
+    0.168
+   ],
+   "ru": "Левая лёгочная артерия",
+   "la": "A. pulmonalis sinistra",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Left pulmonary artery"
+  },
+  "Right coronary artery": {
+   "key": "Right coronary artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.45,
+   "view": [
+    0.144,
+    -0.385,
+    0.912
+   ],
+   "ru": "Правая венечная артерия",
+   "la": "A. coronaria dextra",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Right coronary artery"
+  },
+  "Circumflex artery of heart": {
+   "key": "Circumflex artery of heart",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.4,
+   "view": [
+    0.849,
+    -0.507,
+    -0.147
+   ],
+   "ru": "Огибающая ветвь левой венечной артерии",
+   "la": "R. circumflexus a. coronariae sinistrae",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Circumflex artery of heart"
+  },
+  "Anterior interventricular artery": {
+   "key": "Anterior interventricular artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.533,
+   "view": [
+    0.458,
+    0.323,
+    0.828
+   ],
+   "ru": "Передняя межжелудочковая артерия",
+   "la": "A. interventricularis anterior",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Anterior interventricular artery"
+  },
+  "Left coronary artery": {
+   "key": "Left coronary artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Левая венечная артерия",
+   "la": "A. coronaria sinistra",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Left coronary artery"
+  },
+  "Right inferolateral branch of right coronary artery": {
+   "key": "Right inferolateral branch of right coronary artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.483,
+   "view": [
+    0.459,
+    -0.834,
+    -0.305
+   ],
+   "ru": "Правая нижнелатеральная ветвь правой венечной артерии",
+   "la": "R. inferolateralis dexter a. coronariae dextrae",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Right inferolateral branch of right coronary artery"
+  },
+  "Septal branches of anterior interventricular artery": {
+   "key": "Septal branches of anterior interventricular artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Межжелудочковые перегородочные ветви передней межжелудочковой артерии",
+   "la": "Rr. interventriculares septales a. interventricularis anterioris",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Septal branches of anterior interventricular artery"
+  },
+  "Brachiocephalic trunk": {
+   "key": "Brachiocephalic trunk",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.407,
+   "view": [
+    0.124,
+    0.62,
+    0.774
+   ],
+   "ru": "Плечеголовной ствол",
+   "la": "Truncus brachiocephalicus",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Brachiocephalic trunk"
+  },
+  "Right common carotid artery": {
+   "key": "Right common carotid artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    -0.121,
+    0.436,
+    0.892
+   ],
+   "ru": "Правая общая сонная артерия",
+   "la": "A. carotis communis dextra",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Right common carotid artery"
+  },
+  "Right subclavian artery": {
+   "key": "Right subclavian artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.65,
+   "view": [
+    -0.488,
+    0.701,
+    0.519
+   ],
+   "ru": "Правая подключичная артерия",
+   "la": "A. subclavia dextra",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Right subclavian artery"
+  },
+  "Aortic arch": {
+   "key": "Aortic arch",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.556,
+   "view": [
+    0.705,
+    0.551,
+    0.446
+   ],
+   "ru": "Дуга аорты",
+   "la": "Arcus aortae",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Aortic arch"
+  },
+  "Left common carotid artery": {
+   "key": "Left common carotid artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.817,
+   "view": [
+    0.491,
+    0.454,
+    0.743
+   ],
+   "ru": "Левая общая сонная артерия",
+   "la": "A. carotis communis sinistra",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Left common carotid artery"
+  },
+  "Left subclavian artery": {
+   "key": "Left subclavian artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.55,
+   "view": [
+    0.232,
+    0.832,
+    0.503
+   ],
+   "ru": "Левая подключичная артерия",
+   "la": "A. subclavia sinistra",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Left subclavian artery"
+  },
+  "Posterior intercostal arteries.l": {
+   "key": "Posterior intercostal arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.817,
+   "view": [
+    0.415,
+    -0.906,
+    -0.081
+   ],
+   "ru": "Задние межрёберные артерии",
+   "la": "Aa. intercostales posteriores",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Posterior intercostal arteries"
+  },
+  "Posterior intercostal arteries.r": {
+   "key": "Posterior intercostal arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.65,
+   "view": [
+    -0.397,
+    -0.463,
+    -0.793
+   ],
+   "ru": "Задние межрёберные артерии",
+   "la": "Aa. intercostales posteriores",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Posterior intercostal arteries"
+  },
+  "Subcostal artery.l": {
+   "key": "Subcostal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.683,
+   "view": [
+    0.348,
+    -0.824,
+    -0.447
+   ],
+   "ru": "Подрёберная артерия",
+   "la": "A. subcostalis",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Subcostal artery"
+  },
+  "Subcostal artery.r": {
+   "key": "Subcostal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.65,
+   "view": [
+    -0.266,
+    -0.72,
+    -0.641
+   ],
+   "ru": "Подрёберная артерия",
+   "la": "A. subcostalis",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Subcostal artery"
+  },
+  "Superior phrenic arteries": {
+   "key": "Superior phrenic arteries",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.85,
+   "view": [
+    -0.456,
+    -0.471,
+    0.755
+   ],
+   "ru": "Верхние диафрагмальные артерии",
+   "la": "Aa. phrenicae superiores",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Superior phrenic arteries"
+  },
+  "Thoracic aorta": {
+   "key": "Thoracic aorta",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.517,
+   "view": [
+    0.623,
+    -0.699,
+    0.351
+   ],
+   "ru": "Грудная часть аорты",
+   "la": "Aorta thoracica",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Thoracic aorta"
+  },
+  "Inferior suprarenal artery.l": {
+   "key": "Inferior suprarenal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    0.668,
+    -0.742,
+    0.061
+   ],
+   "ru": "Нижняя надпочечниковая артерия",
+   "la": "A. suprarenalis inferior",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Inferior suprarenal artery"
+  },
+  "Inferior suprarenal artery.r": {
+   "key": "Inferior suprarenal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.733,
+   "view": [
+    -0.759,
+    -0.364,
+    0.541
+   ],
+   "ru": "Нижняя надпочечниковая артерия",
+   "la": "A. suprarenalis inferior",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Inferior suprarenal artery"
+  },
+  "Inferior phrenic artery": {
+   "key": "Inferior phrenic artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    -0.53,
+    -0.517,
+    0.672
+   ],
+   "ru": "Нижняя диафрагмальная артерия",
+   "la": "A. phrenica inferior",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Inferior phrenic artery"
+  },
+  "Lumbar arteries.l": {
+   "key": "Lumbar arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    0.526,
+    -0.711,
+    -0.467
+   ],
+   "ru": "Поясничные артерии",
+   "la": "Aa. lumbales",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Lumbar arteries"
+  },
+  "Lumbar arteries.r": {
+   "key": "Lumbar arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    -0.432,
+    0.038,
+    -0.901
+   ],
+   "ru": "Поясничные артерии",
+   "la": "Aa. lumbales",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Lumbar arteries"
+  },
+  "Splenic artery": {
+   "key": "Splenic artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.867,
+   "view": [
+    0.145,
+    -0.23,
+    0.962
+   ],
+   "ru": "Селезёночная артерия",
+   "la": "A. splenica",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Splenic artery"
+  },
+  "Anterior inferior pancreaticoduodenal artery": {
+   "key": "Anterior inferior pancreaticoduodenal artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    0.146,
+    -0.271,
+    0.952
+   ],
+   "ru": "Передняя нижняя панкреатодуоденальная артерия",
+   "la": "A. pancreaticoduodenalis inferior anterior",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Anterior inferior pancreaticoduodenal artery"
+  },
+  "Colic branch of ileocolic artery": {
+   "key": "Colic branch of ileocolic artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.833,
+   "view": [
+    -0.447,
+    -0.16,
+    0.88
+   ],
+   "ru": "Ободочная ветвь подвздошно-ободочной артерии",
+   "la": "R. colicus a. ileocolicae",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Colic branch of ileocolic artery"
+  },
+  "Ileocolic artery": {
+   "key": "Ileocolic artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.817,
+   "view": [
+    -0.186,
+    -0.194,
+    0.963
+   ],
+   "ru": "Подвздошно-ободочная артерия",
+   "la": "A. ileocolica",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Ileocolic artery"
+  },
+  "Ileal branch of ileocolic artery": {
+   "key": "Ileal branch of ileocolic artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.704,
+   "view": [
+    -0.24,
+    0.014,
+    0.971
+   ],
+   "ru": "Подвздошная ветвь подвздошно-ободочной артерии",
+   "la": "R. ilealis a. ileocolicae",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Ileal branch of ileocolic artery"
+  },
+  "Appendicular artery": {
+   "key": "Appendicular artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.683,
+   "view": [
+    -0.01,
+    -0.165,
+    0.986
+   ],
+   "ru": "Артерия червеобразного отростка",
+   "la": "A. appendicularis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Appendicular artery"
+  },
+  "Superior mesenteric artery": {
+   "key": "Superior mesenteric artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    0.081,
+    -0.294,
+    0.952
+   ],
+   "ru": "Верхняя брыжеечная артерия",
+   "la": "A. mesenterica superior",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Superior mesenteric artery"
+  },
+  "Marginal artery": {
+   "key": "Marginal artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.833,
+   "view": [
+    0.091,
+    -0.142,
+    0.986
+   ],
+   "ru": "Краевая артерия ободочной кишки",
+   "la": "A. marginalis coli",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Marginal artery"
+  },
+  "Right colic artery": {
+   "key": "Right colic artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.617,
+   "view": [
+    -0.288,
+    -0.239,
+    0.927
+   ],
+   "ru": "Правая ободочная артерия",
+   "la": "A. colica dextra",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Right colic artery"
+  },
+  "Proper hepatic artery": {
+   "key": "Proper hepatic artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.9,
+   "view": [
+    -0.527,
+    -0.308,
+    0.793
+   ],
+   "ru": "Собственная печёночная артерия",
+   "la": "A. hepatica propria",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Proper hepatic artery"
+  },
+  "Coeliac trunk": {
+   "key": "Coeliac trunk",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.259,
+   "view": [
+    0.319,
+    -0.648,
+    0.692
+   ],
+   "ru": "Чревный ствол",
+   "la": "Truncus coeliacus",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Coeliac trunk"
+  },
+  "Left gastric artery": {
+   "key": "Left gastric artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.9,
+   "view": [
+    0.12,
+    -0.281,
+    0.952
+   ],
+   "ru": "Левая желудочная артерия",
+   "la": "A. gastrica sinistra",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Left gastric artery"
+  },
+  "Common hepatic artery": {
+   "key": "Common hepatic artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.778,
+   "view": [
+    -0.23,
+    -0.367,
+    0.901
+   ],
+   "ru": "Общая печёночная артерия",
+   "la": "A. hepatica communis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Common hepatic artery"
+  },
+  "Gastroduodenal artery": {
+   "key": "Gastroduodenal artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.883,
+   "view": [
+    0.144,
+    -0.194,
+    0.97
+   ],
+   "ru": "Желудочно-двенадцатиперстная артерия",
+   "la": "A. gastroduodenalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Gastroduodenal artery"
+  },
+  "Anterior branch of renal artery.r": {
+   "key": "Anterior branch of renal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.867,
+   "view": [
+    -0.587,
+    -0.282,
+    0.759
+   ],
+   "ru": "Передняя ветвь почечной артерии",
+   "la": "R. anterior a. renalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Anterior branch of renal artery"
+  },
+  "Anterior branch of renal artery.l": {
+   "key": "Anterior branch of renal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.9,
+   "view": [
+    0.677,
+    -0.682,
+    0.275
+   ],
+   "ru": "Передняя ветвь почечной артерии",
+   "la": "R. anterior a. renalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Anterior branch of renal artery"
+  },
+  "Posterior branch of renal artery.r": {
+   "key": "Posterior branch of renal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.933,
+   "view": [
+    -0.746,
+    -0.511,
+    0.426
+   ],
+   "ru": "Задняя ветвь почечной артерии",
+   "la": "R. posterior a. renalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Posterior branch of renal artery"
+  },
+  "Posterior branch of renal artery.l": {
+   "key": "Posterior branch of renal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.7,
+   "view": [
+    0.83,
+    -0.432,
+    0.353
+   ],
+   "ru": "Задняя ветвь почечной артерии",
+   "la": "R. posterior a. renalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Posterior branch of renal artery"
+  },
+  "Intrarenal arteries of left kidney": {
+   "key": "Intrarenal arteries of left kidney",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.883,
+   "view": [
+    0.675,
+    -0.732,
+    0.091
+   ],
+   "ru": "Внутрипочечные артерии левой почки",
+   "la": "Aa. intrarenales renis sinistri",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Intrarenal arteries of left kidney"
+  },
+  "Intrarenal arteries of right kidney": {
+   "key": "Intrarenal arteries of right kidney",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.883,
+   "view": [
+    -0.9,
+    -0.163,
+    0.404
+   ],
+   "ru": "Внутрипочечные артерии правой почки",
+   "la": "Aa. intrarenales renis dextri",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Intrarenal arteries of right kidney"
+  },
+  "Right renal artery": {
+   "key": "Right renal artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.567,
+   "view": [
+    -0.903,
+    -0.015,
+    0.429
+   ],
+   "ru": "Правая почечная артерия",
+   "la": "A. renalis dextra",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Right renal artery"
+  },
+  "Left renal artery": {
+   "key": "Left renal artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.583,
+   "view": [
+    0.678,
+    -0.672,
+    0.296
+   ],
+   "ru": "Левая почечная артерия",
+   "la": "A. renalis sinistra",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Left renal artery"
+  },
+  "Right testicular artery.r": {
+   "key": "Right testicular artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.667,
+   "view": [
+    0.258,
+    -0.626,
+    0.736
+   ],
+   "ru": "Правая яичковая артерия",
+   "la": "A. testicularis dextra",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Right testicular artery"
+  },
+  "Descending branch of left colic artery": {
+   "key": "Descending branch of left colic artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.85,
+   "view": [
+    0.632,
+    -0.099,
+    0.769
+   ],
+   "ru": "Нисходящая ветвь левой ободочной артерии",
+   "la": "R. descendens a. colicae sinistrae",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Descending branch of left colic artery"
+  },
+  "Left colic artery": {
+   "key": "Left colic artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.667,
+   "view": [
+    0.286,
+    -0.039,
+    0.957
+   ],
+   "ru": "Левая ободочная артерия",
+   "la": "A. colica sinistra",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Left colic artery"
+  },
+  "Ascending branch of left colic artery": {
+   "key": "Ascending branch of left colic artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.933,
+   "view": [
+    0.441,
+    -0.342,
+    0.83
+   ],
+   "ru": "Восходящая ветвь левой ободочной артерии",
+   "la": "R. ascendens a. colicae sinistrae",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Ascending branch of left colic artery"
+  },
+  "Inferior mesenteric artery": {
+   "key": "Inferior mesenteric artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.6,
+   "view": [
+    -0.083,
+    -0.166,
+    0.983
+   ],
+   "ru": "Нижняя брыжеечная артерия",
+   "la": "A. mesenterica inferior",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Inferior mesenteric artery"
+  },
+  "Sigmoid arteries": {
+   "key": "Sigmoid arteries",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.767,
+   "view": [
+    0.072,
+    0.062,
+    0.995
+   ],
+   "ru": "Сигмовидные артерии",
+   "la": "Aa. sigmoideae",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Sigmoid arteries"
+  },
+  "Abdominal aorta": {
+   "key": "Abdominal aorta",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.7,
+   "view": [
+    0.599,
+    -0.231,
+    0.767
+   ],
+   "ru": "Брюшная часть аорты",
+   "la": "Aorta abdominalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Abdominal aorta"
+  },
+  "Median sacral artery": {
+   "key": "Median sacral artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.617,
+   "view": [
+    0.069,
+    -0.304,
+    0.95
+   ],
+   "ru": "Срединная крестцовая артерия",
+   "la": "A. sacralis mediana",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Median sacral artery"
+  },
+  "Iliacus branch of iliolumbar artery.r": {
+   "key": "Iliacus branch of iliolumbar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.5,
+   "view": [
+    0.521,
+    0.392,
+    0.758
+   ],
+   "ru": "Подвздошная ветвь подвздошно-поясничной артерии",
+   "la": "R. iliacus a. iliolumbalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Iliacus branch of iliolumbar artery"
+  },
+  "Iliacus branch of iliolumbar artery.l": {
+   "key": "Iliacus branch of iliolumbar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.6,
+   "view": [
+    -0.364,
+    0.391,
+    0.845
+   ],
+   "ru": "Подвздошная ветвь подвздошно-поясничной артерии",
+   "la": "R. iliacus a. iliolumbalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Iliacus branch of iliolumbar artery"
+  },
+  "Superior gluteal artery.r": {
+   "key": "Superior gluteal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.65,
+   "view": [
+    -0.731,
+    -0.071,
+    -0.679
+   ],
+   "ru": "Верхняя ягодичная артерия",
+   "la": "A. glutea superior",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Superior gluteal artery"
+  },
+  "Superior gluteal artery.l": {
+   "key": "Superior gluteal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.667,
+   "view": [
+    0.583,
+    -0.12,
+    -0.804
+   ],
+   "ru": "Верхняя ягодичная артерия",
+   "la": "A. glutea superior",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Superior gluteal artery"
+  },
+  "Posterior division of internal iliac artery.r": {
+   "key": "Posterior division of internal iliac artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.35,
+   "view": [
+    0.332,
+    -0.121,
+    0.935
+   ],
+   "ru": "Задний ствол внутренней подвздошной артерии",
+   "la": "Divisio posterior a. iliacae internae",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Posterior division of internal iliac artery"
+  },
+  "Posterior division of internal iliac artery.l": {
+   "key": "Posterior division of internal iliac artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.333,
+   "view": [
+    -0.233,
+    0.176,
+    0.956
+   ],
+   "ru": "Задний ствол внутренней подвздошной артерии",
+   "la": "Divisio posterior a. iliacae internae",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Posterior division of internal iliac artery"
+  },
+  "Deep artery of penis.l": {
+   "key": "Deep artery of penis",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.933,
+   "view": [
+    0.275,
+    -0.932,
+    0.234
+   ],
+   "ru": "Глубокая артерия полового члена",
+   "la": "A. profunda penis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Deep artery of penis"
+  },
+  "Dorsal artery of penis.r": {
+   "key": "Dorsal artery of penis",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.883,
+   "view": [
+    -0.423,
+    -0.635,
+    0.646
+   ],
+   "ru": "Дорсальная артерия полового члена",
+   "la": "A. dorsalis penis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Dorsal artery of penis"
+  },
+  "Dorsal artery of penis.l": {
+   "key": "Dorsal artery of penis",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.933,
+   "view": [
+    0.518,
+    -0.498,
+    0.695
+   ],
+   "ru": "Дорсальная артерия полового члена",
+   "la": "A. dorsalis penis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Dorsal artery of penis"
+  },
+  "Inferior gluteal artery.r": {
+   "key": "Inferior gluteal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.733,
+   "view": [
+    -0.535,
+    -0.079,
+    -0.841
+   ],
+   "ru": "Нижняя ягодичная артерия",
+   "la": "A. glutea inferior",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Inferior gluteal artery"
+  },
+  "Inferior gluteal artery.l": {
+   "key": "Inferior gluteal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.683,
+   "view": [
+    0.589,
+    -0.074,
+    -0.805
+   ],
+   "ru": "Нижняя ягодичная артерия",
+   "la": "A. glutea inferior",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Inferior gluteal artery"
+  },
+  "Anterior division of internal iliac artery.r": {
+   "key": "Anterior division of internal iliac artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.45,
+   "view": [
+    0.268,
+    -0.176,
+    0.947
+   ],
+   "ru": "Передний ствол внутренней подвздошной артерии",
+   "la": "Truncus anterior a. iliacae internae",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Anterior division of internal iliac artery"
+  },
+  "Anterior division of internal iliac artery.l": {
+   "key": "Anterior division of internal iliac artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.45,
+   "view": [
+    -0.32,
+    -0.189,
+    0.928
+   ],
+   "ru": "Передний ствол внутренней подвздошной артерии",
+   "la": "Truncus anterior a. iliacae internae",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Anterior division of internal iliac artery"
+  },
+  "Internal iliac artery.r": {
+   "key": "Internal iliac artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.574,
+   "view": [
+    0.165,
+    -0.103,
+    0.981
+   ],
+   "ru": "Внутренняя подвздошная артерия",
+   "la": "A. iliaca interna",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Internal iliac artery"
+  },
+  "Internal iliac artery.l": {
+   "key": "Internal iliac artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.5,
+   "view": [
+    -0.231,
+    -0.061,
+    0.971
+   ],
+   "ru": "Внутренняя подвздошная артерия",
+   "la": "A. iliaca interna",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Internal iliac artery"
+  },
+  "Inferior epigastric artery.r": {
+   "key": "Inferior epigastric artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.95,
+   "view": [
+    -0.023,
+    -0.071,
+    0.997
+   ],
+   "ru": "Нижняя надчревная артерия",
+   "la": "A. epigastrica inferior",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Inferior epigastric artery"
+  },
+  "Inferior epigastric artery.l": {
+   "key": "Inferior epigastric artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.983,
+   "view": [
+    0.183,
+    -0.068,
+    0.981
+   ],
+   "ru": "Нижняя надчревная артерия",
+   "la": "A. epigastrica inferior",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Inferior epigastric artery"
+  },
+  "External iliac artery.r": {
+   "key": "External iliac artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.817,
+   "view": [
+    -0.188,
+    -0.099,
+    0.977
+   ],
+   "ru": "Наружная подвздошная артерия",
+   "la": "A. iliaca externa",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "External iliac artery"
+  },
+  "External iliac artery.l": {
+   "key": "External iliac artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.833,
+   "view": [
+    0.165,
+    0.007,
+    0.986
+   ],
+   "ru": "Наружная подвздошная артерия",
+   "la": "A. iliaca externa",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "External iliac artery"
+  },
+  "Common iliac artery.r": {
+   "key": "Common iliac artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.704,
+   "view": [
+    -0.139,
+    -0.107,
+    0.984
+   ],
+   "ru": "Общая подвздошная артерия",
+   "la": "A. iliaca communis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Common iliac artery"
+  },
+  "Common iliac artery.l": {
+   "key": "Common iliac artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.806,
+   "view": [
+    0.214,
+    0.046,
+    0.976
+   ],
+   "ru": "Общая подвздошная артерия",
+   "la": "A. iliaca communis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Common iliac artery"
+  },
+  "Ascending aorta": {
+   "key": "Ascending aorta",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.222,
+   "view": [
+    -0.02,
+    0.696,
+    0.718
+   ],
+   "ru": "Восходящая часть аорты",
+   "la": "Aorta ascendens",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Ascending aorta"
+  },
+  "Ascending pharyngeal artery.r": {
+   "key": "Ascending pharyngeal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.467,
+   "view": [
+    -0.147,
+    -0.986,
+    0.085
+   ],
+   "ru": "Восходящая глоточная артерия",
+   "la": "A. pharyngea ascendens",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Ascending pharyngeal artery"
+  },
+  "Ascending pharyngeal artery.l": {
+   "key": "Ascending pharyngeal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.467,
+   "view": [
+    0.585,
+    -0.764,
+    0.273
+   ],
+   "ru": "Восходящая глоточная артерия",
+   "la": "A. pharyngea ascendens",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Ascending pharyngeal artery"
+  },
+  "Superior labial artery.r": {
+   "key": "Superior labial artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.6,
+   "view": [
+    -0.529,
+    0.138,
+    0.837
+   ],
+   "ru": "Верхняя губная артерия",
+   "la": "A. labialis superior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Superior labial artery"
+  },
+  "Superior labial artery.l": {
+   "key": "Superior labial artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.6,
+   "view": [
+    0.459,
+    0.196,
+    0.867
+   ],
+   "ru": "Верхняя губная артерия",
+   "la": "A. labialis superior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Superior labial artery"
+  },
+  "Facial artery.r": {
+   "key": "Facial artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.55,
+   "view": [
+    -0.881,
+    -0.179,
+    0.437
+   ],
+   "ru": "Лицевая артерия",
+   "la": "A. facialis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Facial artery"
+  },
+  "Angular artery.r": {
+   "key": "Angular artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.483,
+   "view": [
+    -0.253,
+    0.115,
+    0.961
+   ],
+   "ru": "Угловая артерия",
+   "la": "A. angularis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Angular artery"
+  },
+  "Inferior labial artery.r": {
+   "key": "Inferior labial artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.467,
+   "view": [
+    -0.642,
+    -0.211,
+    0.737
+   ],
+   "ru": "Нижняя губная артерия",
+   "la": "A. labialis inferior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Inferior labial artery"
+  },
+  "Submental artery.r": {
+   "key": "Submental artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.583,
+   "view": [
+    -0.521,
+    -0.686,
+    0.508
+   ],
+   "ru": "Подподбородочная артерия",
+   "la": "A. submentalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Submental artery"
+  },
+  "Facial artery.l": {
+   "key": "Facial artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.667,
+   "view": [
+    0.98,
+    -0.051,
+    0.194
+   ],
+   "ru": "Лицевая артерия",
+   "la": "A. facialis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Facial artery"
+  },
+  "Angular artery.l": {
+   "key": "Angular artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.433,
+   "view": [
+    0.251,
+    0.094,
+    0.963
+   ],
+   "ru": "Угловая артерия",
+   "la": "A. angularis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Angular artery"
+  },
+  "Inferior labial artery.l": {
+   "key": "Inferior labial artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.517,
+   "view": [
+    0.548,
+    -0.142,
+    0.825
+   ],
+   "ru": "Нижняя губная артерия",
+   "la": "A. labialis inferior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Inferior labial artery"
+  },
+  "Submental artery.l": {
+   "key": "Submental artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.45,
+   "view": [
+    0.639,
+    -0.536,
+    0.552
+   ],
+   "ru": "Подподбородочная артерия",
+   "la": "A. submentalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Submental artery"
+  },
+  "Occipital artery.r": {
+   "key": "Occipital artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.867,
+   "view": [
+    -0.796,
+    0.13,
+    -0.591
+   ],
+   "ru": "Затылочная артерия",
+   "la": "A. occipitalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Occipital artery"
+  },
+  "Occipital artery.l": {
+   "key": "Occipital artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    0.716,
+    0.131,
+    -0.685
+   ],
+   "ru": "Затылочная артерия",
+   "la": "A. occipitalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Occipital artery"
+  },
+  "Superficial temporal artery.r": {
+   "key": "Superficial temporal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.517,
+   "view": [
+    -0.989,
+    0.133,
+    -0.067
+   ],
+   "ru": "Поверхностная височная артерия",
+   "la": "A. temporalis superficialis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Superficial temporal artery"
+  },
+  "Frontal branch of superficial temporal artery.r": {
+   "key": "Frontal branch of superficial temporal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.567,
+   "view": [
+    -0.617,
+    0.003,
+    0.787
+   ],
+   "ru": "Лобная ветвь поверхностной височной артерии",
+   "la": "R. frontalis a. temporalis superficialis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Frontal branch of superficial temporal artery"
+  },
+  "Superficial temporal artery.l": {
+   "key": "Superficial temporal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.6,
+   "view": [
+    0.993,
+    0.118,
+    -0.008
+   ],
+   "ru": "Поверхностная височная артерия",
+   "la": "A. temporalis superficialis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Superficial temporal artery"
+  },
+  "Transverse facial artery.l": {
+   "key": "Transverse facial artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.383,
+   "view": [
+    0.857,
+    -0.321,
+    0.402
+   ],
+   "ru": "Поперечная артерия лица",
+   "la": "A. transversa faciei",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Transverse facial artery"
+  },
+  "Frontal branch of superficial temporal artery.l": {
+   "key": "Frontal branch of superficial temporal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.617,
+   "view": [
+    0.643,
+    0.247,
+    0.725
+   ],
+   "ru": "Лобная ветвь поверхностной височной артерии",
+   "la": "R. frontalis a. temporalis superficialis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Frontal branch of superficial temporal artery"
+  },
+  "Mental branch of inferior alveolar artery.l": {
+   "key": "Mental branch of inferior alveolar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.45,
+   "view": [
+    0.314,
+    -0.31,
+    0.897
+   ],
+   "ru": "Подбородочная ветвь нижней альвеолярной артерии",
+   "la": "R. mentalis a. alveolaris inferioris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Mental branch of inferior alveolar artery"
+  },
+  "Inferior alveolar artery.r": {
+   "key": "Inferior alveolar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.133,
+   "view": [
+    -0.601,
+    -0.163,
+    0.783
+   ],
+   "ru": "Нижняя альвеолярная артерия",
+   "la": "A. alveolaris inferior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Inferior alveolar artery"
+  },
+  "Mylohyoid branch of inferior alveolar artery.r": {
+   "key": "Mylohyoid branch of inferior alveolar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.35,
+   "view": [
+    0.453,
+    -0.808,
+    0.376
+   ],
+   "ru": "Челюстно-подъязычная ветвь нижней альвеолярной артерии",
+   "la": "R. mylohyoideus a. alveolaris inferioris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Mylohyoid branch of inferior alveolar artery"
+  },
+  "Mental branch of inferior alveolar artery.r": {
+   "key": "Mental branch of inferior alveolar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.45,
+   "view": [
+    -0.395,
+    -0.265,
+    0.88
+   ],
+   "ru": "Подбородочная ветвь нижней альвеолярной артерии",
+   "la": "R. mentalis a. alveolaris inferioris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Mental branch of inferior alveolar artery"
+  },
+  "Inferior alveolar artery.l": {
+   "key": "Inferior alveolar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.1,
+   "view": [
+    0.299,
+    -0.432,
+    0.851
+   ],
+   "ru": "Нижняя альвеолярная артерия",
+   "la": "A. alveolaris inferior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Inferior alveolar artery"
+  },
+  "Mylohyoid branch of inferior alveolar artery.l": {
+   "key": "Mylohyoid branch of inferior alveolar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.367,
+   "view": [
+    -0.495,
+    -0.764,
+    0.413
+   ],
+   "ru": "Челюстно-подъязычная ветвь нижней альвеолярной артерии",
+   "la": "R. mylohyoideus a. alveolaris inferioris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Mylohyoid branch of inferior alveolar artery"
+  },
+  "Middle meningeal artery.r": {
+   "key": "Middle meningeal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.017,
+   "view": [
+    0.181,
+    -0.854,
+    0.488
+   ],
+   "ru": "Средняя менингеальная артерия",
+   "la": "A. meningea media",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Middle meningeal artery"
+  },
+  "Accessory branch of middle meningeal artery.r": {
+   "key": "Accessory branch of middle meningeal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.033,
+   "view": [
+    -0.317,
+    -0.726,
+    0.61
+   ],
+   "ru": "Добавочная ветвь средней менингеальной артерии",
+   "la": "R. accessorius a. meningeae mediae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Accessory branch of middle meningeal artery"
+  },
+  "Middle meningeal artery.l": {
+   "key": "Middle meningeal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.033,
+   "view": [
+    -0.581,
+    -0.715,
+    -0.39
+   ],
+   "ru": "Средняя менингеальная артерия",
+   "la": "A. meningea media",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Middle meningeal artery"
+  },
+  "Accessory branch of middle meningeal artery.l": {
+   "key": "Accessory branch of middle meningeal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.05,
+   "view": [
+    -0.615,
+    -0.786,
+    -0.067
+   ],
+   "ru": "Добавочная ветвь средней менингеальной артерии",
+   "la": "R. accessorius a. meningeae mediae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Accessory branch of middle meningeal artery"
+  },
+  "Posterior deep temporal artery.r": {
+   "key": "Posterior deep temporal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.517,
+   "view": [
+    -0.909,
+    -0.071,
+    0.41
+   ],
+   "ru": "Задняя глубокая височная артерия",
+   "la": "A. temporalis profunda posterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior deep temporal artery"
+  },
+  "Posterior deep temporal artery.l": {
+   "key": "Posterior deep temporal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.567,
+   "view": [
+    0.967,
+    -0.027,
+    0.255
+   ],
+   "ru": "Задняя глубокая височная артерия",
+   "la": "A. temporalis profunda posterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior deep temporal artery"
+  },
+  "Posterior superior alveolar artery.r": {
+   "key": "Posterior superior alveolar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.4,
+   "view": [
+    -0.996,
+    0.083,
+    0.037
+   ],
+   "ru": "Задняя верхняя альвеолярная артерия",
+   "la": "A. alveolaris superior posterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior superior alveolar artery"
+  },
+  "Posterior superior alveolar artery.l": {
+   "key": "Posterior superior alveolar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.467,
+   "view": [
+    0.974,
+    0.226,
+    -0.021
+   ],
+   "ru": "Задняя верхняя альвеолярная артерия",
+   "la": "A. alveolaris superior posterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior superior alveolar artery"
+  },
+  "Artery of pterygoid canal.r": {
+   "key": "Artery of pterygoid canal",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.05,
+   "view": [
+    -0.952,
+    0.13,
+    0.277
+   ],
+   "ru": "Артерия крыловидного канала",
+   "la": "A. canalis pterygoidei",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Artery of pterygoid canal"
+  },
+  "Artery of pterygoid canal.l": {
+   "key": "Artery of pterygoid canal",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.183,
+   "view": [
+    0.92,
+    0.238,
+    0.313
+   ],
+   "ru": "Артерия крыловидного канала",
+   "la": "A. canalis pterygoidei",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Artery of pterygoid canal"
+  },
+  "Posterior lateral nasal branches of sphenopalatine artery..r": {
+   "key": "Posterior lateral nasal branches of sphenopalatine artery.",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.183,
+   "view": [
+    -0.051,
+    -0.537,
+    0.842
+   ],
+   "ru": "Задние латеральные носовые ветви клиновидно-нёбной артерии",
+   "la": "Rr. nasales posteriores laterales a. sphenopalatinae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior lateral nasal branches of sphenopalatine artery"
+  },
+  "Posterior lateral nasal branches of sphenopalatine artery..l": {
+   "key": "Posterior lateral nasal branches of sphenopalatine artery.",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.117,
+   "view": [
+    0.186,
+    -0.328,
+    0.926
+   ],
+   "ru": "Задние латеральные носовые ветви клиновидно-нёбной артерии",
+   "la": "Rr. nasales posteriores laterales a. sphenopalatinae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior lateral nasal branches of sphenopalatine artery"
+  },
+  "Maxillary artery.r": {
+   "key": "Maxillary artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.1,
+   "view": [
+    -0.998,
+    -0.012,
+    -0.066
+   ],
+   "ru": "Верхнечелюстная артерия",
+   "la": "A. maxillaris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Maxillary artery"
+  },
+  "Anterior deep temporal artery.r": {
+   "key": "Anterior deep temporal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.483,
+   "view": [
+    -0.933,
+    0.024,
+    0.359
+   ],
+   "ru": "Передняя глубокая височная артерия",
+   "la": "A. temporalis profunda anterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior deep temporal artery"
+  },
+  "Maxillary artery.l": {
+   "key": "Maxillary artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.083,
+   "view": [
+    0.99,
+    -0.132,
+    -0.05
+   ],
+   "ru": "Верхнечелюстная артерия",
+   "la": "A. maxillaris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Maxillary artery"
+  },
+  "Anterior deep temporal artery.l": {
+   "key": "Anterior deep temporal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.433,
+   "view": [
+    0.885,
+    0.055,
+    0.463
+   ],
+   "ru": "Передняя глубокая височная артерия",
+   "la": "A. temporalis profunda anterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior deep temporal artery"
+  },
+  "External carotid artery.r": {
+   "key": "External carotid artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.683,
+   "view": [
+    -0.963,
+    -0.268,
+    -0.023
+   ],
+   "ru": "Наружная сонная артерия",
+   "la": "A. carotis externa",
+   "kind": "a",
+   "region": "a_head",
+   "en": "External carotid artery"
+  },
+  "External carotid artery.l": {
+   "key": "External carotid artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.583,
+   "view": [
+    0.947,
+    -0.318,
+    -0.04
+   ],
+   "ru": "Наружная сонная артерия",
+   "la": "A. carotis externa",
+   "kind": "a",
+   "region": "a_head",
+   "en": "External carotid artery"
+  },
+  "Central retinal artery.r": {
+   "key": "Central retinal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.367,
+   "view": [
+    -0.309,
+    0.083,
+    0.948
+   ],
+   "ru": "Центральная артерия сетчатки",
+   "la": "A. centralis retinae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Central retinal artery"
+  },
+  "Central retinal artery.l": {
+   "key": "Central retinal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.25,
+   "view": [
+    0.219,
+    -0.041,
+    0.975
+   ],
+   "ru": "Центральная артерия сетчатки",
+   "la": "A. centralis retinae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Central retinal artery"
+  },
+  "Short posterior ciliary arteries.r": {
+   "key": "Short posterior ciliary arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.167,
+   "view": [
+    -0.205,
+    0.137,
+    0.969
+   ],
+   "ru": "Короткие задние ресничные артерии",
+   "la": "Aa. ciliares posteriores breves",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Short posterior ciliary arteries"
+  },
+  "Short posterior ciliary arteries.l": {
+   "key": "Short posterior ciliary arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.067,
+   "view": [
+    0.138,
+    0.106,
+    0.985
+   ],
+   "ru": "Короткие задние ресничные артерии",
+   "la": "Aa. ciliares posteriores breves",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Short posterior ciliary arteries"
+  },
+  "Long posterior ciliary arteries.r": {
+   "key": "Long posterior ciliary arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.333,
+   "view": [
+    -0.319,
+    -0.144,
+    0.937
+   ],
+   "ru": "Длинные задние ресничные артерии",
+   "la": "Aa. ciliares posteriores longae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Long posterior ciliary arteries"
+  },
+  "Long posterior ciliary arteries.l": {
+   "key": "Long posterior ciliary arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.3,
+   "view": [
+    0.215,
+    -0.225,
+    0.95
+   ],
+   "ru": "Длинные задние ресничные артерии",
+   "la": "Aa. ciliares posteriores longae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Long posterior ciliary arteries"
+  },
+  "Anterior ethmoidal artery.r": {
+   "key": "Anterior ethmoidal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.183,
+   "view": [
+    0.021,
+    -0.758,
+    0.652
+   ],
+   "ru": "Передняя решётчатая артерия",
+   "la": "A. ethmoidalis anterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior ethmoidal artery"
+  },
+  "Anterior septal branches of anterior ethmoidal artery.l": {
+   "key": "Anterior septal branches of anterior ethmoidal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.05,
+   "view": [
+    0.065,
+    -0.652,
+    0.755
+   ],
+   "ru": "Передние перегородочные ветви передней решётчатой артерии",
+   "la": "Rr. septales anteriores a. ethmoidalis anterioris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior septal branches of anterior ethmoidal artery"
+  },
+  "Anterior ethmoidal artery.l": {
+   "key": "Anterior ethmoidal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.017,
+   "view": [
+    0.728,
+    -0.234,
+    0.644
+   ],
+   "ru": "Передняя решётчатая артерия",
+   "la": "A. ethmoidalis anterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior ethmoidal artery"
+  },
+  "Anterior septal branches of anterior ethmoidal artery.r": {
+   "key": "Anterior septal branches of anterior ethmoidal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.05,
+   "view": [
+    0.004,
+    -0.521,
+    0.854
+   ],
+   "ru": "Передние перегородочные ветви передней решётчатой артерии",
+   "la": "Rr. septales anteriores a. ethmoidalis anterioris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior septal branches of anterior ethmoidal artery"
+  },
+  "Septal branches of posterior ethmoidal artery.r": {
+   "key": "Septal branches of posterior ethmoidal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.05,
+   "view": [
+    -0.596,
+    -0.479,
+    -0.644
+   ],
+   "ru": "Перегородочные ветви задней решётчатой артерии",
+   "la": "Rr. septales a. ethmoidalis posterioris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Septal branches of posterior ethmoidal artery"
+  },
+  "Posterior ethmoidal artery.r": {
+   "key": "Posterior ethmoidal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.074,
+   "view": [
+    -0.498,
+    -0.021,
+    0.867
+   ],
+   "ru": "Задняя решётчатая артерия",
+   "la": "A. ethmoidalis posterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior ethmoidal artery"
+  },
+  "Septal branches of posterior ethmoidal artery.l": {
+   "key": "Septal branches of posterior ethmoidal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.033,
+   "view": [
+    0.556,
+    -0.562,
+    -0.612
+   ],
+   "ru": "Перегородочные ветви задней решётчатой артерии",
+   "la": "Rr. septales a. ethmoidalis posterioris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Septal branches of posterior ethmoidal artery"
+  },
+  "Posterior ethmoidal artery.l": {
+   "key": "Posterior ethmoidal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.241,
+   "view": [
+    0.337,
+    0.004,
+    0.941
+   ],
+   "ru": "Задняя решётчатая артерия",
+   "la": "A. ethmoidalis posterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior ethmoidal artery"
+  },
+  "Ophthalmic artery.r": {
+   "key": "Ophthalmic artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.183,
+   "view": [
+    -0.301,
+    -0.155,
+    0.941
+   ],
+   "ru": "Глазная артерия",
+   "la": "A. ophthalmica",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Ophthalmic artery"
+  },
+  "Lacrimal artery.r": {
+   "key": "Lacrimal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.467,
+   "view": [
+    -0.228,
+    -0.244,
+    0.942
+   ],
+   "ru": "Слёзная артерия",
+   "la": "A. lacrimalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Lacrimal artery"
+  },
+  "Supra-orbital artery.r": {
+   "key": "Supra-orbital artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.517,
+   "view": [
+    -0.228,
+    -0.097,
+    0.969
+   ],
+   "ru": "Надглазничная артерия",
+   "la": "A. supraorbitalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Supra-orbital artery"
+  },
+  "Supratrochlear artery.r": {
+   "key": "Supratrochlear artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.4,
+   "view": [
+    -0.387,
+    -0.236,
+    0.891
+   ],
+   "ru": "Надблоковая артерия",
+   "la": "A. supratrochlearis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Supratrochlear artery"
+  },
+  "Ophthalmic artery.l": {
+   "key": "Ophthalmic artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.2,
+   "view": [
+    0.388,
+    -0.084,
+    0.918
+   ],
+   "ru": "Глазная артерия",
+   "la": "A. ophthalmica",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Ophthalmic artery"
+  },
+  "Lacrimal artery.l": {
+   "key": "Lacrimal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.567,
+   "view": [
+    0.249,
+    -0.348,
+    0.904
+   ],
+   "ru": "Слёзная артерия",
+   "la": "A. lacrimalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Lacrimal artery"
+  },
+  "Supra-orbital artery.l": {
+   "key": "Supra-orbital artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.433,
+   "view": [
+    0.363,
+    -0.096,
+    0.927
+   ],
+   "ru": "Надглазничная артерия",
+   "la": "A. supraorbitalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Supra-orbital artery"
+  },
+  "Supratrochlear artery.l": {
+   "key": "Supratrochlear artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.45,
+   "view": [
+    0.395,
+    -0.165,
+    0.904
+   ],
+   "ru": "Надблоковая артерия",
+   "la": "A. supratrochlearis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Supratrochlear artery"
+  },
+  "Callosomarginal artery.r": {
+   "key": "Callosomarginal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Мозолисто-краевая артерия",
+   "la": "A. callosomarginalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Callosomarginal artery"
+  },
+  "Frontal branches of callosomarginal artery.r": {
+   "key": "Frontal branches of callosomarginal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Лобные ветви мозолисто-краевой артерии",
+   "la": "Rr. frontales a. callosomarginalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Frontal branches of callosomarginal artery"
+  },
+  "Callosomarginal artery.l": {
+   "key": "Callosomarginal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Мозолисто-краевая артерия",
+   "la": "A. callosomarginalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Callosomarginal artery"
+  },
+  "Frontal branches of callosomarginal artery.l": {
+   "key": "Frontal branches of callosomarginal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Лобные ветви мозолисто-краевой артерии",
+   "la": "Rr. frontales a. callosomarginalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Frontal branches of callosomarginal artery"
+  },
+  "Pericallosal artery.r": {
+   "key": "Pericallosal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Околомозолистая артерия",
+   "la": "A. pericallosa",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Pericallosal artery"
+  },
+  "Pericallosal artery.l": {
+   "key": "Pericallosal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Околомозолистая артерия",
+   "la": "A. pericallosa",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Pericallosal artery"
+  },
+  "Orbitofrontal branches of anterior cerebral artery.r": {
+   "key": "Orbitofrontal branches of anterior cerebral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Глазнично-лобные ветви передней мозговой артерии",
+   "la": "Rr. orbitofrontales a. cerebri anterioris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Orbitofrontal branches of anterior cerebral artery"
+  },
+  "Orbitofrontal branches of anterior cerebral artery.l": {
+   "key": "Orbitofrontal branches of anterior cerebral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Глазнично-лобные ветви передней мозговой артерии",
+   "la": "Rr. orbitofrontales a. cerebri anterioris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Orbitofrontal branches of anterior cerebral artery"
+  },
+  "Proximal lateral striate branches.r": {
+   "key": "Proximal lateral striate branches",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Проксимальные латеральные полосатые ветви средней мозговой артерии",
+   "la": "Rr. striati laterales proximales a. cerebri mediae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Proximal lateral striate branches"
+  },
+  "Distal lateral striate branches.r": {
+   "key": "Distal lateral striate branches",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Дистальные латеральные полосатые ветви",
+   "la": "Rr. striati laterales distales",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Distal lateral striate branches"
+  },
+  "Proximal lateral striate branches.l": {
+   "key": "Proximal lateral striate branches",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Проксимальные латеральные полосатые ветви средней мозговой артерии",
+   "la": "Rr. striati laterales proximales a. cerebri mediae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Proximal lateral striate branches"
+  },
+  "Distal lateral striate branches.l": {
+   "key": "Distal lateral striate branches",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Дистальные латеральные полосатые ветви",
+   "la": "Rr. striati laterales distales",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Distal lateral striate branches"
+  },
+  "Insular branches of middle cerebral artery (M2-segment).l": {
+   "key": "Insular branches of middle cerebral artery (M2-segment)",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Островковые ветви средней мозговой артерии (сегмент M2)",
+   "la": "Rr. insulares a. cerebri mediae (pars insularis, M2)",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Insular branches of middle cerebral artery (M2)"
+  },
+  "Anterior temporal branch.r": {
+   "key": "Anterior temporal branch",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.033,
+   "view": [
+    -0.953,
+    0.027,
+    0.3
+   ],
+   "ru": "Передняя височная ветвь (задней мозговой артерии)",
+   "la": "R. temporalis anterior a. cerebri posterioris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior temporal branch"
+  },
+  "Temporal branches of middle cerebral artery.r": {
+   "key": "Temporal branches of middle cerebral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Височные ветви средней мозговой артерии",
+   "la": "Rr. temporales a. cerebri mediae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Temporal branches of middle cerebral artery"
+  },
+  "Posterior temporal branch.r": {
+   "key": "Posterior temporal branch",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.033,
+   "view": [
+    -0.944,
+    -0.329,
+    -0.015
+   ],
+   "ru": "Задняя височная ветвь средней мозговой артерии",
+   "la": "R. temporalis posterior a. cerebri mediae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior temporal branch"
+  },
+  "Branch to angular gyrus.r": {
+   "key": "Branch to angular gyrus",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Артерия угловой извилины",
+   "la": "A. gyri angularis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Branch to angular gyrus"
+  },
+  "Temporo-occipital branch.r": {
+   "key": "Temporo-occipital branch",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Височно-затылочная ветвь средней мозговой артерии",
+   "la": "R. temporooccipitalis a. cerebri mediae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Temporo-occipital branch"
+  },
+  "Anterior temporal branch.l": {
+   "key": "Anterior temporal branch",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Передняя височная ветвь (задней мозговой артерии)",
+   "la": "R. temporalis anterior a. cerebri posterioris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior temporal branch"
+  },
+  "Temporal branches of middle cerebral artery.l": {
+   "key": "Temporal branches of middle cerebral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Височные ветви средней мозговой артерии",
+   "la": "Rr. temporales a. cerebri mediae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Temporal branches of middle cerebral artery"
+  },
+  "Posterior temporal branch.l": {
+   "key": "Posterior temporal branch",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.017,
+   "view": [
+    0.967,
+    -0.195,
+    -0.162
+   ],
+   "ru": "Задняя височная ветвь средней мозговой артерии",
+   "la": "R. temporalis posterior a. cerebri mediae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior temporal branch"
+  },
+  "Branch to angular gyrus.l": {
+   "key": "Branch to angular gyrus",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Артерия угловой извилины",
+   "la": "A. gyri angularis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Branch to angular gyrus"
+  },
+  "Temporo-occipital branch.l": {
+   "key": "Temporo-occipital branch",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Височно-затылочная ветвь средней мозговой артерии",
+   "la": "R. temporooccipitalis a. cerebri mediae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Temporo-occipital branch"
+  },
+  "Prefrontal artery.r": {
+   "key": "Prefrontal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Префронтальная артерия",
+   "la": "A. prefrontalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Prefrontal artery"
+  },
+  "Lateral frontobasal artery.r": {
+   "key": "Lateral frontobasal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.05,
+   "view": [
+    -0.925,
+    -0.089,
+    0.369
+   ],
+   "ru": "Латеральная лобно-базальная артерия",
+   "la": "A. frontobasalis lateralis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Lateral frontobasal artery"
+  },
+  "Posterior parietal artery.r": {
+   "key": "Posterior parietal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Задняя теменная артерия",
+   "la": "A. parietalis posterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior parietal artery"
+  },
+  "Artery of central sulcus.r": {
+   "key": "Artery of central sulcus",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Артерия центральной борозды",
+   "la": "A. sulci centralis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Artery of central sulcus"
+  },
+  "Artery of precentral sulcus.r": {
+   "key": "Artery of precentral sulcus",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Артерия предцентральной борозды",
+   "la": "A. sulci precentralis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Artery of precentral sulcus"
+  },
+  "Postcentral arterial branch.r": {
+   "key": "Postcentral arterial branch",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Артерия постцентральной борозды",
+   "la": "A. sulci postcentralis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Postcentral arterial branch"
+  },
+  "Parietal branches of middle cerebral artery.r": {
+   "key": "Parietal branches of middle cerebral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Теменные ветви средней мозговой артерии",
+   "la": "Rr. parietales a. cerebri mediae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Parietal branches of middle cerebral artery"
+  },
+  "Prefrontal artery.l": {
+   "key": "Prefrontal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Префронтальная артерия",
+   "la": "A. prefrontalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Prefrontal artery"
+  },
+  "Lateral frontobasal artery.l": {
+   "key": "Lateral frontobasal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.033,
+   "view": [
+    0.894,
+    0.157,
+    0.421
+   ],
+   "ru": "Латеральная лобно-базальная артерия",
+   "la": "A. frontobasalis lateralis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Lateral frontobasal artery"
+  },
+  "Posterior parietal artery.l": {
+   "key": "Posterior parietal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Задняя теменная артерия",
+   "la": "A. parietalis posterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior parietal artery"
+  },
+  "Artery of central sulcus.l": {
+   "key": "Artery of central sulcus",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.017,
+   "view": [
+    -0.519,
+    -0.812,
+    -0.266
+   ],
+   "ru": "Артерия центральной борозды",
+   "la": "A. sulci centralis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Artery of central sulcus"
+  },
+  "Artery of precentral sulcus.l": {
+   "key": "Artery of precentral sulcus",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Артерия предцентральной борозды",
+   "la": "A. sulci precentralis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Artery of precentral sulcus"
+  },
+  "Postcentral arterial branch.l": {
+   "key": "Postcentral arterial branch",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.067,
+   "view": [
+    -0.519,
+    -0.812,
+    -0.266
+   ],
+   "ru": "Артерия постцентральной борозды",
+   "la": "A. sulci postcentralis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Postcentral arterial branch"
+  },
+  "Parietal branches of middle cerebral artery.l": {
+   "key": "Parietal branches of middle cerebral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Теменные ветви средней мозговой артерии",
+   "la": "Rr. parietales a. cerebri mediae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Parietal branches of middle cerebral artery"
+  },
+  "Middle cerebral artery (M3-segment).r": {
+   "key": "Middle cerebral artery (M3-segment)",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Средняя мозговая артерия, конечная (корковая) часть (сегмент M3)",
+   "la": "A. cerebri media, pars terminalis (M3)",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Middle cerebral artery (M3)"
+  },
+  "Middle cerebral artery (M1-segment).r": {
+   "key": "Middle cerebral artery (M1-segment)",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Средняя мозговая артерия, клиновидная часть (сегмент M1)",
+   "la": "A. cerebri media, pars sphenoidalis (M1)",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Middle cerebral artery (M1)"
+  },
+  "Middle cerebral artery (M1-segment).l": {
+   "key": "Middle cerebral artery (M1-segment)",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Средняя мозговая артерия, клиновидная часть (сегмент M1)",
+   "la": "A. cerebri media, pars sphenoidalis (M1)",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Middle cerebral artery (M1)"
+  },
+  "Internal carotid artery.r": {
+   "key": "Internal carotid artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.417,
+   "view": [
+    -0.962,
+    -0.102,
+    -0.253
+   ],
+   "ru": "Внутренняя сонная артерия",
+   "la": "A. carotis interna",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Internal carotid artery"
+  },
+  "Internal carotid artery.l": {
+   "key": "Internal carotid artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.367,
+   "view": [
+    0.975,
+    -0.108,
+    0.194
+   ],
+   "ru": "Внутренняя сонная артерия",
+   "la": "A. carotis interna",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Internal carotid artery"
+  },
+  "Anterior communicating artery": {
+   "key": "Anterior communicating artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Передняя соединительная артерия",
+   "la": "A. communicans anterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior communicating artery"
+  },
+  "Posterior communicating artery.r": {
+   "key": "Posterior communicating artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Задняя соединительная артерия",
+   "la": "A. communicans posterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior communicating artery"
+  },
+  "Posterior communicating artery.l": {
+   "key": "Posterior communicating artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Задняя соединительная артерия",
+   "la": "A. communicans posterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior communicating artery"
+  },
+  "Anterior spinal artery.r": {
+   "key": "Anterior spinal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.517,
+   "view": [
+    0.097,
+    -0.374,
+    -0.922
+   ],
+   "ru": "Передняя спинномозговая артерия",
+   "la": "A. spinalis anterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior spinal artery"
+  },
+  "Anterior spinal artery.l": {
+   "key": "Anterior spinal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.633,
+   "view": [
+    0.037,
+    -0.45,
+    -0.892
+   ],
+   "ru": "Передняя спинномозговая артерия",
+   "la": "A. spinalis anterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior spinal artery"
+  },
+  "Anterior inferior cerebellar artery.r": {
+   "key": "Anterior inferior cerebellar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.05,
+   "view": [
+    0.522,
+    -0.799,
+    -0.298
+   ],
+   "ru": "Передняя нижняя мозжечковая артерия",
+   "la": "A. inferior anterior cerebelli",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior inferior cerebellar artery"
+  },
+  "Anterior inferior cerebellar artery.l": {
+   "key": "Anterior inferior cerebellar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.033,
+   "view": [
+    0.019,
+    -0.815,
+    -0.579
+   ],
+   "ru": "Передняя нижняя мозжечковая артерия",
+   "la": "A. inferior anterior cerebelli",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior inferior cerebellar artery"
+  },
+  "Lateral pontine branches of basilar artery.r": {
+   "key": "Lateral pontine branches of basilar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.033,
+   "view": [
+    0.46,
+    -0.885,
+    -0.078
+   ],
+   "ru": "Латеральные ветви моста базилярной артерии",
+   "la": "Rr. laterales pontis a. basilaris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Lateral pontine branches of basilar artery"
+  },
+  "Medial pontine branches of basilar artery.r": {
+   "key": "Medial pontine branches of basilar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Медиальные ветви базилярной артерии к мосту",
+   "la": "Rr. ad pontem mediales a. basilaris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Medial pontine branches of basilar artery"
+  },
+  "Lateral pontine branches of basilar artery.l": {
+   "key": "Lateral pontine branches of basilar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.017,
+   "view": [
+    -0.13,
+    -0.688,
+    -0.714
+   ],
+   "ru": "Латеральные ветви моста базилярной артерии",
+   "la": "Rr. laterales pontis a. basilaris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Lateral pontine branches of basilar artery"
+  },
+  "Medial pontine branches of basilar artery.l": {
+   "key": "Medial pontine branches of basilar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Медиальные ветви базилярной артерии к мосту",
+   "la": "Rr. ad pontem mediales a. basilaris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Medial pontine branches of basilar artery"
+  },
+  "Lateral occipital artery.r": {
+   "key": "Lateral occipital artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Латеральная затылочная артерия",
+   "la": "A. occipitalis lateralis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Lateral occipital artery"
+  },
+  "Lateral occipital artery.l": {
+   "key": "Lateral occipital artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Латеральная затылочная артерия",
+   "la": "A. occipitalis lateralis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Lateral occipital artery"
+  },
+  "Medial occipital artery.r": {
+   "key": "Medial occipital artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Медиальная затылочная артерия",
+   "la": "A. occipitalis medialis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Medial occipital artery"
+  },
+  "Medial occipital artery.l": {
+   "key": "Medial occipital artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Медиальная затылочная артерия",
+   "la": "A. occipitalis medialis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Medial occipital artery"
+  },
+  "Posterior cerebral artery.r": {
+   "key": "Posterior cerebral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.017,
+   "view": [
+    0.168,
+    -0.896,
+    -0.412
+   ],
+   "ru": "Задняя мозговая артерия",
+   "la": "A. cerebri posterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior cerebral artery"
+  },
+  "Parieto-occipital artery.r": {
+   "key": "Parieto-occipital artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Теменно-затылочная артерия",
+   "la": "A. parietooccipitalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Parieto-occipital artery"
+  },
+  "Posterior cerebral artery.l": {
+   "key": "Posterior cerebral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.017,
+   "view": [
+    -0.793,
+    -0.604,
+    0.074
+   ],
+   "ru": "Задняя мозговая артерия",
+   "la": "A. cerebri posterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior cerebral artery"
+  },
+  "Parieto-occipital artery.l": {
+   "key": "Parieto-occipital artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Теменно-затылочная артерия",
+   "la": "A. parietooccipitalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Parieto-occipital artery"
+  },
+  "Basilar artery": {
+   "key": "Basilar artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.017,
+   "view": [
+    -0.13,
+    -0.688,
+    -0.714
+   ],
+   "ru": "Базилярная артерия",
+   "la": "A. basilaris",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Basilar artery"
+  },
+  "Superior cerebellar artery.r": {
+   "key": "Superior cerebellar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.017,
+   "view": [
+    0.168,
+    -0.896,
+    -0.412
+   ],
+   "ru": "Верхняя мозжечковая артерия",
+   "la": "A. superior cerebelli",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Superior cerebellar artery"
+  },
+  "Superior cerebellar artery.l": {
+   "key": "Superior cerebellar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Верхняя мозжечковая артерия",
+   "la": "A. superior cerebelli",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Superior cerebellar artery"
+  },
+  "Vertebral artery.r": {
+   "key": "Vertebral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.45,
+   "view": [
+    -0.91,
+    -0.226,
+    -0.349
+   ],
+   "ru": "Позвоночная артерия",
+   "la": "A. vertebralis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Vertebral artery"
+  },
+  "Posterior inferior cerebellar artery.r": {
+   "key": "Posterior inferior cerebellar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.067,
+   "view": [
+    0.822,
+    -0.527,
+    -0.217
+   ],
+   "ru": "Задняя нижняя мозжечковая артерия",
+   "la": "A. inferior posterior cerebelli",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior inferior cerebellar artery"
+  },
+  "Vertebral artery.l": {
+   "key": "Vertebral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.467,
+   "view": [
+    0.776,
+    -0.334,
+    -0.535
+   ],
+   "ru": "Позвоночная артерия",
+   "la": "A. vertebralis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Vertebral artery"
+  },
+  "Posterior inferior cerebellar artery.l": {
+   "key": "Posterior inferior cerebellar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.05,
+   "view": [
+    -0.721,
+    -0.692,
+    -0.041
+   ],
+   "ru": "Задняя нижняя мозжечковая артерия",
+   "la": "A. inferior posterior cerebelli",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior inferior cerebellar artery"
+  },
+  "Internal thoracic artery.l": {
+   "key": "Internal thoracic artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.45,
+   "view": [
+    0.81,
+    0.338,
+    0.479
+   ],
+   "ru": "Внутренняя грудная артерия",
+   "la": "A. thoracica interna",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Internal thoracic artery"
+  },
+  "Musculophrenic artery.l": {
+   "key": "Musculophrenic artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    -0.294,
+    -0.391,
+    -0.872
+   ],
+   "ru": "Мышечно-диафрагмальная артерия",
+   "la": "A. musculophrenica",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Musculophrenic artery"
+  },
+  "Superior epigastric artery.l": {
+   "key": "Superior epigastric artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.883,
+   "view": [
+    0.144,
+    -0.292,
+    0.946
+   ],
+   "ru": "Верхняя надчревная артерия",
+   "la": "A. epigastrica superior",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Superior epigastric artery"
+  },
+  "Internal thoracic artery.r": {
+   "key": "Internal thoracic artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.383,
+   "view": [
+    -0.817,
+    0.326,
+    0.475
+   ],
+   "ru": "Внутренняя грудная артерия",
+   "la": "A. thoracica interna",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Internal thoracic artery"
+  },
+  "Superior epigastric artery.r": {
+   "key": "Superior epigastric artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.817,
+   "view": [
+    -0.052,
+    -0.242,
+    0.969
+   ],
+   "ru": "Верхняя надчревная артерия",
+   "la": "A. epigastrica superior",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Superior epigastric artery"
+  },
+  "Musculophrenic artery.r": {
+   "key": "Musculophrenic artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    0.623,
+    -0.716,
+    0.315
+   ],
+   "ru": "Мышечно-диафрагмальная артерия",
+   "la": "A. musculophrenica",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Musculophrenic artery"
+  },
+  "Inferior thyroid artery.r": {
+   "key": "Inferior thyroid artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.867,
+   "view": [
+    -0.809,
+    0.278,
+    0.519
+   ],
+   "ru": "Нижняя щитовидная артерия",
+   "la": "A. thyroidea inferior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Inferior thyroid artery"
+  },
+  "Inferior thyroid artery.l": {
+   "key": "Inferior thyroid artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.95,
+   "view": [
+    0.665,
+    0.212,
+    0.716
+   ],
+   "ru": "Нижняя щитовидная артерия",
+   "la": "A. thyroidea inferior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Inferior thyroid artery"
+  },
+  "Suprascapular artery.r": {
+   "key": "Suprascapular artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.65,
+   "view": [
+    -0.484,
+    0.308,
+    -0.819
+   ],
+   "ru": "Надлопаточная артерия",
+   "la": "A. suprascapularis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Suprascapular artery"
+  },
+  "Suprascapular artery.l": {
+   "key": "Suprascapular artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.6,
+   "view": [
+    0.657,
+    0.337,
+    -0.674
+   ],
+   "ru": "Надлопаточная артерия",
+   "la": "A. suprascapularis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Suprascapular artery"
+  },
+  "(Deep branch of transverse cervical artery).r": {
+   "key": "(Deep branch of transverse cervical artery)",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.9,
+   "view": [
+    -0.306,
+    0.575,
+    -0.759
+   ],
+   "ru": "Глубокая ветвь поперечной артерии шеи",
+   "la": "R. profundus a. transversae colli",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Deep branch of transverse cervical artery"
+  },
+  "Transverse cervical artery.r": {
+   "key": "Transverse cervical artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.95,
+   "view": [
+    -0.865,
+    0.45,
+    0.222
+   ],
+   "ru": "Поперечная артерия шеи",
+   "la": "A. transversa cervicis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Transverse cervical artery"
+  },
+  "(Deep branch of transverse cervical artery).l": {
+   "key": "(Deep branch of transverse cervical artery)",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.933,
+   "view": [
+    0.23,
+    0.25,
+    -0.941
+   ],
+   "ru": "Глубокая ветвь поперечной артерии шеи",
+   "la": "R. profundus a. transversae colli",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Deep branch of transverse cervical artery"
+  },
+  "Transverse cervical artery.l": {
+   "key": "Transverse cervical artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.85,
+   "view": [
+    0.788,
+    0.465,
+    0.403
+   ],
+   "ru": "Поперечная артерия шеи",
+   "la": "A. transversa cervicis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Transverse cervical artery"
+  },
+  "(Superficial branch of transverse cervical artery).l": {
+   "key": "(Superficial branch of transverse cervical artery)",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.833,
+   "view": [
+    0.316,
+    0.277,
+    -0.908
+   ],
+   "ru": "Поверхностная ветвь поперечной артерии шеи",
+   "la": "R. superficialis a. transversae colli",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Superficial branch of transverse cervical artery"
+  },
+  "Thyrocervical trunk.r": {
+   "key": "Thyrocervical trunk",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.389,
+   "view": [
+    -0.638,
+    0.511,
+    0.577
+   ],
+   "ru": "Щитошейный ствол",
+   "la": "Truncus thyrocervicalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Thyrocervical trunk"
+  },
+  "Thyrocervical trunk.l": {
+   "key": "Thyrocervical trunk",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.361,
+   "view": [
+    0.313,
+    0.413,
+    0.855
+   ],
+   "ru": "Щитошейный ствол",
+   "la": "Truncus thyrocervicalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Thyrocervical trunk"
+  },
+  "First posterior intercostal artery.l": {
+   "key": "First posterior intercostal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.667,
+   "view": [
+    0.929,
+    0.239,
+    0.283
+   ],
+   "ru": "Первая задняя межрёберная артерия",
+   "la": "A. intercostalis posterior prima",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "First posterior intercostal artery"
+  },
+  "First posterior intercostal artery.r": {
+   "key": "First posterior intercostal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.617,
+   "view": [
+    -0.692,
+    0.067,
+    0.718
+   ],
+   "ru": "Первая задняя межрёберная артерия",
+   "la": "A. intercostalis posterior prima",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "First posterior intercostal artery"
+  },
+  "Second posterior intercostal artery.l": {
+   "key": "Second posterior intercostal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.717,
+   "view": [
+    0.904,
+    -0.008,
+    0.427
+   ],
+   "ru": "Вторая задняя межрёберная артерия",
+   "la": "A. intercostalis posterior secunda",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Second posterior intercostal artery"
+  },
+  "Second posterior intercostal artery.r": {
+   "key": "Second posterior intercostal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.667,
+   "view": [
+    -0.9,
+    -0.292,
+    -0.325
+   ],
+   "ru": "Вторая задняя межрёберная артерия",
+   "la": "A. intercostalis posterior secunda",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Second posterior intercostal artery"
+  },
+  "Costocervical trunk.l": {
+   "key": "Costocervical trunk",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.361,
+   "view": [
+    0.431,
+    0.823,
+    0.37
+   ],
+   "ru": "Рёберно-шейный ствол",
+   "la": "Truncus costocervicalis",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Costocervical trunk"
+  },
+  "Costocervical trunk.r": {
+   "key": "Costocervical trunk",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.5,
+   "view": [
+    -0.592,
+    0.577,
+    0.562
+   ],
+   "ru": "Рёберно-шейный ствол",
+   "la": "Truncus costocervicalis",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Costocervical trunk"
+  },
+  "Deep cervical artery.r": {
+   "key": "Deep cervical artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    -0.529,
+    0.343,
+    -0.776
+   ],
+   "ru": "Глубокая шейная артерия",
+   "la": "A. cervicalis profunda",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Deep cervical artery"
+  },
+  "Deep cervical artery.l": {
+   "key": "Deep cervical artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    0.507,
+    0.383,
+    -0.772
+   ],
+   "ru": "Глубокая шейная артерия",
+   "la": "A. cervicalis profunda",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Deep cervical artery"
+  },
+  "Thoraco-acromial artery.l": {
+   "key": "Thoraco-acromial artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.389,
+   "view": [
+    0.452,
+    0.195,
+    0.87
+   ],
+   "ru": "Грудоакромиальная артерия",
+   "la": "A. thoracoacromialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Thoraco-acromial artery"
+  },
+  "Pectoral branches of thoraco-acromial artery.r": {
+   "key": "Pectoral branches of thoraco-acromial artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.867,
+   "view": [
+    -0.572,
+    0.21,
+    0.793
+   ],
+   "ru": "Грудные ветви грудоакромиальной артерии",
+   "la": "Rr. pectorales a. thoracoacromialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Pectoral branches of thoraco-acromial artery"
+  },
+  "Pectoral branches of thoraco-acromial artery.l": {
+   "key": "Pectoral branches of thoraco-acromial artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.9,
+   "view": [
+    0.469,
+    0.23,
+    0.853
+   ],
+   "ru": "Грудные ветви грудоакромиальной артерии",
+   "la": "Rr. pectorales a. thoracoacromialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Pectoral branches of thoraco-acromial artery"
+  },
+  "Thoraco-acromial artery.r": {
+   "key": "Thoraco-acromial artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.361,
+   "view": [
+    -0.505,
+    0.115,
+    0.856
+   ],
+   "ru": "Грудоакромиальная артерия",
+   "la": "A. thoracoacromialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Thoraco-acromial artery"
+  },
+  "Lateral thoracic artery.r": {
+   "key": "Lateral thoracic artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.6,
+   "view": [
+    -0.52,
+    0.049,
+    0.853
+   ],
+   "ru": "Латеральная грудная артерия",
+   "la": "A. thoracica lateralis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Lateral thoracic artery"
+  },
+  "Lateral thoracic artery.l": {
+   "key": "Lateral thoracic artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.65,
+   "view": [
+    0.83,
+    0.143,
+    0.54
+   ],
+   "ru": "Латеральная грудная артерия",
+   "la": "A. thoracica lateralis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Lateral thoracic artery"
+  },
+  "Thoracodorsal artery.r": {
+   "key": "Thoracodorsal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.95,
+   "view": [
+    -0.813,
+    -0.454,
+    -0.364
+   ],
+   "ru": "Грудоспинная артерия",
+   "la": "A. thoracodorsalis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Thoracodorsal artery"
+  },
+  "Deep brachial artery.r": {
+   "key": "Deep brachial artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.683,
+   "view": [
+    -0.006,
+    0.02,
+    -1.0
+   ],
+   "ru": "Глубокая артерия плеча",
+   "la": "A. profunda brachii",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Deep brachial artery"
+  },
+  "Radial collateral artery.r": {
+   "key": "Radial collateral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    -0.966,
+    0.259,
+    -0.022
+   ],
+   "ru": "Лучевая коллатеральная артерия",
+   "la": "A. collateralis radialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Radial collateral artery"
+  },
+  "Middle collateral artery.r": {
+   "key": "Middle collateral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.617,
+   "view": [
+    -0.116,
+    -0.071,
+    -0.991
+   ],
+   "ru": "Средняя коллатеральная артерия",
+   "la": "A. collateralis media",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Middle collateral artery"
+  },
+  "Deep brachial artery.l": {
+   "key": "Deep brachial artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.617,
+   "view": [
+    0.018,
+    -0.092,
+    -0.996
+   ],
+   "ru": "Глубокая артерия плеча",
+   "la": "A. profunda brachii",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Deep brachial artery"
+  },
+  "Radial collateral artery.l": {
+   "key": "Radial collateral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.733,
+   "view": [
+    0.959,
+    0.187,
+    0.213
+   ],
+   "ru": "Лучевая коллатеральная артерия",
+   "la": "A. collateralis radialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Radial collateral artery"
+  },
+  "Middle collateral artery.l": {
+   "key": "Middle collateral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.65,
+   "view": [
+    0.074,
+    -0.047,
+    -0.996
+   ],
+   "ru": "Средняя коллатеральная артерия",
+   "la": "A. collateralis media",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Middle collateral artery"
+  },
+  "Dorsal metacarpal arteries.r": {
+   "key": "Dorsal metacarpal arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.733,
+   "view": [
+    -0.28,
+    -0.084,
+    -0.956
+   ],
+   "ru": "Дорсальные пястные артерии",
+   "la": "Aa. metacarpales dorsales",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Dorsal metacarpal arteries"
+  },
+  "Dorsal digital arteries of hand.r": {
+   "key": "Dorsal digital arteries of hand",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.567,
+   "view": [
+    -0.648,
+    -0.751,
+    0.126
+   ],
+   "ru": "Дорсальные пальцевые артерии кисти",
+   "la": "Aa. digitales dorsales manus",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Dorsal digital arteries of hand"
+  },
+  "Dorsal metacarpal arteries.l": {
+   "key": "Dorsal metacarpal arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.7,
+   "view": [
+    0.334,
+    0.011,
+    -0.943
+   ],
+   "ru": "Дорсальные пястные артерии",
+   "la": "Aa. metacarpales dorsales",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Dorsal metacarpal arteries"
+  },
+  "Dorsal digital arteries of hand.l": {
+   "key": "Dorsal digital arteries of hand",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.633,
+   "view": [
+    -0.099,
+    -0.739,
+    0.667
+   ],
+   "ru": "Дорсальные пальцевые артерии кисти",
+   "la": "Aa. digitales dorsales manus",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Dorsal digital arteries of hand"
+  },
+  "Dorsal carpal anastomosis.r": {
+   "key": "Dorsal carpal anastomosis",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.556,
+   "view": [
+    -0.175,
+    0.0,
+    -0.985
+   ],
+   "ru": "Дорсальный запястный анастомоз (тыльная запястная сеть)",
+   "la": "Rete carpale dorsale",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Dorsal carpal anastomosis"
+  },
+  "Dorsal carpal anastomosis.l": {
+   "key": "Dorsal carpal anastomosis",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.574,
+   "view": [
+    0.199,
+    -0.015,
+    -0.98
+   ],
+   "ru": "Дорсальный запястный анастомоз (тыльная запястная сеть)",
+   "la": "Rete carpale dorsale",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Dorsal carpal anastomosis"
+  },
+  "Palmar metacarpal arteries.r": {
+   "key": "Palmar metacarpal arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.633,
+   "view": [
+    -0.089,
+    0.027,
+    0.996
+   ],
+   "ru": "Ладонные пястные артерии",
+   "la": "Aa. metacarpales palmares",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Palmar metacarpal arteries"
+  },
+  "Palmar metacarpal arteries.l": {
+   "key": "Palmar metacarpal arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.667,
+   "view": [
+    0.194,
+    -0.619,
+    0.761
+   ],
+   "ru": "Ладонные пястные артерии",
+   "la": "Aa. metacarpales palmares",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Palmar metacarpal arteries"
+  },
+  "Deep palmar arch.r": {
+   "key": "Deep palmar arch",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.6,
+   "view": [
+    -0.898,
+    0.267,
+    0.35
+   ],
+   "ru": "Глубокая ладонная дуга",
+   "la": "Arcus palmaris profundus",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Deep palmar arch"
+  },
+  "Deep palmar arch.l": {
+   "key": "Deep palmar arch",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.567,
+   "view": [
+    0.983,
+    0.092,
+    0.156
+   ],
+   "ru": "Глубокая ладонная дуга",
+   "la": "Arcus palmaris profundus",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Deep palmar arch"
+  },
+  "Radial artery.r": {
+   "key": "Radial artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    -0.63,
+    0.264,
+    0.73
+   ],
+   "ru": "Лучевая артерия",
+   "la": "A. radialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Radial artery"
+  },
+  "Palmar carpal branch of radial artery.r": {
+   "key": "Palmar carpal branch of radial artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.556,
+   "view": [
+    -0.249,
+    0.535,
+    0.808
+   ],
+   "ru": "Ладонная запястная ветвь лучевой артерии",
+   "la": "R. carpalis palmaris a. radialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Palmar carpal branch of radial artery"
+  },
+  "Radial artery.l": {
+   "key": "Radial artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.733,
+   "view": [
+    0.537,
+    0.241,
+    0.808
+   ],
+   "ru": "Лучевая артерия",
+   "la": "A. radialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Radial artery"
+  },
+  "Palmar carpal branch of radial artery.l": {
+   "key": "Palmar carpal branch of radial artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.593,
+   "view": [
+    0.217,
+    0.497,
+    0.84
+   ],
+   "ru": "Ладонная запястная ветвь лучевой артерии",
+   "la": "R. carpalis palmaris a. radialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Palmar carpal branch of radial artery"
+  },
+  "(Ulnar recurrent artery).r": {
+   "key": "(Ulnar recurrent artery)",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.778,
+   "view": [
+    0.939,
+    -0.336,
+    0.074
+   ],
+   "ru": "Локтевая возвратная артерия",
+   "la": "A. recurrens ulnaris",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Ulnar recurrent artery"
+  },
+  "(Ulnar recurrent artery).l": {
+   "key": "(Ulnar recurrent artery)",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.778,
+   "view": [
+    -0.783,
+    -0.619,
+    0.066
+   ],
+   "ru": "Локтевая возвратная артерия",
+   "la": "A. recurrens ulnaris",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Ulnar recurrent artery"
+  },
+  "Recurrent interosseous artery.r": {
+   "key": "Recurrent interosseous artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.833,
+   "view": [
+    -0.514,
+    -0.116,
+    -0.85
+   ],
+   "ru": "Возвратная межкостная артерия",
+   "la": "A. interossea recurrens",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Recurrent interosseous artery"
+  },
+  "Posterior interosseous artery.r": {
+   "key": "Posterior interosseous artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.967,
+   "view": [
+    -0.474,
+    0.167,
+    0.864
+   ],
+   "ru": "Задняя межкостная артерия",
+   "la": "A. interossea posterior",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Posterior interosseous artery"
+  },
+  "Recurrent interosseous artery.l": {
+   "key": "Recurrent interosseous artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.867,
+   "view": [
+    0.346,
+    -0.266,
+    -0.9
+   ],
+   "ru": "Возвратная межкостная артерия",
+   "la": "A. interossea recurrens",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Recurrent interosseous artery"
+  },
+  "Posterior interosseous artery.l": {
+   "key": "Posterior interosseous artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.933,
+   "view": [
+    0.433,
+    -0.008,
+    0.901
+   ],
+   "ru": "Задняя межкостная артерия",
+   "la": "A. interossea posterior",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Posterior interosseous artery"
+  },
+  "Common palmar digital arteries.r": {
+   "key": "Common palmar digital arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.683,
+   "view": [
+    0.018,
+    0.162,
+    0.987
+   ],
+   "ru": "Общие ладонные пальцевые артерии",
+   "la": "Aa. digitales palmares communes",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Common palmar digital arteries"
+  },
+  "Proper palmar digital arteries.r": {
+   "key": "Proper palmar digital arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    -0.121,
+    0.306,
+    0.944
+   ],
+   "ru": "Собственные ладонные пальцевые артерии",
+   "la": "Aa. digitales palmares propriae",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Proper palmar digital arteries"
+  },
+  "Common palmar digital arteries.l": {
+   "key": "Common palmar digital arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.683,
+   "view": [
+    0.194,
+    0.169,
+    0.966
+   ],
+   "ru": "Общие ладонные пальцевые артерии",
+   "la": "Aa. digitales palmares communes",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Common palmar digital arteries"
+  },
+  "Proper palmar digital arteries.l": {
+   "key": "Proper palmar digital arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.883,
+   "view": [
+    0.087,
+    0.307,
+    0.948
+   ],
+   "ru": "Собственные ладонные пальцевые артерии",
+   "la": "Aa. digitales palmares propriae",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Proper palmar digital arteries"
+  },
+  "Ulnar artery.r": {
+   "key": "Ulnar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.867,
+   "view": [
+    0.579,
+    -0.224,
+    0.784
+   ],
+   "ru": "Локтевая артерия",
+   "la": "A. ulnaris",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Ulnar artery"
+  },
+  "Superficial palmar arch.r": {
+   "key": "Superficial palmar arch",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.817,
+   "view": [
+    -0.087,
+    0.188,
+    0.978
+   ],
+   "ru": "Поверхностная ладонная дуга",
+   "la": "Arcus palmaris superficialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Superficial palmar arch"
+  },
+  "Dorsal carpal branch of ulnar artery.r": {
+   "key": "Dorsal carpal branch of ulnar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    0.308,
+    0.219,
+    -0.926
+   ],
+   "ru": "Дорсальная запястная ветвь локтевой артерии",
+   "la": "R. carpalis dorsalis a. ulnaris",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Dorsal carpal branch of ulnar artery"
+  },
+  "Ulnar artery.l": {
+   "key": "Ulnar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.917,
+   "view": [
+    0.088,
+    -0.049,
+    0.995
+   ],
+   "ru": "Локтевая артерия",
+   "la": "A. ulnaris",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Ulnar artery"
+  },
+  "Superficial palmar arch.l": {
+   "key": "Superficial palmar arch",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    0.151,
+    0.143,
+    0.978
+   ],
+   "ru": "Поверхностная ладонная дуга",
+   "la": "Arcus palmaris superficialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Superficial palmar arch"
+  },
+  "Dorsal carpal branch of ulnar artery.l": {
+   "key": "Dorsal carpal branch of ulnar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    -0.315,
+    -0.109,
+    -0.943
+   ],
+   "ru": "Дорсальная запястная ветвь локтевой артерии",
+   "la": "R. carpalis dorsalis a. ulnaris",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Dorsal carpal branch of ulnar artery"
+  },
+  "Brachial artery.r": {
+   "key": "Brachial artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.933,
+   "view": [
+    -0.903,
+    0.035,
+    0.428
+   ],
+   "ru": "Плечевая артерия",
+   "la": "A. brachialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Brachial artery"
+  },
+  "Superior ulnar collateral artery.r": {
+   "key": "Superior ulnar collateral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    0.279,
+    -0.241,
+    -0.93
+   ],
+   "ru": "Верхняя локтевая коллатеральная артерия",
+   "la": "A. collateralis ulnaris superior",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Superior ulnar collateral artery"
+  },
+  "Inferior ulnar collateral artery.r": {
+   "key": "Inferior ulnar collateral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.717,
+   "view": [
+    -0.132,
+    -0.049,
+    0.99
+   ],
+   "ru": "Нижняя локтевая коллатеральная артерия",
+   "la": "A. collateralis ulnaris inferior",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Inferior ulnar collateral artery"
+  },
+  "Brachial artery.l": {
+   "key": "Brachial artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.967,
+   "view": [
+    0.863,
+    0.015,
+    0.506
+   ],
+   "ru": "Плечевая артерия",
+   "la": "A. brachialis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Brachial artery"
+  },
+  "Superior ulnar collateral artery.l": {
+   "key": "Superior ulnar collateral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.817,
+   "view": [
+    -0.19,
+    -0.73,
+    -0.656
+   ],
+   "ru": "Верхняя локтевая коллатеральная артерия",
+   "la": "A. collateralis ulnaris superior",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Superior ulnar collateral artery"
+  },
+  "Inferior ulnar collateral artery.l": {
+   "key": "Inferior ulnar collateral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    0.014,
+    -0.127,
+    0.992
+   ],
+   "ru": "Нижняя локтевая коллатеральная артерия",
+   "la": "A. collateralis ulnaris inferior",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Inferior ulnar collateral artery"
+  },
+  "Axillary artery.l": {
+   "key": "Axillary artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.733,
+   "view": [
+    0.688,
+    0.576,
+    0.441
+   ],
+   "ru": "Подмышечная артерия",
+   "la": "A. axillaris",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Axillary artery"
+  },
+  "Anterior circumflex humeral artery.r": {
+   "key": "Anterior circumflex humeral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    -0.674,
+    0.294,
+    0.678
+   ],
+   "ru": "Передняя артерия, огибающая плечевую кость",
+   "la": "A. circumflexa humeri anterior",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Anterior circumflex humeral artery"
+  },
+  "Posterior circumflex humeral artery.r": {
+   "key": "Posterior circumflex humeral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.283,
+   "view": [
+    -0.634,
+    -0.691,
+    0.347
+   ],
+   "ru": "Задняя артерия, огибающая плечевую кость",
+   "la": "A. circumflexa posterior humeri",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Posterior circumflex humeral artery"
+  },
+  "Axillary artery.r": {
+   "key": "Axillary artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.65,
+   "view": [
+    -0.655,
+    0.607,
+    0.45
+   ],
+   "ru": "Подмышечная артерия",
+   "la": "A. axillaris",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Axillary artery"
+  },
+  "Anterior circumflex humeral artery.l": {
+   "key": "Anterior circumflex humeral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.767,
+   "view": [
+    0.611,
+    0.422,
+    0.67
+   ],
+   "ru": "Передняя артерия, огибающая плечевую кость",
+   "la": "A. circumflexa humeri anterior",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Anterior circumflex humeral artery"
+  },
+  "Posterior circumflex humeral artery.l": {
+   "key": "Posterior circumflex humeral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.233,
+   "view": [
+    0.323,
+    0.316,
+    0.892
+   ],
+   "ru": "Задняя артерия, огибающая плечевую кость",
+   "la": "A. circumflexa posterior humeri",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Posterior circumflex humeral artery"
+  },
+  "Medial circumflex femoral artery.r": {
+   "key": "Medial circumflex femoral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.85,
+   "view": [
+    -0.593,
+    0.195,
+    -0.781
+   ],
+   "ru": "Медиальная артерия, огибающая бедренную кость",
+   "la": "A. circumflexa femoris medialis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Medial circumflex femoral artery"
+  },
+  "Medial circumflex femoral artery.l": {
+   "key": "Medial circumflex femoral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.933,
+   "view": [
+    0.531,
+    -0.083,
+    -0.843
+   ],
+   "ru": "Медиальная артерия, огибающая бедренную кость",
+   "la": "A. circumflexa femoris medialis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Medial circumflex femoral artery"
+  },
+  "Lateral circumflex femoral artery.r": {
+   "key": "Lateral circumflex femoral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.683,
+   "view": [
+    -0.851,
+    -0.162,
+    0.499
+   ],
+   "ru": "Латеральная артерия, огибающая бедренную кость",
+   "la": "A. circumflexa femoris lateralis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Lateral circumflex femoral artery"
+  },
+  "Descending branch of lateral circumflex femoral artery": {
+   "key": "Descending branch of lateral circumflex femoral artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.95,
+   "view": [
+    -0.906,
+    -0.102,
+    0.411
+   ],
+   "ru": "Нисходящая ветвь латеральной артерии, огибающей бедренную кость",
+   "la": "R. descendens a. circumflexae femoris lateralis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Descending branch of lateral circumflex femoral artery"
+  },
+  "Lateral circumflex femoral artery.l": {
+   "key": "Lateral circumflex femoral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.667,
+   "view": [
+    0.864,
+    -0.09,
+    0.496
+   ],
+   "ru": "Латеральная артерия, огибающая бедренную кость",
+   "la": "A. circumflexa femoris lateralis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Lateral circumflex femoral artery"
+  },
+  "Descending branch of lateral circumflex femoral artery.l": {
+   "key": "Descending branch of lateral circumflex femoral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.967,
+   "view": [
+    0.982,
+    -0.067,
+    0.179
+   ],
+   "ru": "Нисходящая ветвь латеральной артерии, огибающей бедренную кость",
+   "la": "R. descendens a. circumflexae femoris lateralis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Descending branch of lateral circumflex femoral artery"
+  },
+  "Perforating femoral arteries.r": {
+   "key": "Perforating femoral arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.65,
+   "view": [
+    -0.56,
+    -0.433,
+    0.707
+   ],
+   "ru": "Прободающие артерии бедра",
+   "la": "Aa. perforantes",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Perforating femoral arteries"
+  },
+  "Deep femoral artery.r": {
+   "key": "Deep femoral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.917,
+   "view": [
+    0.441,
+    -0.548,
+    -0.711
+   ],
+   "ru": "Глубокая артерия бедра",
+   "la": "A. profunda femoris",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Deep femoral artery"
+  },
+  "Deep femoral artery.l": {
+   "key": "Deep femoral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    -0.014,
+    -0.464,
+    -0.886
+   ],
+   "ru": "Глубокая артерия бедра",
+   "la": "A. profunda femoris",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Deep femoral artery"
+  },
+  "Dorsal digital arteries of foot.r": {
+   "key": "Dorsal digital arteries of foot",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.667,
+   "view": [
+    -0.105,
+    0.54,
+    0.835
+   ],
+   "ru": "Дорсальные пальцевые артерии стопы",
+   "la": "Aa. digitales dorsales pedis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Dorsal digital arteries of foot"
+  },
+  "Dorsal digital arteries of foot.l": {
+   "key": "Dorsal digital arteries of foot",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.683,
+   "view": [
+    0.716,
+    0.074,
+    0.694
+   ],
+   "ru": "Дорсальные пальцевые артерии стопы",
+   "la": "Aa. digitales dorsales pedis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Dorsal digital arteries of foot"
+  },
+  "Arcuate artery.r": {
+   "key": "Arcuate artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.55,
+   "view": [
+    -0.695,
+    0.712,
+    0.105
+   ],
+   "ru": "Дугообразная артерия",
+   "la": "A. arcuata",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Arcuate artery"
+  },
+  "Arcuate artery.l": {
+   "key": "Arcuate artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.45,
+   "view": [
+    0.66,
+    0.701,
+    0.272
+   ],
+   "ru": "Дугообразная артерия",
+   "la": "A. arcuata",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Arcuate artery"
+  },
+  "Dorsalis pedis artery.r": {
+   "key": "Dorsalis pedis artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    -0.317,
+    0.736,
+    0.599
+   ],
+   "ru": "Дорсальная артерия стопы",
+   "la": "A. dorsalis pedis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Dorsalis pedis artery"
+  },
+  "Deep plantar artery.r": {
+   "key": "Deep plantar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.5,
+   "view": [
+    0.111,
+    -0.912,
+    0.395
+   ],
+   "ru": "Глубокая подошвенная артерия",
+   "la": "A. plantaris profunda",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Deep plantar artery"
+  },
+  "Lateral tarsal artery.r": {
+   "key": "Lateral tarsal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.65,
+   "view": [
+    -0.917,
+    0.34,
+    0.21
+   ],
+   "ru": "Латеральная предплюсневая артерия",
+   "la": "A. tarsalis lateralis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Lateral tarsal artery"
+  },
+  "Dorsalis pedis artery.l": {
+   "key": "Dorsalis pedis artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.733,
+   "view": [
+    0.002,
+    0.689,
+    0.725
+   ],
+   "ru": "Дорсальная артерия стопы",
+   "la": "A. dorsalis pedis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Dorsalis pedis artery"
+  },
+  "Deep plantar artery.l": {
+   "key": "Deep plantar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.5,
+   "view": [
+    -0.039,
+    -0.988,
+    0.15
+   ],
+   "ru": "Глубокая подошвенная артерия",
+   "la": "A. plantaris profunda",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Deep plantar artery"
+  },
+  "Lateral tarsal artery.l": {
+   "key": "Lateral tarsal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.6,
+   "view": [
+    0.96,
+    0.278,
+    -0.03
+   ],
+   "ru": "Латеральная предплюсневая артерия",
+   "la": "A. tarsalis lateralis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Lateral tarsal artery"
+  },
+  "Anterior tibial artery.r": {
+   "key": "Anterior tibial artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    -0.664,
+    -0.019,
+    0.748
+   ],
+   "ru": "Передняя большеберцовая артерия",
+   "la": "A. tibialis anterior",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Anterior tibial artery"
+  },
+  "Anterior tibial artery.l": {
+   "key": "Anterior tibial artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.85,
+   "view": [
+    0.67,
+    -0.141,
+    0.729
+   ],
+   "ru": "Передняя большеберцовая артерия",
+   "la": "A. tibialis anterior",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Anterior tibial artery"
+  },
+  "Calcaneal branches of fibular artery.r": {
+   "key": "Calcaneal branches of fibular artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Пяточные ветви малоберцовой артерии",
+   "la": "Rr. calcanei a. fibularis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Calcaneal branches of fibular artery"
+  },
+  "Calcaneal branches of fibular artery.l": {
+   "key": "Calcaneal branches of fibular artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Пяточные ветви малоберцовой артерии",
+   "la": "Rr. calcanei a. fibularis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Calcaneal branches of fibular artery"
+  },
+  "Fibular artery.r": {
+   "key": "Fibular artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.9,
+   "view": [
+    -0.591,
+    -0.088,
+    -0.802
+   ],
+   "ru": "Малоберцовая артерия",
+   "la": "A. fibularis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Fibular artery"
+  },
+  "Fibular artery.l": {
+   "key": "Fibular artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.883,
+   "view": [
+    0.819,
+    -0.183,
+    -0.544
+   ],
+   "ru": "Малоберцовая артерия",
+   "la": "A. fibularis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Fibular artery"
+  },
+  "Superficial branch of medial plantar artery.r": {
+   "key": "Superficial branch of medial plantar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.9,
+   "view": [
+    0.836,
+    -0.518,
+    -0.183
+   ],
+   "ru": "Поверхностная ветвь медиальной подошвенной артерии",
+   "la": "R. superficialis a. plantaris medialis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Superficial branch of medial plantar artery"
+  },
+  "Medial plantar artery.r": {
+   "key": "Medial plantar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.883,
+   "view": [
+    0.78,
+    -0.613,
+    -0.122
+   ],
+   "ru": "Медиальная подошвенная артерия",
+   "la": "A. plantaris medialis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Medial plantar artery"
+  },
+  "Superficial branch of medial plantar artery.l": {
+   "key": "Superficial branch of medial plantar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.85,
+   "view": [
+    -0.696,
+    -0.7,
+    -0.163
+   ],
+   "ru": "Поверхностная ветвь медиальной подошвенной артерии",
+   "la": "R. superficialis a. plantaris medialis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Superficial branch of medial plantar artery"
+  },
+  "Medial plantar artery.l": {
+   "key": "Medial plantar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.85,
+   "view": [
+    -0.784,
+    -0.621,
+    -0.014
+   ],
+   "ru": "Медиальная подошвенная артерия",
+   "la": "A. plantaris medialis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Medial plantar artery"
+  },
+  "Common plantar digital arteries.r": {
+   "key": "Common plantar digital arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    0.247,
+    -0.959,
+    -0.137
+   ],
+   "ru": "Общие подошвенные пальцевые артерии",
+   "la": "Aa. digitales plantares communes",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Common plantar digital arteries"
+  },
+  "Proper plantar digital arteries.r": {
+   "key": "Proper plantar digital arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.6,
+   "view": [
+    0.17,
+    -0.963,
+    0.207
+   ],
+   "ru": "Собственные подошвенные пальцевые артерии",
+   "la": "Aa. digitales plantares propriae",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Proper plantar digital arteries"
+  },
+  "Common plantar digital arteries.l": {
+   "key": "Common plantar digital arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.667,
+   "view": [
+    -0.42,
+    -0.894,
+    -0.154
+   ],
+   "ru": "Общие подошвенные пальцевые артерии",
+   "la": "Aa. digitales plantares communes",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Common plantar digital arteries"
+  },
+  "Proper plantar digital arteries.l": {
+   "key": "Proper plantar digital arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.7,
+   "view": [
+    -0.055,
+    -0.821,
+    0.569
+   ],
+   "ru": "Собственные подошвенные пальцевые артерии",
+   "la": "Aa. digitales plantares propriae",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Proper plantar digital arteries"
+  },
+  "Plantar metatarsal arteries.r": {
+   "key": "Plantar metatarsal arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.767,
+   "view": [
+    0.282,
+    -0.957,
+    -0.059
+   ],
+   "ru": "Подошвенные плюсневые артерии",
+   "la": "Aa. metatarsales plantares",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Plantar metatarsal arteries"
+  },
+  "Perforating branches of plantar metatarsal arteries.r": {
+   "key": "Perforating branches of plantar metatarsal arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.483,
+   "view": [
+    0.502,
+    -0.171,
+    0.848
+   ],
+   "ru": "Прободающие ветви подошвенных плюсневых артерий",
+   "la": "Rr. perforantes aa. metatarsalium plantarium",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Perforating branches of plantar metatarsal arteries"
+  },
+  "Plantar metatarsal arteries.l": {
+   "key": "Plantar metatarsal arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    -0.536,
+    -0.842,
+    -0.057
+   ],
+   "ru": "Подошвенные плюсневые артерии",
+   "la": "Aa. metatarsales plantares",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Plantar metatarsal arteries"
+  },
+  "Perforating branches of plantar metatarsal arteries.l": {
+   "key": "Perforating branches of plantar metatarsal arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.617,
+   "view": [
+    -0.728,
+    -0.437,
+    0.529
+   ],
+   "ru": "Прободающие ветви подошвенных плюсневых артерий",
+   "la": "Rr. perforantes aa. metatarsalium plantarium",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Perforating branches of plantar metatarsal arteries"
+  },
+  "Plantar arch.r": {
+   "key": "Plantar arch",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    0.281,
+    -0.933,
+    -0.225
+   ],
+   "ru": "Подошвенная дуга",
+   "la": "Arcus plantaris profundus",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Plantar arch"
+  },
+  "Plantar arch.l": {
+   "key": "Plantar arch",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    -0.45,
+    -0.859,
+    -0.243
+   ],
+   "ru": "Подошвенная дуга",
+   "la": "Arcus plantaris profundus",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Plantar arch"
+  },
+  "Lateral plantar artery.r": {
+   "key": "Lateral plantar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.917,
+   "view": [
+    0.054,
+    -0.983,
+    -0.174
+   ],
+   "ru": "Латеральная подошвенная артерия",
+   "la": "A. plantaris lateralis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Lateral plantar artery"
+  },
+  "Lateral plantar artery.l": {
+   "key": "Lateral plantar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.917,
+   "view": [
+    -0.075,
+    -0.957,
+    -0.281
+   ],
+   "ru": "Латеральная подошвенная артерия",
+   "la": "A. plantaris lateralis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Lateral plantar artery"
+  },
+  "Posterior tibial artery.r": {
+   "key": "Posterior tibial artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    0.645,
+    -0.147,
+    -0.75
+   ],
+   "ru": "Задняя большеберцовая артерия",
+   "la": "A. tibialis posterior",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Posterior tibial artery"
+  },
+  "Calcaneal branches of posterior tibial artery.r": {
+   "key": "Calcaneal branches of posterior tibial artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.833,
+   "view": [
+    0.963,
+    -0.037,
+    -0.266
+   ],
+   "ru": "Пяточные ветви задней большеберцовой артерии",
+   "la": "Rr. calcanei a. tibialis posterioris",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Calcaneal branches of posterior tibial artery"
+  },
+  "Posterior tibial artery.l": {
+   "key": "Posterior tibial artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.85,
+   "view": [
+    -0.423,
+    -0.328,
+    -0.845
+   ],
+   "ru": "Задняя большеберцовая артерия",
+   "la": "A. tibialis posterior",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Posterior tibial artery"
+  },
+  "Calcaneal branches of posterior tibial artery.l": {
+   "key": "Calcaneal branches of posterior tibial artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.883,
+   "view": [
+    -0.979,
+    0.017,
+    -0.204
+   ],
+   "ru": "Пяточные ветви задней большеберцовой артерии",
+   "la": "Rr. calcanei a. tibialis posterioris",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Calcaneal branches of posterior tibial artery"
+  },
+  "Popliteal artery.r": {
+   "key": "Popliteal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    0.566,
+    -0.276,
+    -0.777
+   ],
+   "ru": "Подколенная артерия",
+   "la": "A. poplitea",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Popliteal artery"
+  },
+  "Superior medial genicular artery.r": {
+   "key": "Superior medial genicular artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    0.749,
+    -0.085,
+    0.657
+   ],
+   "ru": "Верхняя медиальная коленная артерия",
+   "la": "A. superior medialis genus",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Superior medial genicular artery"
+  },
+  "Inferior medial genicular artery.r": {
+   "key": "Inferior medial genicular artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.817,
+   "view": [
+    0.975,
+    -0.173,
+    0.143
+   ],
+   "ru": "Нижняя медиальная коленная артерия",
+   "la": "A. inferior medialis genus",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Inferior medial genicular artery"
+  },
+  "Inferior lateral genicular artery.r": {
+   "key": "Inferior lateral genicular artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.817,
+   "view": [
+    -0.986,
+    -0.153,
+    -0.072
+   ],
+   "ru": "Нижняя латеральная коленная артерия",
+   "la": "A. inferior lateralis genus",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Inferior lateral genicular artery"
+  },
+  "Middle genicular artery.r": {
+   "key": "Middle genicular artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    -0.3,
+    0.204,
+    -0.932
+   ],
+   "ru": "Средняя коленная артерия",
+   "la": "A. media genus",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Middle genicular artery"
+  },
+  "Superior lateral genicular artery.r": {
+   "key": "Superior lateral genicular artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.833,
+   "view": [
+    -0.974,
+    0.181,
+    -0.136
+   ],
+   "ru": "Верхняя латеральная коленная артерия",
+   "la": "A. superior lateralis genus",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Superior lateral genicular artery"
+  },
+  "Patellar anastomosis.r": {
+   "key": "Patellar anastomosis",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.967,
+   "view": [
+    -0.346,
+    0.015,
+    0.938
+   ],
+   "ru": "Сеть надколенника",
+   "la": "Rete patellare",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Patellar anastomosis"
+  },
+  "Popliteal artery.l": {
+   "key": "Popliteal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.85,
+   "view": [
+    -0.531,
+    -0.145,
+    -0.835
+   ],
+   "ru": "Подколенная артерия",
+   "la": "A. poplitea",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Popliteal artery"
+  },
+  "Superior medial genicular artery.l": {
+   "key": "Superior medial genicular artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.767,
+   "view": [
+    -0.456,
+    0.052,
+    0.888
+   ],
+   "ru": "Верхняя медиальная коленная артерия",
+   "la": "A. superior medialis genus",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Superior medial genicular artery"
+  },
+  "Inferior medial genicular artery.l": {
+   "key": "Inferior medial genicular artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.75,
+   "view": [
+    -0.847,
+    -0.042,
+    0.53
+   ],
+   "ru": "Нижняя медиальная коленная артерия",
+   "la": "A. inferior medialis genus",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Inferior medial genicular artery"
+  },
+  "Inferior lateral genicular artery.l": {
+   "key": "Inferior lateral genicular artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    0.973,
+    -0.207,
+    -0.107
+   ],
+   "ru": "Нижняя латеральная коленная артерия",
+   "la": "A. inferior lateralis genus",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Inferior lateral genicular artery"
+  },
+  "Middle genicular artery.l": {
+   "key": "Middle genicular artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.767,
+   "view": [
+    0.144,
+    0.332,
+    -0.932
+   ],
+   "ru": "Средняя коленная артерия",
+   "la": "A. media genus",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Middle genicular artery"
+  },
+  "Superior lateral genicular artery.l": {
+   "key": "Superior lateral genicular artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.867,
+   "view": [
+    0.917,
+    0.14,
+    -0.374
+   ],
+   "ru": "Верхняя латеральная коленная артерия",
+   "la": "A. superior lateralis genus",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Superior lateral genicular artery"
+  },
+  "Patellar anastomosis.l": {
+   "key": "Patellar anastomosis",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.95,
+   "view": [
+    0.571,
+    -0.026,
+    0.82
+   ],
+   "ru": "Сеть надколенника",
+   "la": "Rete patellare",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Patellar anastomosis"
+  },
+  "Femoral artery.r": {
+   "key": "Femoral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.717,
+   "view": [
+    -0.435,
+    -0.247,
+    0.866
+   ],
+   "ru": "Бедренная артерия",
+   "la": "A. femoralis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Femoral artery"
+  },
+  "Superficial epigastric artery.r": {
+   "key": "Superficial epigastric artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.917,
+   "view": [
+    -0.409,
+    -0.032,
+    0.912
+   ],
+   "ru": "Поверхностная надчревная артерия",
+   "la": "A. epigastrica superficialis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Superficial epigastric artery"
+  },
+  "Femoral artery.l": {
+   "key": "Femoral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    0.087,
+    -0.38,
+    0.921
+   ],
+   "ru": "Бедренная артерия",
+   "la": "A. femoralis",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Femoral artery"
+  },
+  "Superficial epigastric artery.l": {
+   "key": "Superficial epigastric artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.9,
+   "view": [
+    0.315,
+    -0.028,
+    0.949
+   ],
+   "ru": "Поверхностная надчревная артерия",
+   "la": "A. epigastrica superficialis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Superficial epigastric artery"
+  },
+  "Perforating femoral arteries.l": {
+   "key": "Perforating femoral arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.617,
+   "view": [
+    0.553,
+    -0.089,
+    0.829
+   ],
+   "ru": "Прободающие артерии бедра",
+   "la": "Aa. perforantes",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Perforating femoral arteries"
+  },
+  "Dorsal metatarsal arteries.r": {
+   "key": "Dorsal metatarsal arteries",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.533,
+   "view": [
+    -0.616,
+    0.705,
+    0.352
+   ],
+   "ru": "Дорсальные плюсневые артерии",
+   "la": "Aa. metatarsales dorsales",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Dorsal metatarsal arteries"
+  },
+  "Internal pudendal artery.r": {
+   "key": "Internal pudendal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.833,
+   "view": [
+    0.638,
+    -0.379,
+    -0.67
+   ],
+   "ru": "Внутренняя половая артерия",
+   "la": "A. pudenda interna",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Internal pudendal artery"
+  },
+  "Internal pudendal artery.l": {
+   "key": "Internal pudendal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    -0.79,
+    -0.384,
+    -0.478
+   ],
+   "ru": "Внутренняя половая артерия",
+   "la": "A. pudenda interna",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Internal pudendal artery"
+  },
+  "Dorsal metatarsal arteries.l": {
+   "key": "Dorsal metatarsal arteries",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.5,
+   "view": [
+    0.737,
+    0.562,
+    0.376
+   ],
+   "ru": "Дорсальные плюсневые артерии",
+   "la": "Aa. metatarsales dorsales",
+   "kind": "a",
+   "region": "a_lower",
+   "en": "Dorsal metatarsal arteries"
+  },
+  "Deep artery of penis.r": {
+   "key": "Deep artery of penis",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.9,
+   "view": [
+    -0.423,
+    -0.833,
+    0.357
+   ],
+   "ru": "Глубокая артерия полового члена",
+   "la": "A. profunda penis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Deep artery of penis"
+  },
+  "Common interosseous artery.l": {
+   "key": "Common interosseous artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.472,
+   "view": [
+    0.334,
+    -0.002,
+    0.942
+   ],
+   "ru": "Общая межкостная артерия",
+   "la": "A. interossea communis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Common interosseous artery"
+  },
+  "Common interosseous artery.r": {
+   "key": "Common interosseous artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.472,
+   "view": [
+    -0.343,
+    0.022,
+    0.939
+   ],
+   "ru": "Общая межкостная артерия",
+   "la": "A. interossea communis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Common interosseous artery"
+  },
+  "Left testicular artery": {
+   "key": "Left testicular artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    -0.493,
+    -0.505,
+    0.709
+   ],
+   "ru": "Левая яичковая артерия",
+   "la": "A. testicularis sinistra",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Left testicular artery"
+  },
+  "Supreme intercostal artery.r": {
+   "key": "Supreme intercostal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.685,
+   "view": [
+    -0.424,
+    0.438,
+    -0.793
+   ],
+   "ru": "Наивысшая межрёберная артерия",
+   "la": "A. intercostalis suprema",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Supreme intercostal artery"
+  },
+  "Supreme intercostal artery.l": {
+   "key": "Supreme intercostal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.556,
+   "view": [
+    0.535,
+    0.624,
+    -0.569
+   ],
+   "ru": "Наивысшая межрёберная артерия",
+   "la": "A. intercostalis suprema",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Supreme intercostal artery"
+  },
+  "Subscapular artery.r": {
+   "key": "Subscapular artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.333,
+   "view": [
+    -0.214,
+    -0.789,
+    0.576
+   ],
+   "ru": "Подлопаточная артерия",
+   "la": "A. subscapularis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Subscapular artery"
+  },
+  "Subscapular artery.l": {
+   "key": "Subscapular artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.361,
+   "view": [
+    0.101,
+    -0.986,
+    -0.134
+   ],
+   "ru": "Подлопаточная артерия",
+   "la": "A. subscapularis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Subscapular artery"
+  },
+  "Thoracodorsal artery.l": {
+   "key": "Thoracodorsal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.983,
+   "view": [
+    0.819,
+    -0.48,
+    -0.314
+   ],
+   "ru": "Грудоспинная артерия",
+   "la": "A. thoracodorsalis",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Thoracodorsal artery"
+  },
+  "Circumflex scapular artery.l": {
+   "key": "Circumflex scapular artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.633,
+   "view": [
+    0.594,
+    -0.426,
+    -0.683
+   ],
+   "ru": "Артерия, огибающая лопатку",
+   "la": "A. circumflexa scapulae",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Circumflex scapular artery"
+  },
+  "Circumflex scapular artery.r": {
+   "key": "Circumflex scapular artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.567,
+   "view": [
+    -0.586,
+    -0.429,
+    -0.687
+   ],
+   "ru": "Артерия, огибающая лопатку",
+   "la": "A. circumflexa scapulae",
+   "kind": "a",
+   "region": "a_upper",
+   "en": "Circumflex scapular artery"
+  },
+  "Iliolumbar artery.r": {
+   "key": "Iliolumbar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.426,
+   "view": [
+    -0.647,
+    0.463,
+    0.605
+   ],
+   "ru": "Подвздошно-поясничная артерия",
+   "la": "A. iliolumbalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Iliolumbar artery"
+  },
+  "Iliolumbar artery.l": {
+   "key": "Iliolumbar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.407,
+   "view": [
+    0.374,
+    0.658,
+    0.654
+   ],
+   "ru": "Подвздошно-поясничная артерия",
+   "la": "A. iliolumbalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Iliolumbar artery"
+  },
+  "Spinal branch of iliolumbar artery.r": {
+   "key": "Spinal branch of iliolumbar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.5,
+   "view": [
+    0.292,
+    0.662,
+    -0.691
+   ],
+   "ru": "Спинномозговая ветвь подвздошно-поясничной артерии",
+   "la": "R. spinalis a. iliolumbalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Spinal branch of iliolumbar artery"
+  },
+  "Lumbar branch of iliolumbar artery.r": {
+   "key": "Lumbar branch of iliolumbar artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.833,
+   "view": [
+    -0.272,
+    0.031,
+    0.962
+   ],
+   "ru": "Поясничная ветвь подвздошно-поясничной артерии",
+   "la": "R. lumbalis a. iliolumbalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Lumbar branch of iliolumbar artery"
+  },
+  "Spinal branch of iliolumbar artery.l": {
+   "key": "Spinal branch of iliolumbar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.528,
+   "view": [
+    -0.019,
+    0.862,
+    -0.507
+   ],
+   "ru": "Спинномозговая ветвь подвздошно-поясничной артерии",
+   "la": "R. spinalis a. iliolumbalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Spinal branch of iliolumbar artery"
+  },
+  "Lumbar branch of iliolumbar artery.l": {
+   "key": "Lumbar branch of iliolumbar artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.917,
+   "view": [
+    0.202,
+    0.326,
+    0.924
+   ],
+   "ru": "Поясничная ветвь подвздошно-поясничной артерии",
+   "la": "R. lumbalis a. iliolumbalis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Lumbar branch of iliolumbar artery"
+  },
+  "Inferior pancreaticoduodenal artery": {
+   "key": "Inferior pancreaticoduodenal artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.704,
+   "view": [
+    0.133,
+    0.198,
+    0.971
+   ],
+   "ru": "Нижняя панкреатодуоденальная артерия",
+   "la": "A. pancreaticoduodenalis inferior",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Inferior pancreaticoduodenal artery"
+  },
+  "Superficial external pudendal artery.r": {
+   "key": "Superficial external pudendal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    -0.324,
+    -0.31,
+    0.894
+   ],
+   "ru": "Поверхностная наружная половая артерия",
+   "la": "A. pudenda externa superficialis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Superficial external pudendal artery"
+  },
+  "Deep external pudendal artery.r": {
+   "key": "Deep external pudendal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.8,
+   "view": [
+    -0.129,
+    -0.31,
+    0.942
+   ],
+   "ru": "Глубокая наружная половая артерия",
+   "la": "A. pudenda externa profunda",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Deep external pudendal artery"
+  },
+  "Superficial external pudendal artery.l": {
+   "key": "Superficial external pudendal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    0.325,
+    -0.439,
+    0.838
+   ],
+   "ru": "Поверхностная наружная половая артерия",
+   "la": "A. pudenda externa superficialis",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Superficial external pudendal artery"
+  },
+  "Deep external pudendal artery.l": {
+   "key": "Deep external pudendal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    0.158,
+    -0.464,
+    0.872
+   ],
+   "ru": "Глубокая наружная половая артерия",
+   "la": "A. pudenda externa profunda",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Deep external pudendal artery"
+  },
+  "Anterior cerebral artery.r": {
+   "key": "Anterior cerebral artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Передняя мозговая артерия",
+   "la": "A. cerebri anterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior cerebral artery"
+  },
+  "Right pulmonary artery": {
+   "key": "Right pulmonary artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.278,
+   "view": [
+    -0.868,
+    0.399,
+    -0.295
+   ],
+   "ru": "Правая лёгочная артерия",
+   "la": "A. pulmonalis dextra",
+   "kind": "a",
+   "region": "a_thorax",
+   "en": "Right pulmonary artery"
+  },
+  "Anterior cerebral artery.l": {
+   "key": "Anterior cerebral artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Передняя мозговая артерия",
+   "la": "A. cerebri anterior",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Anterior cerebral artery"
+  },
+  "Buccal artery.r": {
+   "key": "Buccal artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.5,
+   "view": [
+    -0.943,
+    -0.172,
+    0.284
+   ],
+   "ru": "Щёчная артерия",
+   "la": "A. buccalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Buccal artery"
+  },
+  "Buccal artery.l": {
+   "key": "Buccal artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.383,
+   "view": [
+    0.959,
+    -0.25,
+    0.137
+   ],
+   "ru": "Щёчная артерия",
+   "la": "A. buccalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Buccal artery"
+  },
+  "Descending palatine artery.r": {
+   "key": "Descending palatine artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.117,
+   "view": [
+    -0.719,
+    -0.688,
+    0.099
+   ],
+   "ru": "Нисходящая нёбная артерия",
+   "la": "A. palatina descendens",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Descending palatine artery"
+  },
+  "Posterior septal branches of sphenopalatine artery.r": {
+   "key": "Posterior septal branches of sphenopalatine artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.183,
+   "view": [
+    -0.381,
+    -0.348,
+    0.856
+   ],
+   "ru": "Задние перегородочные ветви клиновидно-нёбной артерии",
+   "la": "Rr. septales posteriores a. sphenopalatinae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior septal branches of sphenopalatine artery"
+  },
+  "Infra-orbital artery.r": {
+   "key": "Infra-orbital artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.1,
+   "view": [
+    -0.344,
+    0.233,
+    0.909
+   ],
+   "ru": "Подглазничная артерия",
+   "la": "A. infraorbitalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Infra-orbital artery"
+  },
+  "Infra-orbital artery.l": {
+   "key": "Infra-orbital artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.083,
+   "view": [
+    0.581,
+    0.495,
+    0.645
+   ],
+   "ru": "Подглазничная артерия",
+   "la": "A. infraorbitalis",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Infra-orbital artery"
+  },
+  "Posterior septal branches of sphenopalatine artery.l": {
+   "key": "Posterior septal branches of sphenopalatine artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.183,
+   "view": [
+    0.357,
+    -0.249,
+    0.9
+   ],
+   "ru": "Задние перегородочные ветви клиновидно-нёбной артерии",
+   "la": "Rr. septales posteriores a. sphenopalatinae",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Posterior septal branches of sphenopalatine artery"
+  },
+  "Greater palatine artery.l": {
+   "key": "Greater palatine artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.233,
+   "view": [
+    -0.527,
+    -0.776,
+    -0.346
+   ],
+   "ru": "Большая нёбная артерия",
+   "la": "A. palatina major",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Greater palatine artery"
+  },
+  "Greater palatine artery.r": {
+   "key": "Greater palatine artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.133,
+   "view": [
+    0.498,
+    -0.526,
+    -0.69
+   ],
+   "ru": "Большая нёбная артерия",
+   "la": "A. palatina major",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Greater palatine artery"
+  },
+  "Middle colic artery": {
+   "key": "Middle colic artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.717,
+   "view": [
+    -0.235,
+    -0.424,
+    0.875
+   ],
+   "ru": "Средняя ободочная артерия",
+   "la": "A. colica media",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Middle colic artery"
+  },
+  "Superior anorectal artery": {
+   "key": "Superior anorectal artery",
+   "side": null,
+   "layer": "arteries",
+   "exposure": 0.95,
+   "view": [
+    0.31,
+    -0.647,
+    0.697
+   ],
+   "ru": "Верхняя прямокишечная артерия",
+   "la": "A. rectalis superior",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Superior anorectal artery"
+  },
+  "Obturator artery.r": {
+   "key": "Obturator artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.833,
+   "view": [
+    0.817,
+    -0.576,
+    -0.011
+   ],
+   "ru": "Запирательная артерия",
+   "la": "A. obturatoria",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Obturator artery"
+  },
+  "Obturator artery.l": {
+   "key": "Obturator artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.783,
+   "view": [
+    -0.662,
+    -0.726,
+    -0.183
+   ],
+   "ru": "Запирательная артерия",
+   "la": "A. obturatoria",
+   "kind": "a",
+   "region": "a_abdomen",
+   "en": "Obturator artery"
+  },
+  "Transverse facial artery.r": {
+   "key": "Transverse facial artery",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.417,
+   "view": [
+    -0.775,
+    -0.09,
+    0.625
+   ],
+   "ru": "Поперечная артерия лица",
+   "la": "A. transversa faciei",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Transverse facial artery"
+  },
+  "Descending palatine artery.l": {
+   "key": "Descending palatine artery",
+   "side": "l",
+   "layer": "arteries",
+   "exposure": 0.1,
+   "view": [
+    0.993,
+    0.117,
+    0.022
+   ],
+   "ru": "Нисходящая нёбная артерия",
+   "la": "A. palatina descendens",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Descending palatine artery"
+  },
+  "(Superficial branch of transverse cervical artery).r": {
+   "key": "(Superficial branch of transverse cervical artery)",
+   "side": "r",
+   "layer": "arteries",
+   "exposure": 0.833,
+   "view": [
+    -0.269,
+    0.248,
+    -0.931
+   ],
+   "ru": "Поверхностная ветвь поперечной артерии шеи",
+   "la": "R. superficialis a. transversae colli",
+   "kind": "a",
+   "region": "a_head",
+   "en": "Superficial branch of transverse cervical artery"
+  }
+ }
+}

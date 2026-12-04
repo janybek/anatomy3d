@@ -57,6 +57,9 @@ button:disabled { cursor: default; opacity: .45; }
 .layer-name::before { content: ""; flex: none; width: 10px; height: 10px; border-radius: 3px; background: #E9DFC9; box-shadow: inset 0 0 0 1px rgba(0,0,0,.18); }
 .layer-row[data-layer="muscles"] .layer-name::before { background: #B0544A; }
 .layer-row[data-layer="repro"] .layer-name::before { background: #C98577; }
+.layer-row[data-layer="arteries"] .layer-name::before { background: #C8372D; }
+.layer-row[data-layer="veins"] .layer-name::before { background: #3E68B0; }
+.layer-row[data-layer="nerves"] .layer-name::before { background: #E6C34A; }
 .layer-name.plain::before { display: none; }
 .seg { display: inline-flex; flex: none; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
 .seg button { border: 0; background: #fff; padding: 5px 9px; font-size: 12.5px; color: var(--ink-soft); }

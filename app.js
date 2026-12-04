@@ -10,12 +10,12 @@ const $ = (id) => document.getElementById(id);
 const STR = {
   ru: {
     title: 'Тренажёр для студентов — анатомия 3D',
-    brand: 'Тренажёр для студентов', brandSub: 'анатомия 3D: кости, мышцы, латынь',
+    brand: 'Тренажёр для студентов', brandSub: 'анатомия 3D: кости, мышцы, сосуды, нервы, латынь',
     tabAtlas: 'Атлас', tabQuiz: 'Тренажёр латыни', about: 'Об источниках',
     sheetAtlas: 'Слои и список', sheetQuiz: 'Настройки тренажёра',
     layersH: 'Модель и слои', model: 'Модель', male: 'Мужская', female: 'Женская',
     sexNote: 'Скелет и мышцы — мужские. Женские органы и молочные железы взяты из другого атласа и подогнаны по размеру: их положение схематично.',
-    L_bones: 'Кости', L_muscles: 'Мышцы', L_repro: 'Половые органы',
+    L_bones: 'Кости', L_muscles: 'Мышцы', L_repro: 'Половые органы', L_arteries: 'Сердце и артерии', L_veins: 'Вены', L_nerves: 'Нервы',
     off: 'Нет', ghost: 'Прозрачные', on: 'Да',
     searchLabel: 'Поиск по названию', searchPh: 'Поиск: «бедренная» или «deltoideus»',
     orderLabel: 'Порядок названий в списке', firstLa: 'Сначала латынь', firstLoc: 'Сначала русский',
@@ -32,13 +32,13 @@ const STR = {
     clear: 'Снять выбор (Esc)', focus: 'Приблизить', isolate: 'Только это', isolateBack: 'Вернуть остальные', hide: 'Скрыть',
     hint: 'Подсказка', skip: 'Не знаю', next: 'Дальше', close: 'Закрыть',
     hintLine: 'Вращение — перетащить или ← → · масштаб — колесо или + − · двойной щелчок — приблизить · Esc — снять выбор · Ctrl+Z — отменить',
-    layerAcc: { bones: 'кости', muscles: 'мышцы', repro: 'половые органы' },
+    layerAcc: { bones: 'кости', muscles: 'мышцы', repro: 'половые органы', arteries: 'сердце и артерии', veins: 'вены', nerves: 'нервы' },
     loadingLayer: 'Загружаю {x}…', loadFail: 'Не удалось загрузить {x}',
     side: 'Сторона: {x}', r: 'правая', l: 'левая', pairedBone: 'Парная кость', paired: 'Парная', unpaired: 'Непарная',
     showRegion: 'Показывать отдел «{x}»', listRegion: 'Список отдела «{x}»', hideItem: 'Скрыть «{x}»', showItem: 'Показать «{x}»',
     pickRegion: 'Отметьте хотя бы один отдел.', noQ: 'В выбранных отделах нет вопросов для этого режима.',
-    noun: { bone: 'кость', muscle: 'мышца', structure: 'структура' },
-    nameQ: 'Как называется выделенная {x}? Выберите латинское название.',
+    noun: { bone: 'кость', muscle: 'мышца', structure: 'структура', artery: 'артерия', vein: 'вена', nerve: 'нерв' },
+    nameQ: 'Как называется {adj} {x}? Выберите латинское название.',
     findQ: 'Найдите на модели и нажмите:', correct: 'Верно:', rightIs: 'Правильно:', answer: 'Ответ:',
     wrongPick: 'Это <i>{la}</i> — {loc}. Правильный ответ подсвечен зелёным.',
     hintText: 'Подсказка: по-русски — «{x}».', done: 'Все вопросы пройдены.',
@@ -48,12 +48,12 @@ const STR = {
   },
   en: {
     title: 'Student Trainer — 3D anatomy',
-    brand: 'Student Trainer', brandSub: '3D anatomy: bones, muscles, Latin',
+    brand: 'Student Trainer', brandSub: '3D anatomy: bones, muscles, vessels, nerves, Latin',
     tabAtlas: 'Atlas', tabQuiz: 'Latin trainer', about: 'Sources',
     sheetAtlas: 'Layers and list', sheetQuiz: 'Trainer settings',
     layersH: 'Model and layers', model: 'Model', male: 'Male', female: 'Female',
     sexNote: 'The skeleton and muscles are male. Female organs and breasts come from another atlas and were fitted by size: their position is schematic.',
-    L_bones: 'Bones', L_muscles: 'Muscles', L_repro: 'Genital organs',
+    L_bones: 'Bones', L_muscles: 'Muscles', L_repro: 'Genital organs', L_arteries: 'Heart and arteries', L_veins: 'Veins', L_nerves: 'Nerves',
     off: 'Off', ghost: 'See-through', on: 'On',
     searchLabel: 'Search by name', searchPh: 'Search: “femur” or “deltoideus”',
     orderLabel: 'Name order in the list', firstLa: 'Latin first', firstLoc: 'English first',
@@ -70,12 +70,12 @@ const STR = {
     clear: 'Clear selection (Esc)', focus: 'Zoom to it', isolate: 'Only this', isolateBack: 'Show the rest', hide: 'Hide',
     hint: 'Hint', skip: 'I don’t know', next: 'Next', close: 'Close',
     hintLine: 'Rotate — drag or ← → · zoom — wheel or + − · double-click — zoom to part · Esc — clear selection · Ctrl+Z — undo',
-    layerAcc: { bones: 'bones', muscles: 'muscles', repro: 'genital organs' },
+    layerAcc: { bones: 'bones', muscles: 'muscles', repro: 'genital organs', arteries: 'heart and arteries', veins: 'veins', nerves: 'nerves' },
     loadingLayer: 'Loading {x}…', loadFail: 'Could not load {x}',
     side: 'Side: {x}', r: 'right', l: 'left', pairedBone: 'Paired bone', paired: 'Paired', unpaired: 'Unpaired',
     showRegion: 'Show region “{x}”', listRegion: 'List of region “{x}”', hideItem: 'Hide “{x}”', showItem: 'Show “{x}”',
     pickRegion: 'Tick at least one region.', noQ: 'The chosen regions have no questions for this mode.',
-    noun: { bone: 'bone', muscle: 'muscle', structure: 'structure' },
+    noun: { bone: 'bone', muscle: 'muscle', structure: 'structure', artery: 'artery', vein: 'vein', nerve: 'nerve' },
     nameQ: 'What is the highlighted {x}? Choose the Latin name.',
     findQ: 'Find it on the model and tap:', correct: 'Correct:', rightIs: 'The answer:', answer: 'Answer:',
     wrongPick: 'That is <i>{la}</i> — {loc}. The right answer is shown in green.',
@@ -107,6 +107,12 @@ const COLOR = {
   nipple: new THREE.Color(0xA8614F),
   peritoneum: new THREE.Color(0xC4B2CC),
   ligament: new THREE.Color(0xD3AFA4),
+  // Сосуды и нервы — привычные атласные цвета
+  heart: new THREE.Color(0xA9473C),
+  artery: new THREE.Color(0xC8372D),
+  vein: new THREE.Color(0x3E68B0),
+  nerve: new THREE.Color(0xE6C34A),
+  markNerve: new THREE.Color(0x14A38F),  // выбор нерва: жёлтое на жёлтом не видно
   hover: new THREE.Color(0x2F6F8F),
   mark: new THREE.Color(0xB8392B),       // выбор кости
   markMuscle: new THREE.Color(0xF2C14E), // выбор мышцы: красный на красной мышце не виден
@@ -117,6 +123,9 @@ const LAYERS = {
   bones: { json: 'data/skeleton.json', glb: 'models/skeleton.glb' },
   muscles: { json: 'data/muscles.json', glb: 'models/muscles.glb' },
   repro: { json: 'data/repro.json', glb: 'models/repro.glb' },
+  arteries: { json: 'data/arteries.json', glb: 'models/arteries.glb' },
+  veins: { json: 'data/veins.json', glb: 'models/veins.glb' },
+  nerves: { json: 'data/nerves.json', glb: 'models/nerves.glb' },
 };
 // Внутренние кости: на модели их не нажать, в режиме «Найди» не спрашиваем.
 const HIDDEN_INSIDE = new Set(['Malleus', 'Incus', 'Stapes', 'Sinus of frontal bone', 'Sinus of sphenoid bone']);
@@ -138,7 +147,7 @@ const state = {
   info: new Map(),          // ключ названия -> описание части (есть ещё до загрузки 3D)
   meshes: [],
   byKey: new Map(),
-  layer: { bones: 'on', muscles: 'off', repro: 'off' },   // on | ghost | off
+  layer: { bones: 'on', muscles: 'off', repro: 'off', arteries: 'off', veins: 'off', nerves: 'off' },   // on | ghost | off
   sex: 'm',                 // m | f — какие половые органы показывать
   loading: {},              // слой -> Promise загрузки 3D
   mode: 'atlas',
@@ -310,7 +319,7 @@ function ensureLayer(layer) {
       if (!id) return;
       const part = parts[id];
       const base = baseColor(part);
-      o.material = new THREE.MeshStandardMaterial({ color: base.clone(), roughness: layer === 'muscles' ? 0.6 : 0.72, metalness: 0,
+      o.material = new THREE.MeshStandardMaterial({ color: base.clone(), roughness: layer === 'bones' ? 0.72 : 0.6, metalness: 0,
         side: isSheet(part) ? THREE.DoubleSide : THREE.FrontSide });
       o.userData = { id, part, base };
       state.meshes.push(o);
@@ -335,15 +344,21 @@ const isSheet = (part) => part.kind === 'p';
 function baseColor(part) {
   if (part.layer === 'muscles') return part.kind === 't' ? COLOR.tendon : COLOR.muscle;
   if (part.layer === 'repro') return COLOR[REPRO_COLOR[part.kind] ?? 'organ'];
+  if (part.layer === 'arteries') return part.kind === 'h' ? COLOR.heart : COLOR.artery;
+  if (part.layer === 'veins') return COLOR.vein;
+  if (part.layer === 'nerves') return COLOR.nerve;
   if (part.region === 'teeth') return COLOR.teeth;
   if (part.region === 'cartilage' || /cartilage/i.test(part.key)) return COLOR.cartilage;
   return COLOR.bone;
 }
-const hlColor = (part) => (part.layer === 'bones' ? COLOR.mark : COLOR.markMuscle);
+const hlColor = (part) => (part.layer === 'bones' ? COLOR.mark : part.layer === 'nerves' ? COLOR.markNerve : COLOR.markMuscle);
 const partOf = (k) => state.info.get(k);
 const sexOk = (p) => !p.sex || p.sex === state.sex;
 function noun(part) {
   if (part.layer === 'bones') return STR[lang].noun.bone;
+  if (part.layer === 'nerves') return STR[lang].noun.nerve;
+  if (part.layer === 'veins') return STR[lang].noun.vein;
+  if (part.layer === 'arteries') return part.kind === 'h' ? STR[lang].noun.structure : STR[lang].noun.artery;
   return part.layer === 'muscles' && part.kind !== 't' ? STR[lang].noun.muscle : STR[lang].noun.structure;
 }
 
@@ -398,7 +413,7 @@ function paint() {
       if (sel) { lerpHl = true; emissive = 0.18; emColor = hl; }
       else if (m === state.hovered) { emissive = 0.35; }
     }
-    if (lerpHl) mat.color.lerpColors(base, hl, part.layer === 'muscles' ? 0.85 : 0.6);
+    if (lerpHl) mat.color.lerpColors(base, hl, part.layer === 'bones' ? 0.6 : 0.85);
     else mat.color.copy(color);
     mat.emissive.copy(emColor).multiplyScalar(emissive);
     if (mat.transparent !== opacity < 1) { mat.transparent = opacity < 1; mat.needsUpdate = true; }
@@ -851,7 +866,8 @@ function updateScore() {
 function questionText() {
   const q = state.quiz;
   if (!q?.current) return;
-  $('quizQ').textContent = q.mode === 'name' ? t('nameQ', { x: noun(partOf(q.current)) }) : t('findQ');
+  const x = noun(partOf(q.current));
+  $('quizQ').textContent = q.mode === 'name' ? t('nameQ', { x, adj: x === 'нерв' ? 'выделенный' : 'выделенная' }) : t('findQ');
 }
 function nextQuestion() {
   const q = state.quiz;
