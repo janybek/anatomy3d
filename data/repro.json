@@ -1,0 +1,891 @@
+{
+ "regions": [
+  {
+   "key": "g_male",
+   "ru": "Мужские половые органы",
+   "la": "Organa genitalia masculina",
+   "layer": "repro",
+   "sex": "m"
+  },
+  {
+   "key": "g_female",
+   "ru": "Женские половые органы",
+   "la": "Organa genitalia feminina",
+   "layer": "repro",
+   "sex": "f"
+  },
+  {
+   "key": "mamma",
+   "ru": "Молочная железа",
+   "la": "Mamma",
+   "layer": "repro",
+   "sex": "f"
+  }
+ ],
+ "order": [
+  "Testis",
+  "Epididymis",
+  "Ductus deferens",
+  "Seminal gland",
+  "Ejaculatory duct",
+  "Prostate",
+  "Corpus cavernosum of penis",
+  "Corpus spongiosum of penis",
+  "Glans penis",
+  "Ovary",
+  "Mesovarium",
+  "Ligament of ovary",
+  "Suspensory ligament of ovary",
+  "Infundibulum of uterine tube",
+  "Fimbriae of uterine tube",
+  "Ampulla of uterine tube",
+  "Isthmus of uterine tube",
+  "Uterus",
+  "Cervix of uterus",
+  "Vagina",
+  "Broad ligament of uterus",
+  "Round ligament of uterus",
+  "Cardinal ligament",
+  "Uterosacral ligament",
+  "Adipose body of breast",
+  "Lobes of mammary gland",
+  "Lactiferous ducts",
+  "Lactiferous sinuses",
+  "Areola",
+  "Nipple"
+ ],
+ "parts": {
+  "Testis.r": {
+   "key": "Testis",
+   "side": "r",
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.911,
+   "view": [
+    -0.179,
+    -0.983,
+    0.032
+   ],
+   "ru": "Яичко",
+   "la": "Testis",
+   "kind": "o"
+  },
+  "Testis.l": {
+   "key": "Testis",
+   "side": "l",
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.878,
+   "view": [
+    0.076,
+    -0.934,
+    0.349
+   ],
+   "ru": "Яичко",
+   "la": "Testis",
+   "kind": "o"
+  },
+  "Epididymis.r": {
+   "key": "Epididymis",
+   "side": "r",
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.533,
+   "view": [
+    -0.726,
+    0.541,
+    0.425
+   ],
+   "ru": "Придаток яичка",
+   "la": "Epididymis",
+   "kind": "o"
+  },
+  "Epididymis.l": {
+   "key": "Epididymis",
+   "side": "l",
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.556,
+   "view": [
+    0.564,
+    0.469,
+    0.68
+   ],
+   "ru": "Придаток яичка",
+   "la": "Epididymis",
+   "kind": "o"
+  },
+  "Ductus deferens.l": {
+   "key": "Ductus deferens",
+   "side": "l",
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.7,
+   "view": [
+    0.278,
+    -0.366,
+    0.888
+   ],
+   "ru": "Семявыносящий проток",
+   "la": "Ductus deferens",
+   "kind": "d"
+  },
+  "Ductus deferens.r": {
+   "key": "Ductus deferens",
+   "side": "r",
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.789,
+   "view": [
+    -0.343,
+    0.041,
+    0.939
+   ],
+   "ru": "Семявыносящий проток",
+   "la": "Ductus deferens",
+   "kind": "d"
+  },
+  "Seminal gland.r": {
+   "key": "Seminal gland",
+   "side": "r",
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.878,
+   "view": [
+    -0.114,
+    -0.22,
+    -0.969
+   ],
+   "ru": "Семенной пузырёк",
+   "la": "Vesicula seminalis",
+   "kind": "o"
+  },
+  "Seminal gland.l": {
+   "key": "Seminal gland",
+   "side": "l",
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.844,
+   "view": [
+    0.056,
+    -0.107,
+    -0.993
+   ],
+   "ru": "Семенной пузырёк",
+   "la": "Vesicula seminalis",
+   "kind": "o"
+  },
+  "Prostate": {
+   "key": "Prostate",
+   "side": null,
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.933,
+   "view": [
+    0.127,
+    0.047,
+    -0.991
+   ],
+   "ru": "Предстательная железа",
+   "la": "Prostata",
+   "kind": "o"
+  },
+  "Ejaculatory duct.l": {
+   "key": "Ejaculatory duct",
+   "side": "l",
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.144,
+   "view": [
+    -0.1,
+    0.715,
+    0.692
+   ],
+   "ru": "Семявыбрасывающий проток",
+   "la": "Ductus ejaculatorius",
+   "kind": "d"
+  },
+  "Ejaculatory duct.r": {
+   "key": "Ejaculatory duct",
+   "side": "r",
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.133,
+   "view": [
+    0.293,
+    0.853,
+    0.431
+   ],
+   "ru": "Семявыбрасывающий проток",
+   "la": "Ductus ejaculatorius",
+   "kind": "d"
+  },
+  "Glans penis": {
+   "key": "Glans penis",
+   "side": null,
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.544,
+   "view": [
+    0.264,
+    -0.666,
+    0.698
+   ],
+   "ru": "Головка полового члена",
+   "la": "Glans penis",
+   "kind": "o"
+  },
+  "Corpus cavernosum of penis": {
+   "key": "Corpus cavernosum of penis",
+   "side": null,
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.689,
+   "view": [
+    0.312,
+    -0.788,
+    0.532
+   ],
+   "ru": "Пещеристое тело полового члена",
+   "la": "Corpus cavernosum penis",
+   "kind": "o"
+  },
+  "Corpus spongiosum of penis": {
+   "key": "Corpus spongiosum of penis",
+   "side": null,
+   "region": "g_male",
+   "layer": "repro",
+   "sex": "m",
+   "exposure": 0.689,
+   "view": [
+    0.027,
+    -0.924,
+    -0.381
+   ],
+   "ru": "Губчатое тело полового члена",
+   "la": "Corpus spongiosum penis",
+   "kind": "o"
+  },
+  "Uterus": {
+   "key": "Uterus",
+   "side": null,
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.678,
+   "view": [
+    0.049,
+    0.161,
+    0.986
+   ],
+   "ru": "Матка",
+   "la": "Uterus",
+   "kind": "o"
+  },
+  "Cervix of uterus": {
+   "key": "Cervix of uterus",
+   "side": null,
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.889,
+   "view": [
+    0.17,
+    -0.499,
+    -0.85
+   ],
+   "ru": "Шейка матки",
+   "la": "Cervix uteri",
+   "kind": "o"
+  },
+  "Vagina": {
+   "key": "Vagina",
+   "side": null,
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.7,
+   "view": [
+    0.165,
+    -0.931,
+    -0.326
+   ],
+   "ru": "Влагалище",
+   "la": "Vagina",
+   "kind": "o"
+  },
+  "Ovary.r": {
+   "key": "Ovary",
+   "side": "r",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.911,
+   "view": [
+    -0.075,
+    -0.105,
+    0.992
+   ],
+   "ru": "Яичник",
+   "la": "Ovarium",
+   "kind": "o"
+  },
+  "Ovary.l": {
+   "key": "Ovary",
+   "side": "l",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.967,
+   "view": [
+    0.067,
+    -0.031,
+    0.997
+   ],
+   "ru": "Яичник",
+   "la": "Ovarium",
+   "kind": "o"
+  },
+  "Infundibulum of uterine tube.r": {
+   "key": "Infundibulum of uterine tube",
+   "side": "r",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.733,
+   "view": [
+    0.408,
+    0.116,
+    0.905
+   ],
+   "ru": "Воронка маточной трубы",
+   "la": "Infundibulum tubae uterinae",
+   "kind": "o"
+  },
+  "Infundibulum of uterine tube.l": {
+   "key": "Infundibulum of uterine tube",
+   "side": "l",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.733,
+   "view": [
+    -0.114,
+    0.014,
+    0.993
+   ],
+   "ru": "Воронка маточной трубы",
+   "la": "Infundibulum tubae uterinae",
+   "kind": "o"
+  },
+  "Fimbriae of uterine tube.r": {
+   "key": "Fimbriae of uterine tube",
+   "side": "r",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.967,
+   "view": [
+    0.36,
+    -0.338,
+    0.87
+   ],
+   "ru": "Бахромки маточной трубы",
+   "la": "Fimbriae tubae uterinae",
+   "kind": "o"
+  },
+  "Fimbriae of uterine tube.l": {
+   "key": "Fimbriae of uterine tube",
+   "side": "l",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 1.0,
+   "view": [
+    -0.395,
+    -0.4,
+    0.827
+   ],
+   "ru": "Бахромки маточной трубы",
+   "la": "Fimbriae tubae uterinae",
+   "kind": "o"
+  },
+  "Ampulla of uterine tube.r": {
+   "key": "Ampulla of uterine tube",
+   "side": "r",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.533,
+   "view": [
+    0.122,
+    0.197,
+    0.973
+   ],
+   "ru": "Ампула маточной трубы",
+   "la": "Ampulla tubae uterinae",
+   "kind": "o"
+  },
+  "Ampulla of uterine tube.l": {
+   "key": "Ampulla of uterine tube",
+   "side": "l",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.456,
+   "view": [
+    -0.007,
+    0.008,
+    1.0
+   ],
+   "ru": "Ампула маточной трубы",
+   "la": "Ampulla tubae uterinae",
+   "kind": "o"
+  },
+  "Isthmus of uterine tube.r": {
+   "key": "Isthmus of uterine tube",
+   "side": "r",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.544,
+   "view": [
+    -0.157,
+    0.328,
+    0.931
+   ],
+   "ru": "Перешеек маточной трубы",
+   "la": "Isthmus tubae uterinae",
+   "kind": "o"
+  },
+  "Isthmus of uterine tube.l": {
+   "key": "Isthmus of uterine tube",
+   "side": "l",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.7,
+   "view": [
+    0.264,
+    -0.022,
+    0.964
+   ],
+   "ru": "Перешеек маточной трубы",
+   "la": "Isthmus tubae uterinae",
+   "kind": "o"
+  },
+  "Broad ligament of uterus": {
+   "key": "Broad ligament of uterus",
+   "side": null,
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.789,
+   "view": [
+    0.053,
+    0.432,
+    0.9
+   ],
+   "ru": "Широкая связка матки",
+   "la": "Lig. latum uteri",
+   "kind": "p"
+  },
+  "Round ligament of uterus.l": {
+   "key": "Round ligament of uterus",
+   "side": "l",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.978,
+   "view": [
+    0.178,
+    -0.401,
+    0.899
+   ],
+   "ru": "Круглая связка матки",
+   "la": "Lig. teres uteri",
+   "kind": "l"
+  },
+  "Round ligament of uterus.r": {
+   "key": "Round ligament of uterus",
+   "side": "r",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.978,
+   "view": [
+    -0.266,
+    -0.394,
+    0.88
+   ],
+   "ru": "Круглая связка матки",
+   "la": "Lig. teres uteri",
+   "kind": "l"
+  },
+  "Ligament of ovary.r": {
+   "key": "Ligament of ovary",
+   "side": "r",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.889,
+   "view": [
+    -0.257,
+    0.067,
+    0.964
+   ],
+   "ru": "Собственная связка яичника",
+   "la": "Lig. ovarii proprium",
+   "kind": "l"
+  },
+  "Ligament of ovary.l": {
+   "key": "Ligament of ovary",
+   "side": "l",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.9,
+   "view": [
+    0.216,
+    0.01,
+    0.976
+   ],
+   "ru": "Собственная связка яичника",
+   "la": "Lig. ovarii proprium",
+   "kind": "l"
+  },
+  "Suspensory ligament of ovary.r": {
+   "key": "Suspensory ligament of ovary",
+   "side": "r",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.944,
+   "view": [
+    0.114,
+    0.117,
+    0.987
+   ],
+   "ru": "Связка, подвешивающая яичник",
+   "la": "Lig. suspensorium ovarii",
+   "kind": "l"
+  },
+  "Suspensory ligament of ovary.l": {
+   "key": "Suspensory ligament of ovary",
+   "side": "l",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.9,
+   "view": [
+    0.089,
+    0.223,
+    0.971
+   ],
+   "ru": "Связка, подвешивающая яичник",
+   "la": "Lig. suspensorium ovarii",
+   "kind": "l"
+  },
+  "Cardinal ligament.r": {
+   "key": "Cardinal ligament",
+   "side": "r",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.556,
+   "view": [
+    -0.282,
+    -0.871,
+    -0.403
+   ],
+   "ru": "Кардинальная связка матки",
+   "la": "Lig. cardinale",
+   "kind": "l"
+  },
+  "Cardinal ligament.l": {
+   "key": "Cardinal ligament",
+   "side": "l",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.678,
+   "view": [
+    -0.654,
+    -0.573,
+    0.494
+   ],
+   "ru": "Кардинальная связка матки",
+   "la": "Lig. cardinale",
+   "kind": "l"
+  },
+  "Uterosacral ligament.r": {
+   "key": "Uterosacral ligament",
+   "side": "r",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.878,
+   "view": [
+    -0.17,
+    -0.269,
+    -0.948
+   ],
+   "ru": "Крестцово-маточная связка",
+   "la": "Lig. uterosacrale",
+   "kind": "l"
+  },
+  "Uterosacral ligament.l": {
+   "key": "Uterosacral ligament",
+   "side": "l",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.833,
+   "view": [
+    0.612,
+    -0.012,
+    -0.791
+   ],
+   "ru": "Крестцово-маточная связка",
+   "la": "Lig. uterosacrale",
+   "kind": "l"
+  },
+  "Mesovarium.r": {
+   "key": "Mesovarium",
+   "side": "r",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.411,
+   "view": [
+    -0.677,
+    0.175,
+    0.715
+   ],
+   "ru": "Брыжейка яичника",
+   "la": "Mesovarium",
+   "kind": "p"
+  },
+  "Mesovarium.l": {
+   "key": "Mesovarium",
+   "side": "l",
+   "region": "g_female",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.744,
+   "view": [
+    -0.533,
+    0.535,
+    0.656
+   ],
+   "ru": "Брыжейка яичника",
+   "la": "Mesovarium",
+   "kind": "p"
+  },
+  "Adipose body of breast.r": {
+   "key": "Adipose body of breast",
+   "side": "r",
+   "region": "mamma",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.189,
+   "view": [
+    -0.591,
+    0.06,
+    0.804
+   ],
+   "ru": "Жировая ткань молочной железы",
+   "la": "Textus adiposus mammae",
+   "kind": "f"
+  },
+  "Adipose body of breast.l": {
+   "key": "Adipose body of breast",
+   "side": "l",
+   "region": "mamma",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.144,
+   "view": [
+    0.213,
+    0.83,
+    0.515
+   ],
+   "ru": "Жировая ткань молочной железы",
+   "la": "Textus adiposus mammae",
+   "kind": "f"
+  },
+  "Lobes of mammary gland.r": {
+   "key": "Lobes of mammary gland",
+   "side": "r",
+   "region": "mamma",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Доли молочной железы",
+   "la": "Lobi glandulae mammariae",
+   "kind": "g"
+  },
+  "Lobes of mammary gland.l": {
+   "key": "Lobes of mammary gland",
+   "side": "l",
+   "region": "mamma",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.0,
+   "view": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "ru": "Доли молочной железы",
+   "la": "Lobi glandulae mammariae",
+   "kind": "g"
+  },
+  "Lactiferous ducts.r": {
+   "key": "Lactiferous ducts",
+   "side": "r",
+   "region": "mamma",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.1,
+   "view": [
+    -0.627,
+    0.705,
+    0.331
+   ],
+   "ru": "Млечные протоки",
+   "la": "Ductus lactiferi",
+   "kind": "d"
+  },
+  "Lactiferous ducts.l": {
+   "key": "Lactiferous ducts",
+   "side": "l",
+   "region": "mamma",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.122,
+   "view": [
+    0.385,
+    0.709,
+    0.591
+   ],
+   "ru": "Млечные протоки",
+   "la": "Ductus lactiferi",
+   "kind": "d"
+  },
+  "Lactiferous sinuses.r": {
+   "key": "Lactiferous sinuses",
+   "side": "r",
+   "region": "mamma",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.767,
+   "view": [
+    -0.263,
+    0.608,
+    0.749
+   ],
+   "ru": "Млечные синусы",
+   "la": "Sinus lactiferi",
+   "kind": "d"
+  },
+  "Lactiferous sinuses.l": {
+   "key": "Lactiferous sinuses",
+   "side": "l",
+   "region": "mamma",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.744,
+   "view": [
+    0.012,
+    0.707,
+    0.707
+   ],
+   "ru": "Млечные синусы",
+   "la": "Sinus lactiferi",
+   "kind": "d"
+  },
+  "Nipple.r": {
+   "key": "Nipple",
+   "side": "r",
+   "region": "mamma",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.989,
+   "view": [
+    -0.175,
+    0.558,
+    0.811
+   ],
+   "ru": "Сосок молочной железы",
+   "la": "Papilla mammaria",
+   "kind": "n"
+  },
+  "Nipple.l": {
+   "key": "Nipple",
+   "side": "l",
+   "region": "mamma",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.956,
+   "view": [
+    0.255,
+    0.594,
+    0.763
+   ],
+   "ru": "Сосок молочной железы",
+   "la": "Papilla mammaria",
+   "kind": "n"
+  },
+  "Areola.r": {
+   "key": "Areola",
+   "side": "r",
+   "region": "mamma",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 1.0,
+   "view": [
+    -0.325,
+    0.469,
+    0.821
+   ],
+   "ru": "Околососковый кружок",
+   "la": "Areola mammae",
+   "kind": "n"
+  },
+  "Areola.l": {
+   "key": "Areola",
+   "side": "l",
+   "region": "mamma",
+   "layer": "repro",
+   "sex": "f",
+   "exposure": 0.944,
+   "view": [
+    0.313,
+    0.596,
+    0.74
+   ],
+   "ru": "Околососковый кружок",
+   "la": "Areola mammae",
+   "kind": "n"
+  }
+ }
+}

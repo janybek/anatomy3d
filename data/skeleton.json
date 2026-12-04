@@ -1,0 +1,2374 @@
+{
+ "regions": [
+  {
+   "key": "skull",
+   "ru": "Череп",
+   "la": "Cranium",
+   "layer": "bones"
+  },
+  {
+   "key": "teeth",
+   "ru": "Зубы",
+   "la": "Dentes",
+   "layer": "bones"
+  },
+  {
+   "key": "cartilage",
+   "ru": "Хрящи носа и гортани",
+   "la": "Cartilagines nasi et laryngis",
+   "layer": "bones"
+  },
+  {
+   "key": "spine",
+   "ru": "Позвоночный столб",
+   "la": "Columna vertebralis",
+   "layer": "bones"
+  },
+  {
+   "key": "thorax",
+   "ru": "Грудная клетка",
+   "la": "Compages thoracis",
+   "layer": "bones"
+  },
+  {
+   "key": "upper",
+   "ru": "Верхняя конечность",
+   "la": "Membrum superius",
+   "layer": "bones"
+  },
+  {
+   "key": "lower",
+   "ru": "Нижняя конечность",
+   "la": "Membrum inferius",
+   "layer": "bones"
+  }
+ ],
+ "order": [
+  "Parietal bone",
+  "Sinus of frontal bone",
+  "Frontal bone",
+  "Occipital bone",
+  "Sinus of sphenoid bone",
+  "Sphenoid bone",
+  "Temporal bone",
+  "Ethmoid bone",
+  "Inferior nasal concha bone",
+  "Lacrimal bone",
+  "Nasal bone",
+  "Maxilla",
+  "Palatine bone",
+  "Zygomatic bone",
+  "Vomer",
+  "Mandible",
+  "Hyoid bone",
+  "Malleus",
+  "Incus",
+  "Stapes",
+  "Upper medial incisor",
+  "Upper lateral incisor",
+  "Upper canine",
+  "Lower medial incisor",
+  "Lower lateral incisor",
+  "Lower canine",
+  "Upper first premolar",
+  "Upper second premolar",
+  "Upper first molar tooth",
+  "Upper second molar tooth",
+  "Lower first premolar",
+  "Lower second premolar",
+  "Lower first molar tooth",
+  "Lower second molar tooth",
+  "Major alar cartilage",
+  "Lateral process of nasal septal cartilage",
+  "Nasal septal cartilage",
+  "Thyroid cartilage",
+  "Cricoid cartilage",
+  "Arytenoid cartilage",
+  "Corniculate cartilage",
+  "Atlas (C1)",
+  "Axis (C2)",
+  "Vertebra C3",
+  "Vertebra C4",
+  "Vertebra C5",
+  "Vertebra C6",
+  "Vertebra C7",
+  "Vertebra T1",
+  "Vertebra T2",
+  "Vertebra T3",
+  "Vertebra T4",
+  "Vertebra T5",
+  "Vertebra T6",
+  "Vertebra T7",
+  "Vertebra T8",
+  "Vertebra T9",
+  "Vertebra T10",
+  "Vertebra T11",
+  "Vertebra T12",
+  "Vertebra L1",
+  "Vertebra L2",
+  "Vertebra L3",
+  "Vertebra L4",
+  "Vertebra L5",
+  "Sacrum",
+  "Coccyx",
+  "First rib",
+  "Second rib",
+  "Third rib",
+  "Fourth rib",
+  "Fifth rib",
+  "Sixth rib",
+  "Seventh rib",
+  "Eighth rib",
+  "Ninth rib",
+  "Tenth rib",
+  "Eleventh rib",
+  "Twelfth rib",
+  "Manubrium of sternum",
+  "Body of sternum",
+  "Xiphoid process",
+  "Costal cartilage of first rib",
+  "Costal cartilage of second rib",
+  "Costal cartilage of third rib",
+  "Costal cartilage of fourth rib",
+  "Costal cartilage of fifth rib",
+  "Costal cartilage of sixth rib",
+  "Costal cartilage of seventh rib",
+  "Costal cartilage of eighth rib",
+  "Costal cartilage of ninth rib",
+  "Costal cartilage of tenth rib",
+  "Clavicle",
+  "Scapula",
+  "Humerus",
+  "Radius",
+  "Ulna",
+  "Scaphoid bone",
+  "Lunate bone",
+  "Triquetrum bone",
+  "Pisiform bone",
+  "Trapezium bone",
+  "Trapezoid bone",
+  "Capitate bone",
+  "Hamate bone",
+  "First metacarpal bone",
+  "Second metacarpal bone",
+  "Third metacarpal bone",
+  "Fourth metacarpal bone",
+  "Fifth metacarpal bone",
+  "Proximal phalanx of first finger of hand",
+  "Proximal phalanx of second finger of hand",
+  "Proximal phalanx of third finger of hand",
+  "Proximal phalanx of fourth finger of hand",
+  "Proximal phalanx of fifth finger of hand",
+  "Middle phalanx of second finger of hand",
+  "Middle phalanx of third finger of hand",
+  "Middle phalanx of fourth finger of hand",
+  "Middle phalanx of fifth finger of hand",
+  "Distal phalanx of first finger of hand",
+  "Distal phalanx of second finger of hand",
+  "Distal phalanx of third finger of hand",
+  "Distal phalanx of fourth finger of hand",
+  "Distal phalanx of fifth finger of hand",
+  "Hip bone",
+  "Femur",
+  "Patella",
+  "Tibia",
+  "Fibula",
+  "Talus",
+  "Calcaneus",
+  "Navicular bone",
+  "Cuboid bone",
+  "Medial cuneiform bone",
+  "Intermediate cuneiform bone",
+  "Lateral cuneiform bone",
+  "First metatarsal bone",
+  "Second metatarsal bone",
+  "Third metatarsal bone",
+  "Fourth metatarsal bone",
+  "Fifth metatarsal bone",
+  "Proximal phalanx of first finger of foot",
+  "Proximal phalanx of second finger of foot",
+  "Proximal phalanx of third finger of foot",
+  "Proximal phalanx of fourth finger of foot",
+  "Proximal phalanx of fifth finger of foot",
+  "Middle phalanx of second finger of foot",
+  "Middle phalanx of third finger of foot",
+  "Middle phalanx of fourth finger of foot",
+  "Middle phalanx of fifth finger of foot",
+  "Distal phalanx of first finger of foot",
+  "Distal phalanx of second finger of foot",
+  "Distal phalanx of third finger of foot",
+  "Distal phalanx of fourth finger of foot",
+  "Distal phalanx of fifth finger of foot",
+  "Sesamoid bones of foot"
+ ],
+ "parts": {
+  "Parietal bone.r": {
+   "key": "Parietal bone",
+   "side": "r",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Теменная кость",
+   "la": "Os parietale"
+  },
+  "Parietal bone.l": {
+   "key": "Parietal bone",
+   "side": "l",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Теменная кость",
+   "la": "Os parietale"
+  },
+  "Sinus of frontal bone": {
+   "key": "Sinus of frontal bone",
+   "side": null,
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Лобная пазуха",
+   "la": "Sinus frontalis"
+  },
+  "Frontal bone": {
+   "key": "Frontal bone",
+   "side": null,
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Лобная кость",
+   "la": "Os frontale"
+  },
+  "Occipital bone": {
+   "key": "Occipital bone",
+   "side": null,
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Затылочная кость",
+   "la": "Os occipitale"
+  },
+  "Sinus of sphenoid bone": {
+   "key": "Sinus of sphenoid bone",
+   "side": null,
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Клиновидная пазуха",
+   "la": "Sinus sphenoidalis"
+  },
+  "Sphenoid bone": {
+   "key": "Sphenoid bone",
+   "side": null,
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Клиновидная кость",
+   "la": "Os sphenoidale"
+  },
+  "Temporal bone.r": {
+   "key": "Temporal bone",
+   "side": "r",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Височная кость",
+   "la": "Os temporale"
+  },
+  "Ethmoid bone": {
+   "key": "Ethmoid bone",
+   "side": null,
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Решётчатая кость",
+   "la": "Os ethmoidale"
+  },
+  "Inferior nasal concha bone.r": {
+   "key": "Inferior nasal concha bone",
+   "side": "r",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Нижняя носовая раковина",
+   "la": "Concha nasalis inferior"
+  },
+  "Lacrimal bone.r": {
+   "key": "Lacrimal bone",
+   "side": "r",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Слёзная кость",
+   "la": "Os lacrimale"
+  },
+  "Nasal bone.r": {
+   "key": "Nasal bone",
+   "side": "r",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Носовая кость",
+   "la": "Os nasale"
+  },
+  "Maxilla.r": {
+   "key": "Maxilla",
+   "side": "r",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Верхняя челюсть",
+   "la": "Maxilla"
+  },
+  "Palatine bone.r": {
+   "key": "Palatine bone",
+   "side": "r",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Нёбная кость",
+   "la": "Os palatinum"
+  },
+  "Zygomatic bone.r": {
+   "key": "Zygomatic bone",
+   "side": "r",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Скуловая кость",
+   "la": "Os zygomaticum"
+  },
+  "Mandible": {
+   "key": "Mandible",
+   "side": null,
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Нижняя челюсть",
+   "la": "Mandibula"
+  },
+  "Hyoid bone": {
+   "key": "Hyoid bone",
+   "side": null,
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Подъязычная кость",
+   "la": "Os hyoideum"
+  },
+  "Malleus.r": {
+   "key": "Malleus",
+   "side": "r",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Молоточек",
+   "la": "Malleus"
+  },
+  "Incus.r": {
+   "key": "Incus",
+   "side": "r",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Наковальня",
+   "la": "Incus"
+  },
+  "Stapes.r": {
+   "key": "Stapes",
+   "side": "r",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Стремя",
+   "la": "Stapes"
+  },
+  "Upper medial incisor.r": {
+   "key": "Upper medial incisor",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний медиальный резец",
+   "la": "Dens incisivus medialis superior"
+  },
+  "Upper lateral incisor.r": {
+   "key": "Upper lateral incisor",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний латеральный резец",
+   "la": "Dens incisivus lateralis superior"
+  },
+  "Upper canine.r": {
+   "key": "Upper canine",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний клык",
+   "la": "Dens caninus superior"
+  },
+  "Lower medial incisor.r": {
+   "key": "Lower medial incisor",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний медиальный резец",
+   "la": "Dens incisivus medialis inferior"
+  },
+  "Lower lateral incisor.r": {
+   "key": "Lower lateral incisor",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний латеральный резец",
+   "la": "Dens incisivus lateralis inferior"
+  },
+  "Lower canine.r": {
+   "key": "Lower canine",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний клык",
+   "la": "Dens caninus inferior"
+  },
+  "Upper first premolar.r": {
+   "key": "Upper first premolar",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний первый премоляр",
+   "la": "Dens premolaris primus superior"
+  },
+  "Upper second premolar.r": {
+   "key": "Upper second premolar",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний второй премоляр",
+   "la": "Dens premolaris secundus superior"
+  },
+  "Upper first molar tooth.r": {
+   "key": "Upper first molar tooth",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний первый моляр",
+   "la": "Dens molaris primus superior"
+  },
+  "Upper second molar tooth.r": {
+   "key": "Upper second molar tooth",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний второй моляр",
+   "la": "Dens molaris secundus superior"
+  },
+  "Lower first premolar.r": {
+   "key": "Lower first premolar",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний первый премоляр",
+   "la": "Dens premolaris primus inferior"
+  },
+  "Lower second premolar.r": {
+   "key": "Lower second premolar",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний второй премоляр",
+   "la": "Dens premolaris secundus inferior"
+  },
+  "Lower first molar tooth.r": {
+   "key": "Lower first molar tooth",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний первый моляр",
+   "la": "Dens molaris primus inferior"
+  },
+  "Lower second molar tooth.r": {
+   "key": "Lower second molar tooth",
+   "side": "r",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний второй моляр",
+   "la": "Dens molaris secundus inferior"
+  },
+  "Major alar cartilage.r": {
+   "key": "Major alar cartilage",
+   "side": "r",
+   "region": "cartilage",
+   "layer": "bones",
+   "ru": "Большой хрящ крыла носа",
+   "la": "Cartilago alaris major"
+  },
+  "Lateral process of nasal septal cartilage.r": {
+   "key": "Lateral process of nasal septal cartilage",
+   "side": "r",
+   "region": "cartilage",
+   "layer": "bones",
+   "ru": "Латеральный отросток хряща перегородки носа",
+   "la": "Processus lateralis cartilaginis septi nasi"
+  },
+  "Nasal septal cartilage": {
+   "key": "Nasal septal cartilage",
+   "side": null,
+   "region": "cartilage",
+   "layer": "bones",
+   "ru": "Хрящ перегородки носа",
+   "la": "Cartilago septi nasi"
+  },
+  "Thyroid cartilage": {
+   "key": "Thyroid cartilage",
+   "side": null,
+   "region": "cartilage",
+   "layer": "bones",
+   "ru": "Щитовидный хрящ",
+   "la": "Cartilago thyroidea"
+  },
+  "Cricoid cartilage": {
+   "key": "Cricoid cartilage",
+   "side": null,
+   "region": "cartilage",
+   "layer": "bones",
+   "ru": "Перстневидный хрящ",
+   "la": "Cartilago cricoidea"
+  },
+  "Arytenoid cartilage.r": {
+   "key": "Arytenoid cartilage",
+   "side": "r",
+   "region": "cartilage",
+   "layer": "bones",
+   "ru": "Черпаловидный хрящ",
+   "la": "Cartilago arytenoidea"
+  },
+  "Corniculate cartilage.r": {
+   "key": "Corniculate cartilage",
+   "side": "r",
+   "region": "cartilage",
+   "layer": "bones",
+   "ru": "Рожковидный хрящ",
+   "la": "Cartilago corniculata"
+  },
+  "Atlas (C1)": {
+   "key": "Atlas (C1)",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "Атлант (I шейный позвонок)",
+   "la": "Atlas (vertebra cervicalis I)"
+  },
+  "Vertebra C6": {
+   "key": "Vertebra C6",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "VI шейный позвонок",
+   "la": "Vertebra cervicalis VI"
+  },
+  "Vertebra C3": {
+   "key": "Vertebra C3",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "III шейный позвонок",
+   "la": "Vertebra cervicalis III"
+  },
+  "Vertebra C5": {
+   "key": "Vertebra C5",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "V шейный позвонок",
+   "la": "Vertebra cervicalis V"
+  },
+  "Vertebra C7": {
+   "key": "Vertebra C7",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "VII шейный позвонок (выступающий)",
+   "la": "Vertebra cervicalis VII (vertebra prominens)"
+  },
+  "Vertebra C4": {
+   "key": "Vertebra C4",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "IV шейный позвонок",
+   "la": "Vertebra cervicalis IV"
+  },
+  "Vertebra T2": {
+   "key": "Vertebra T2",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "II грудной позвонок",
+   "la": "Vertebra thoracica II"
+  },
+  "Vertebra T3": {
+   "key": "Vertebra T3",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "III грудной позвонок",
+   "la": "Vertebra thoracica III"
+  },
+  "Vertebra T4": {
+   "key": "Vertebra T4",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "IV грудной позвонок",
+   "la": "Vertebra thoracica IV"
+  },
+  "Vertebra T5": {
+   "key": "Vertebra T5",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "V грудной позвонок",
+   "la": "Vertebra thoracica V"
+  },
+  "Vertebra T6": {
+   "key": "Vertebra T6",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "VI грудной позвонок",
+   "la": "Vertebra thoracica VI"
+  },
+  "Vertebra T7": {
+   "key": "Vertebra T7",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "VII грудной позвонок",
+   "la": "Vertebra thoracica VII"
+  },
+  "Vertebra T9": {
+   "key": "Vertebra T9",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "IX грудной позвонок",
+   "la": "Vertebra thoracica IX"
+  },
+  "Vertebra T10": {
+   "key": "Vertebra T10",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "X грудной позвонок",
+   "la": "Vertebra thoracica X"
+  },
+  "Vertebra T11": {
+   "key": "Vertebra T11",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "XI грудной позвонок",
+   "la": "Vertebra thoracica XI"
+  },
+  "Vertebra T12": {
+   "key": "Vertebra T12",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "XII грудной позвонок",
+   "la": "Vertebra thoracica XII"
+  },
+  "Vertebra T8": {
+   "key": "Vertebra T8",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "VIII грудной позвонок",
+   "la": "Vertebra thoracica VIII"
+  },
+  "Vertebra T1": {
+   "key": "Vertebra T1",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "I грудной позвонок",
+   "la": "Vertebra thoracica I"
+  },
+  "Vertebra L1": {
+   "key": "Vertebra L1",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "I поясничный позвонок",
+   "la": "Vertebra lumbalis I"
+  },
+  "Vertebra L2": {
+   "key": "Vertebra L2",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "II поясничный позвонок",
+   "la": "Vertebra lumbalis II"
+  },
+  "Vertebra L4": {
+   "key": "Vertebra L4",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "IV поясничный позвонок",
+   "la": "Vertebra lumbalis IV"
+  },
+  "Vertebra L5": {
+   "key": "Vertebra L5",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "V поясничный позвонок",
+   "la": "Vertebra lumbalis V"
+  },
+  "Vertebra L3": {
+   "key": "Vertebra L3",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "III поясничный позвонок",
+   "la": "Vertebra lumbalis III"
+  },
+  "Coccyx": {
+   "key": "Coccyx",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "Копчик",
+   "la": "Os coccygis"
+  },
+  "Fifth rib.r": {
+   "key": "Fifth rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "V ребро",
+   "la": "Costa V"
+  },
+  "First rib.r": {
+   "key": "First rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "I ребро",
+   "la": "Costa I"
+  },
+  "Fourth rib.r": {
+   "key": "Fourth rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "IV ребро",
+   "la": "Costa IV"
+  },
+  "Second rib.r": {
+   "key": "Second rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "II ребро",
+   "la": "Costa II"
+  },
+  "Seventh rib.r": {
+   "key": "Seventh rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "VII ребро",
+   "la": "Costa VII"
+  },
+  "Sixth rib.r": {
+   "key": "Sixth rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "VI ребро",
+   "la": "Costa VI"
+  },
+  "Third rib.r": {
+   "key": "Third rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "III ребро",
+   "la": "Costa III"
+  },
+  "Eleventh rib.r": {
+   "key": "Eleventh rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "XI ребро",
+   "la": "Costa XI"
+  },
+  "Twelfth rib.r": {
+   "key": "Twelfth rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "XII ребро",
+   "la": "Costa XII"
+  },
+  "Eighth rib.r": {
+   "key": "Eighth rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "VIII ребро",
+   "la": "Costa VIII"
+  },
+  "Ninth rib.r": {
+   "key": "Ninth rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "IX ребро",
+   "la": "Costa IX"
+  },
+  "Tenth rib.r": {
+   "key": "Tenth rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "X ребро",
+   "la": "Costa X"
+  },
+  "Manubrium of sternum": {
+   "key": "Manubrium of sternum",
+   "side": null,
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рукоятка грудины",
+   "la": "Manubrium sterni"
+  },
+  "Xiphoid process": {
+   "key": "Xiphoid process",
+   "side": null,
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Мечевидный отросток",
+   "la": "Processus xiphoideus"
+  },
+  "Body of sternum": {
+   "key": "Body of sternum",
+   "side": null,
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Тело грудины",
+   "la": "Corpus sterni"
+  },
+  "Costal cartilage of first rib.r": {
+   "key": "Costal cartilage of first rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ I ребра",
+   "la": "Cartilago costalis costae I"
+  },
+  "Costal cartilage of second rib.r": {
+   "key": "Costal cartilage of second rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ II ребра",
+   "la": "Cartilago costalis costae II"
+  },
+  "Costal cartilage of third rib.r": {
+   "key": "Costal cartilage of third rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ III ребра",
+   "la": "Cartilago costalis costae III"
+  },
+  "Costal cartilage of fourth rib.r": {
+   "key": "Costal cartilage of fourth rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ IV ребра",
+   "la": "Cartilago costalis costae IV"
+  },
+  "Costal cartilage of fifth rib.r": {
+   "key": "Costal cartilage of fifth rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ V ребра",
+   "la": "Cartilago costalis costae V"
+  },
+  "Costal cartilage of sixth rib.r": {
+   "key": "Costal cartilage of sixth rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ VI ребра",
+   "la": "Cartilago costalis costae VI"
+  },
+  "Costal cartilage of seventh rib.r": {
+   "key": "Costal cartilage of seventh rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ VII ребра",
+   "la": "Cartilago costalis costae VII"
+  },
+  "Costal cartilage of eighth rib.r": {
+   "key": "Costal cartilage of eighth rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ VIII ребра",
+   "la": "Cartilago costalis costae VIII"
+  },
+  "Costal cartilage of tenth rib.r": {
+   "key": "Costal cartilage of tenth rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ X ребра",
+   "la": "Cartilago costalis costae X"
+  },
+  "Costal cartilage of ninth rib.r": {
+   "key": "Costal cartilage of ninth rib",
+   "side": "r",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ IX ребра",
+   "la": "Cartilago costalis costae IX"
+  },
+  "Clavicle.r": {
+   "key": "Clavicle",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Ключица",
+   "la": "Clavicula"
+  },
+  "Humerus.r": {
+   "key": "Humerus",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Плечевая кость",
+   "la": "Humerus"
+  },
+  "Patella.r": {
+   "key": "Patella",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Надколенник",
+   "la": "Patella"
+  },
+  "Talus.r": {
+   "key": "Talus",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Таранная кость",
+   "la": "Talus"
+  },
+  "Calcaneus.r": {
+   "key": "Calcaneus",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Пяточная кость",
+   "la": "Calcaneus"
+  },
+  "Navicular bone.r": {
+   "key": "Navicular bone",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Ладьевидная кость стопы",
+   "la": "Os naviculare"
+  },
+  "Cuboid bone.r": {
+   "key": "Cuboid bone",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Кубовидная кость",
+   "la": "Os cuboideum"
+  },
+  "Intermediate cuneiform bone.r": {
+   "key": "Intermediate cuneiform bone",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Промежуточная клиновидная кость",
+   "la": "Os cuneiforme intermedium"
+  },
+  "Lateral cuneiform bone.r": {
+   "key": "Lateral cuneiform bone",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Латеральная клиновидная кость",
+   "la": "Os cuneiforme laterale"
+  },
+  "Medial cuneiform bone.r": {
+   "key": "Medial cuneiform bone",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Медиальная клиновидная кость",
+   "la": "Os cuneiforme mediale"
+  },
+  "First metatarsal bone.r": {
+   "key": "First metatarsal bone",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "I плюсневая кость",
+   "la": "Os metatarsi I"
+  },
+  "Fifth metatarsal bone.r": {
+   "key": "Fifth metatarsal bone",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "V плюсневая кость",
+   "la": "Os metatarsi V"
+  },
+  "Second metatarsal bone.r": {
+   "key": "Second metatarsal bone",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "II плюсневая кость",
+   "la": "Os metatarsi II"
+  },
+  "Third metatarsal bone.r": {
+   "key": "Third metatarsal bone",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "III плюсневая кость",
+   "la": "Os metatarsi III"
+  },
+  "Fourth metatarsal bone.r": {
+   "key": "Fourth metatarsal bone",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "IV плюсневая кость",
+   "la": "Os metatarsi IV"
+  },
+  "Distal phalanx of fifth finger of foot.r": {
+   "key": "Distal phalanx of fifth finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Дистальная фаланга V пальца стопы",
+   "la": "Phalanx distalis digiti V pedis"
+  },
+  "Distal phalanx of first finger of foot.r": {
+   "key": "Distal phalanx of first finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Дистальная фаланга I пальца стопы",
+   "la": "Phalanx distalis digiti I pedis"
+  },
+  "Distal phalanx of fourth finger of foot.r": {
+   "key": "Distal phalanx of fourth finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Дистальная фаланга IV пальца стопы",
+   "la": "Phalanx distalis digiti IV pedis"
+  },
+  "Distal phalanx of second finger of foot.r": {
+   "key": "Distal phalanx of second finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Дистальная фаланга II пальца стопы",
+   "la": "Phalanx distalis digiti II pedis"
+  },
+  "Distal phalanx of third finger of foot.r": {
+   "key": "Distal phalanx of third finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Дистальная фаланга III пальца стопы",
+   "la": "Phalanx distalis digiti III pedis"
+  },
+  "Middle phalanx of second finger of foot.r": {
+   "key": "Middle phalanx of second finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Средняя фаланга II пальца стопы",
+   "la": "Phalanx media digiti II pedis"
+  },
+  "Middle phalanx of third finger of foot.r": {
+   "key": "Middle phalanx of third finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Средняя фаланга III пальца стопы",
+   "la": "Phalanx media digiti III pedis"
+  },
+  "Middle phalanx of fourth finger of foot.r": {
+   "key": "Middle phalanx of fourth finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Средняя фаланга IV пальца стопы",
+   "la": "Phalanx media digiti IV pedis"
+  },
+  "Middle phalanx of fifth finger of foot.r": {
+   "key": "Middle phalanx of fifth finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Средняя фаланга V пальца стопы",
+   "la": "Phalanx media digiti V pedis"
+  },
+  "Proximal phalanx of first finger of foot.r": {
+   "key": "Proximal phalanx of first finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга I пальца стопы",
+   "la": "Phalanx proximalis digiti I pedis"
+  },
+  "Proximal phalanx of second finger of foot.r": {
+   "key": "Proximal phalanx of second finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга II пальца стопы",
+   "la": "Phalanx proximalis digiti II pedis"
+  },
+  "Proximal phalanx of third finger of foot.r": {
+   "key": "Proximal phalanx of third finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга III пальца стопы",
+   "la": "Phalanx proximalis digiti III pedis"
+  },
+  "Proximal phalanx of fourth finger of foot.r": {
+   "key": "Proximal phalanx of fourth finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга IV пальца стопы",
+   "la": "Phalanx proximalis digiti IV pedis"
+  },
+  "Proximal phalanx of fifth finger of foot.r": {
+   "key": "Proximal phalanx of fifth finger of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга V пальца стопы",
+   "la": "Phalanx proximalis digiti V pedis"
+  },
+  "Sesamoid bones of foot.r": {
+   "key": "Sesamoid bones of foot",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Сесамовидные кости стопы",
+   "la": "Ossa sesamoidea pedis"
+  },
+  "Distal phalanx of first finger of hand.r": {
+   "key": "Distal phalanx of first finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Дистальная фаланга I пальца кисти",
+   "la": "Phalanx distalis digiti I manus"
+  },
+  "Distal phalanx of second finger of hand.r": {
+   "key": "Distal phalanx of second finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Дистальная фаланга II пальца кисти",
+   "la": "Phalanx distalis digiti II manus"
+  },
+  "Distal phalanx of third finger of hand.r": {
+   "key": "Distal phalanx of third finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Дистальная фаланга III пальца кисти",
+   "la": "Phalanx distalis digiti III manus"
+  },
+  "Distal phalanx of fourth finger of hand.r": {
+   "key": "Distal phalanx of fourth finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Дистальная фаланга IV пальца кисти",
+   "la": "Phalanx distalis digiti IV manus"
+  },
+  "Distal phalanx of fifth finger of hand.r": {
+   "key": "Distal phalanx of fifth finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Дистальная фаланга V пальца кисти",
+   "la": "Phalanx distalis digiti V manus"
+  },
+  "Middle phalanx of second finger of hand.r": {
+   "key": "Middle phalanx of second finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Средняя фаланга II пальца кисти",
+   "la": "Phalanx media digiti II manus"
+  },
+  "Middle phalanx of third finger of hand.r": {
+   "key": "Middle phalanx of third finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Средняя фаланга III пальца кисти",
+   "la": "Phalanx media digiti III manus"
+  },
+  "Middle phalanx of fourth finger of hand.r": {
+   "key": "Middle phalanx of fourth finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Средняя фаланга IV пальца кисти",
+   "la": "Phalanx media digiti IV manus"
+  },
+  "Middle phalanx of fifth finger of hand.r": {
+   "key": "Middle phalanx of fifth finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Средняя фаланга V пальца кисти",
+   "la": "Phalanx media digiti V manus"
+  },
+  "Proximal phalanx of first finger of hand.r": {
+   "key": "Proximal phalanx of first finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга I пальца кисти",
+   "la": "Phalanx proximalis digiti I manus"
+  },
+  "Proximal phalanx of second finger of hand.r": {
+   "key": "Proximal phalanx of second finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга II пальца кисти",
+   "la": "Phalanx proximalis digiti II manus"
+  },
+  "Proximal phalanx of third finger of hand.r": {
+   "key": "Proximal phalanx of third finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга III пальца кисти",
+   "la": "Phalanx proximalis digiti III manus"
+  },
+  "Proximal phalanx of fourth finger of hand.r": {
+   "key": "Proximal phalanx of fourth finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга IV пальца кисти",
+   "la": "Phalanx proximalis digiti IV manus"
+  },
+  "Proximal phalanx of fifth finger of hand.r": {
+   "key": "Proximal phalanx of fifth finger of hand",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга V пальца кисти",
+   "la": "Phalanx proximalis digiti V manus"
+  },
+  "First metacarpal bone.r": {
+   "key": "First metacarpal bone",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "I пястная кость",
+   "la": "Os metacarpi I"
+  },
+  "Second metacarpal bone.r": {
+   "key": "Second metacarpal bone",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "II пястная кость",
+   "la": "Os metacarpi II"
+  },
+  "Third metacarpal bone.r": {
+   "key": "Third metacarpal bone",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "III пястная кость",
+   "la": "Os metacarpi III"
+  },
+  "Fourth metacarpal bone.r": {
+   "key": "Fourth metacarpal bone",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "IV пястная кость",
+   "la": "Os metacarpi IV"
+  },
+  "Fifth metacarpal bone.r": {
+   "key": "Fifth metacarpal bone",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "V пястная кость",
+   "la": "Os metacarpi V"
+  },
+  "Capitate bone.r": {
+   "key": "Capitate bone",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Головчатая кость",
+   "la": "Os capitatum"
+  },
+  "Hamate bone.r": {
+   "key": "Hamate bone",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Крючковидная кость",
+   "la": "Os hamatum"
+  },
+  "Lunate bone.r": {
+   "key": "Lunate bone",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Полулунная кость",
+   "la": "Os lunatum"
+  },
+  "Pisiform bone.r": {
+   "key": "Pisiform bone",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Гороховидная кость",
+   "la": "Os pisiforme"
+  },
+  "Scaphoid bone.r": {
+   "key": "Scaphoid bone",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Ладьевидная кость",
+   "la": "Os scaphoideum"
+  },
+  "Trapezium bone.r": {
+   "key": "Trapezium bone",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Кость-трапеция",
+   "la": "Os trapezium"
+  },
+  "Trapezoid bone.r": {
+   "key": "Trapezoid bone",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Трапециевидная кость",
+   "la": "Os trapezoideum"
+  },
+  "Triquetrum bone.r": {
+   "key": "Triquetrum bone",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Трёхгранная кость",
+   "la": "Os triquetrum"
+  },
+  "Axis (C2)": {
+   "key": "Axis (C2)",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "Осевой позвонок (II шейный)",
+   "la": "Axis (vertebra cervicalis II)"
+  },
+  "Scapula.r": {
+   "key": "Scapula",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Лопатка",
+   "la": "Scapula"
+  },
+  "Radius.r": {
+   "key": "Radius",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Лучевая кость",
+   "la": "Radius"
+  },
+  "Ulna.r": {
+   "key": "Ulna",
+   "side": "r",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Локтевая кость",
+   "la": "Ulna"
+  },
+  "Femur.r": {
+   "key": "Femur",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Бедренная кость",
+   "la": "Os femoris"
+  },
+  "Hip bone.r": {
+   "key": "Hip bone",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Тазовая кость",
+   "la": "Os coxae"
+  },
+  "Tibia.r": {
+   "key": "Tibia",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Большеберцовая кость",
+   "la": "Tibia"
+  },
+  "Fibula.r": {
+   "key": "Fibula",
+   "side": "r",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Малоберцовая кость",
+   "la": "Fibula"
+  },
+  "Sacrum": {
+   "key": "Sacrum",
+   "side": null,
+   "region": "spine",
+   "layer": "bones",
+   "ru": "Крестец",
+   "la": "Os sacrum"
+  },
+  "Temporal bone.l": {
+   "key": "Temporal bone",
+   "side": "l",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Височная кость",
+   "la": "Os temporale"
+  },
+  "Inferior nasal concha bone.l": {
+   "key": "Inferior nasal concha bone",
+   "side": "l",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Нижняя носовая раковина",
+   "la": "Concha nasalis inferior"
+  },
+  "Lacrimal bone.l": {
+   "key": "Lacrimal bone",
+   "side": "l",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Слёзная кость",
+   "la": "Os lacrimale"
+  },
+  "Nasal bone.l": {
+   "key": "Nasal bone",
+   "side": "l",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Носовая кость",
+   "la": "Os nasale"
+  },
+  "Vomer": {
+   "key": "Vomer",
+   "side": null,
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Сошник",
+   "la": "Vomer"
+  },
+  "Maxilla.l": {
+   "key": "Maxilla",
+   "side": "l",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Верхняя челюсть",
+   "la": "Maxilla"
+  },
+  "Palatine bone.l": {
+   "key": "Palatine bone",
+   "side": "l",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Нёбная кость",
+   "la": "Os palatinum"
+  },
+  "Zygomatic bone.l": {
+   "key": "Zygomatic bone",
+   "side": "l",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Скуловая кость",
+   "la": "Os zygomaticum"
+  },
+  "Malleus.l": {
+   "key": "Malleus",
+   "side": "l",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Молоточек",
+   "la": "Malleus"
+  },
+  "Incus.l": {
+   "key": "Incus",
+   "side": "l",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Наковальня",
+   "la": "Incus"
+  },
+  "Stapes.l": {
+   "key": "Stapes",
+   "side": "l",
+   "region": "skull",
+   "layer": "bones",
+   "ru": "Стремя",
+   "la": "Stapes"
+  },
+  "Upper medial incisor.l": {
+   "key": "Upper medial incisor",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний медиальный резец",
+   "la": "Dens incisivus medialis superior"
+  },
+  "Upper lateral incisor.l": {
+   "key": "Upper lateral incisor",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний латеральный резец",
+   "la": "Dens incisivus lateralis superior"
+  },
+  "Upper canine.l": {
+   "key": "Upper canine",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний клык",
+   "la": "Dens caninus superior"
+  },
+  "Lower medial incisor.l": {
+   "key": "Lower medial incisor",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний медиальный резец",
+   "la": "Dens incisivus medialis inferior"
+  },
+  "Lower lateral incisor.l": {
+   "key": "Lower lateral incisor",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний латеральный резец",
+   "la": "Dens incisivus lateralis inferior"
+  },
+  "Lower canine.l": {
+   "key": "Lower canine",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний клык",
+   "la": "Dens caninus inferior"
+  },
+  "Upper first premolar.l": {
+   "key": "Upper first premolar",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний первый премоляр",
+   "la": "Dens premolaris primus superior"
+  },
+  "Upper second premolar.l": {
+   "key": "Upper second premolar",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний второй премоляр",
+   "la": "Dens premolaris secundus superior"
+  },
+  "Upper first molar tooth.l": {
+   "key": "Upper first molar tooth",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний первый моляр",
+   "la": "Dens molaris primus superior"
+  },
+  "Upper second molar tooth.l": {
+   "key": "Upper second molar tooth",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Верхний второй моляр",
+   "la": "Dens molaris secundus superior"
+  },
+  "Lower first premolar.l": {
+   "key": "Lower first premolar",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний первый премоляр",
+   "la": "Dens premolaris primus inferior"
+  },
+  "Lower second premolar.l": {
+   "key": "Lower second premolar",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний второй премоляр",
+   "la": "Dens premolaris secundus inferior"
+  },
+  "Lower first molar tooth.l": {
+   "key": "Lower first molar tooth",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний первый моляр",
+   "la": "Dens molaris primus inferior"
+  },
+  "Lower second molar tooth.l": {
+   "key": "Lower second molar tooth",
+   "side": "l",
+   "region": "teeth",
+   "layer": "bones",
+   "ru": "Нижний второй моляр",
+   "la": "Dens molaris secundus inferior"
+  },
+  "Major alar cartilage.l": {
+   "key": "Major alar cartilage",
+   "side": "l",
+   "region": "cartilage",
+   "layer": "bones",
+   "ru": "Большой хрящ крыла носа",
+   "la": "Cartilago alaris major"
+  },
+  "Lateral process of nasal septal cartilage.l": {
+   "key": "Lateral process of nasal septal cartilage",
+   "side": "l",
+   "region": "cartilage",
+   "layer": "bones",
+   "ru": "Латеральный отросток хряща перегородки носа",
+   "la": "Processus lateralis cartilaginis septi nasi"
+  },
+  "Arytenoid cartilage.l": {
+   "key": "Arytenoid cartilage",
+   "side": "l",
+   "region": "cartilage",
+   "layer": "bones",
+   "ru": "Черпаловидный хрящ",
+   "la": "Cartilago arytenoidea"
+  },
+  "Corniculate cartilage.l": {
+   "key": "Corniculate cartilage",
+   "side": "l",
+   "region": "cartilage",
+   "layer": "bones",
+   "ru": "Рожковидный хрящ",
+   "la": "Cartilago corniculata"
+  },
+  "Fifth rib.l": {
+   "key": "Fifth rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "V ребро",
+   "la": "Costa V"
+  },
+  "First rib.l": {
+   "key": "First rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "I ребро",
+   "la": "Costa I"
+  },
+  "Fourth rib.l": {
+   "key": "Fourth rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "IV ребро",
+   "la": "Costa IV"
+  },
+  "Second rib.l": {
+   "key": "Second rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "II ребро",
+   "la": "Costa II"
+  },
+  "Seventh rib.l": {
+   "key": "Seventh rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "VII ребро",
+   "la": "Costa VII"
+  },
+  "Sixth rib.l": {
+   "key": "Sixth rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "VI ребро",
+   "la": "Costa VI"
+  },
+  "Third rib.l": {
+   "key": "Third rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "III ребро",
+   "la": "Costa III"
+  },
+  "Eleventh rib.l": {
+   "key": "Eleventh rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "XI ребро",
+   "la": "Costa XI"
+  },
+  "Twelfth rib.l": {
+   "key": "Twelfth rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "XII ребро",
+   "la": "Costa XII"
+  },
+  "Ninth rib.l": {
+   "key": "Ninth rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "IX ребро",
+   "la": "Costa IX"
+  },
+  "Tenth rib.l": {
+   "key": "Tenth rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "X ребро",
+   "la": "Costa X"
+  },
+  "Costal cartilage of first rib.l": {
+   "key": "Costal cartilage of first rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ I ребра",
+   "la": "Cartilago costalis costae I"
+  },
+  "Costal cartilage of second rib.l": {
+   "key": "Costal cartilage of second rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ II ребра",
+   "la": "Cartilago costalis costae II"
+  },
+  "Costal cartilage of third rib.l": {
+   "key": "Costal cartilage of third rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ III ребра",
+   "la": "Cartilago costalis costae III"
+  },
+  "Costal cartilage of fourth rib.l": {
+   "key": "Costal cartilage of fourth rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ IV ребра",
+   "la": "Cartilago costalis costae IV"
+  },
+  "Costal cartilage of fifth rib.l": {
+   "key": "Costal cartilage of fifth rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ V ребра",
+   "la": "Cartilago costalis costae V"
+  },
+  "Costal cartilage of sixth rib.l": {
+   "key": "Costal cartilage of sixth rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ VI ребра",
+   "la": "Cartilago costalis costae VI"
+  },
+  "Costal cartilage of seventh rib.l": {
+   "key": "Costal cartilage of seventh rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ VII ребра",
+   "la": "Cartilago costalis costae VII"
+  },
+  "Costal cartilage of eighth rib.l": {
+   "key": "Costal cartilage of eighth rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ VIII ребра",
+   "la": "Cartilago costalis costae VIII"
+  },
+  "Costal cartilage of tenth rib.l": {
+   "key": "Costal cartilage of tenth rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ X ребра",
+   "la": "Cartilago costalis costae X"
+  },
+  "Costal cartilage of ninth rib.l": {
+   "key": "Costal cartilage of ninth rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "Рёберный хрящ IX ребра",
+   "la": "Cartilago costalis costae IX"
+  },
+  "Clavicle.l": {
+   "key": "Clavicle",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Ключица",
+   "la": "Clavicula"
+  },
+  "Humerus.l": {
+   "key": "Humerus",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Плечевая кость",
+   "la": "Humerus"
+  },
+  "Patella.l": {
+   "key": "Patella",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Надколенник",
+   "la": "Patella"
+  },
+  "Talus.l": {
+   "key": "Talus",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Таранная кость",
+   "la": "Talus"
+  },
+  "Calcaneus.l": {
+   "key": "Calcaneus",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Пяточная кость",
+   "la": "Calcaneus"
+  },
+  "Navicular bone.l": {
+   "key": "Navicular bone",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Ладьевидная кость стопы",
+   "la": "Os naviculare"
+  },
+  "Cuboid bone.l": {
+   "key": "Cuboid bone",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Кубовидная кость",
+   "la": "Os cuboideum"
+  },
+  "Intermediate cuneiform bone.l": {
+   "key": "Intermediate cuneiform bone",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Промежуточная клиновидная кость",
+   "la": "Os cuneiforme intermedium"
+  },
+  "Lateral cuneiform bone.l": {
+   "key": "Lateral cuneiform bone",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Латеральная клиновидная кость",
+   "la": "Os cuneiforme laterale"
+  },
+  "Medial cuneiform bone.l": {
+   "key": "Medial cuneiform bone",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Медиальная клиновидная кость",
+   "la": "Os cuneiforme mediale"
+  },
+  "First metatarsal bone.l": {
+   "key": "First metatarsal bone",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "I плюсневая кость",
+   "la": "Os metatarsi I"
+  },
+  "Fifth metatarsal bone.l": {
+   "key": "Fifth metatarsal bone",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "V плюсневая кость",
+   "la": "Os metatarsi V"
+  },
+  "Second metatarsal bone.l": {
+   "key": "Second metatarsal bone",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "II плюсневая кость",
+   "la": "Os metatarsi II"
+  },
+  "Third metatarsal bone.l": {
+   "key": "Third metatarsal bone",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "III плюсневая кость",
+   "la": "Os metatarsi III"
+  },
+  "Fourth metatarsal bone.l": {
+   "key": "Fourth metatarsal bone",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "IV плюсневая кость",
+   "la": "Os metatarsi IV"
+  },
+  "Distal phalanx of fifth finger of foot.l": {
+   "key": "Distal phalanx of fifth finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Дистальная фаланга V пальца стопы",
+   "la": "Phalanx distalis digiti V pedis"
+  },
+  "Distal phalanx of first finger of foot.l": {
+   "key": "Distal phalanx of first finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Дистальная фаланга I пальца стопы",
+   "la": "Phalanx distalis digiti I pedis"
+  },
+  "Distal phalanx of fourth finger of foot.l": {
+   "key": "Distal phalanx of fourth finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Дистальная фаланга IV пальца стопы",
+   "la": "Phalanx distalis digiti IV pedis"
+  },
+  "Distal phalanx of second finger of foot.l": {
+   "key": "Distal phalanx of second finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Дистальная фаланга II пальца стопы",
+   "la": "Phalanx distalis digiti II pedis"
+  },
+  "Distal phalanx of third finger of foot.l": {
+   "key": "Distal phalanx of third finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Дистальная фаланга III пальца стопы",
+   "la": "Phalanx distalis digiti III pedis"
+  },
+  "Middle phalanx of second finger of foot.l": {
+   "key": "Middle phalanx of second finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Средняя фаланга II пальца стопы",
+   "la": "Phalanx media digiti II pedis"
+  },
+  "Middle phalanx of third finger of foot.l": {
+   "key": "Middle phalanx of third finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Средняя фаланга III пальца стопы",
+   "la": "Phalanx media digiti III pedis"
+  },
+  "Middle phalanx of fourth finger of foot.l": {
+   "key": "Middle phalanx of fourth finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Средняя фаланга IV пальца стопы",
+   "la": "Phalanx media digiti IV pedis"
+  },
+  "Middle phalanx of fifth finger of foot.l": {
+   "key": "Middle phalanx of fifth finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Средняя фаланга V пальца стопы",
+   "la": "Phalanx media digiti V pedis"
+  },
+  "Proximal phalanx of first finger of foot.l": {
+   "key": "Proximal phalanx of first finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга I пальца стопы",
+   "la": "Phalanx proximalis digiti I pedis"
+  },
+  "Proximal phalanx of second finger of foot.l": {
+   "key": "Proximal phalanx of second finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга II пальца стопы",
+   "la": "Phalanx proximalis digiti II pedis"
+  },
+  "Proximal phalanx of third finger of foot.l": {
+   "key": "Proximal phalanx of third finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга III пальца стопы",
+   "la": "Phalanx proximalis digiti III pedis"
+  },
+  "Proximal phalanx of fourth finger of foot.l": {
+   "key": "Proximal phalanx of fourth finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга IV пальца стопы",
+   "la": "Phalanx proximalis digiti IV pedis"
+  },
+  "Proximal phalanx of fifth finger of foot.l": {
+   "key": "Proximal phalanx of fifth finger of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга V пальца стопы",
+   "la": "Phalanx proximalis digiti V pedis"
+  },
+  "Sesamoid bones of foot.l": {
+   "key": "Sesamoid bones of foot",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Сесамовидные кости стопы",
+   "la": "Ossa sesamoidea pedis"
+  },
+  "Distal phalanx of first finger of hand.l": {
+   "key": "Distal phalanx of first finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Дистальная фаланга I пальца кисти",
+   "la": "Phalanx distalis digiti I manus"
+  },
+  "Distal phalanx of second finger of hand.l": {
+   "key": "Distal phalanx of second finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Дистальная фаланга II пальца кисти",
+   "la": "Phalanx distalis digiti II manus"
+  },
+  "Distal phalanx of third finger of hand.l": {
+   "key": "Distal phalanx of third finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Дистальная фаланга III пальца кисти",
+   "la": "Phalanx distalis digiti III manus"
+  },
+  "Distal phalanx of fourth finger of hand.l": {
+   "key": "Distal phalanx of fourth finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Дистальная фаланга IV пальца кисти",
+   "la": "Phalanx distalis digiti IV manus"
+  },
+  "Distal phalanx of fifth finger of hand.l": {
+   "key": "Distal phalanx of fifth finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Дистальная фаланга V пальца кисти",
+   "la": "Phalanx distalis digiti V manus"
+  },
+  "Middle phalanx of second finger of hand.l": {
+   "key": "Middle phalanx of second finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Средняя фаланга II пальца кисти",
+   "la": "Phalanx media digiti II manus"
+  },
+  "Middle phalanx of third finger of hand.l": {
+   "key": "Middle phalanx of third finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Средняя фаланга III пальца кисти",
+   "la": "Phalanx media digiti III manus"
+  },
+  "Middle phalanx of fourth finger of hand.l": {
+   "key": "Middle phalanx of fourth finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Средняя фаланга IV пальца кисти",
+   "la": "Phalanx media digiti IV manus"
+  },
+  "Middle phalanx of fifth finger of hand.l": {
+   "key": "Middle phalanx of fifth finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Средняя фаланга V пальца кисти",
+   "la": "Phalanx media digiti V manus"
+  },
+  "Proximal phalanx of first finger of hand.l": {
+   "key": "Proximal phalanx of first finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга I пальца кисти",
+   "la": "Phalanx proximalis digiti I manus"
+  },
+  "Proximal phalanx of second finger of hand.l": {
+   "key": "Proximal phalanx of second finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга II пальца кисти",
+   "la": "Phalanx proximalis digiti II manus"
+  },
+  "Proximal phalanx of third finger of hand.l": {
+   "key": "Proximal phalanx of third finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга III пальца кисти",
+   "la": "Phalanx proximalis digiti III manus"
+  },
+  "Proximal phalanx of fourth finger of hand.l": {
+   "key": "Proximal phalanx of fourth finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга IV пальца кисти",
+   "la": "Phalanx proximalis digiti IV manus"
+  },
+  "Proximal phalanx of fifth finger of hand.l": {
+   "key": "Proximal phalanx of fifth finger of hand",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Проксимальная фаланга V пальца кисти",
+   "la": "Phalanx proximalis digiti V manus"
+  },
+  "First metacarpal bone.l": {
+   "key": "First metacarpal bone",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "I пястная кость",
+   "la": "Os metacarpi I"
+  },
+  "Second metacarpal bone.l": {
+   "key": "Second metacarpal bone",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "II пястная кость",
+   "la": "Os metacarpi II"
+  },
+  "Third metacarpal bone.l": {
+   "key": "Third metacarpal bone",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "III пястная кость",
+   "la": "Os metacarpi III"
+  },
+  "Fourth metacarpal bone.l": {
+   "key": "Fourth metacarpal bone",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "IV пястная кость",
+   "la": "Os metacarpi IV"
+  },
+  "Fifth metacarpal bone.l": {
+   "key": "Fifth metacarpal bone",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "V пястная кость",
+   "la": "Os metacarpi V"
+  },
+  "Capitate bone.l": {
+   "key": "Capitate bone",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Головчатая кость",
+   "la": "Os capitatum"
+  },
+  "Hamate bone.l": {
+   "key": "Hamate bone",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Крючковидная кость",
+   "la": "Os hamatum"
+  },
+  "Lunate bone.l": {
+   "key": "Lunate bone",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Полулунная кость",
+   "la": "Os lunatum"
+  },
+  "Pisiform bone.l": {
+   "key": "Pisiform bone",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Гороховидная кость",
+   "la": "Os pisiforme"
+  },
+  "Scaphoid bone.l": {
+   "key": "Scaphoid bone",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Ладьевидная кость",
+   "la": "Os scaphoideum"
+  },
+  "Trapezium bone.l": {
+   "key": "Trapezium bone",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Кость-трапеция",
+   "la": "Os trapezium"
+  },
+  "Trapezoid bone.l": {
+   "key": "Trapezoid bone",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Трапециевидная кость",
+   "la": "Os trapezoideum"
+  },
+  "Triquetrum bone.l": {
+   "key": "Triquetrum bone",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Трёхгранная кость",
+   "la": "Os triquetrum"
+  },
+  "Scapula.l": {
+   "key": "Scapula",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Лопатка",
+   "la": "Scapula"
+  },
+  "Radius.l": {
+   "key": "Radius",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Лучевая кость",
+   "la": "Radius"
+  },
+  "Ulna.l": {
+   "key": "Ulna",
+   "side": "l",
+   "region": "upper",
+   "layer": "bones",
+   "ru": "Локтевая кость",
+   "la": "Ulna"
+  },
+  "Femur.l": {
+   "key": "Femur",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Бедренная кость",
+   "la": "Os femoris"
+  },
+  "Hip bone.l": {
+   "key": "Hip bone",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Тазовая кость",
+   "la": "Os coxae"
+  },
+  "Tibia.l": {
+   "key": "Tibia",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Большеберцовая кость",
+   "la": "Tibia"
+  },
+  "Fibula.l": {
+   "key": "Fibula",
+   "side": "l",
+   "region": "lower",
+   "layer": "bones",
+   "ru": "Малоберцовая кость",
+   "la": "Fibula"
+  },
+  "Eighth rib.l": {
+   "key": "Eighth rib",
+   "side": "l",
+   "region": "thorax",
+   "layer": "bones",
+   "ru": "VIII ребро",
+   "la": "Costa VIII"
+  }
+ }
+}

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тренажёр для студентов — анатомия 3D</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+    "three": "./vendor/three/three.module.js",
+    "three/addons/": "./vendor/three/addons/"
+} }
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="brand-la">Тренажёр для студентов</span>
+    <span class="brand-ru">анатомия 3D: кости, мышцы, латынь</span>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" class="tab" data-mode="atlas" aria-selected="true">Атлас</button>
+    <button role="tab" class="tab" data-mode="quiz" aria-selected="false">Тренажёр латыни</button>
+  </nav>
+  <button class="about-btn" id="aboutBtn">Об источниках</button>
+</header>
+
+<main class="layout">
+  <!-- АТЛАС -->
+  <aside class="panel" id="atlasPanel">
+    <div class="layers" aria-label="Слои модели">
+      <div class="sex-row">
+        <span class="layer-name plain">Модель</span>
+        <span class="seg sex-switch" role="group" aria-label="Мужская или женская модель">
+          <button data-sex="m" aria-pressed="true">Мужская</button><button data-sex="f" aria-pressed="false">Женская</button>
+        </span>
+      </div>
+      <p class="sex-note" id="sexNote" hidden>Скелет и мышцы — мужские. Женские органы и молочные железы взяты из другого атласа
+        и подогнаны по размеру: их положение схематично.</p>
+      <div class="layer-row" data-layer="bones">
+        <span class="layer-name">Кости</span>
+        <span class="seg" role="group" aria-label="Кости">
+          <button data-mode="off" aria-pressed="false">Нет</button><button data-mode="ghost" aria-pressed="false">Прозрачные</button><button data-mode="on" aria-pressed="true">Да</button>
+        </span>
+      </div>
+      <div class="layer-row" data-layer="muscles">
+        <span class="layer-name">Мышцы</span>
+        <span class="seg" role="group" aria-label="Мышцы">
+          <button data-mode="off" aria-pressed="true">Нет</button><button data-mode="ghost" aria-pressed="false">Прозрачные</button><button data-mode="on" aria-pressed="false">Да</button>
+        </span>
+      </div>
+      <div class="layer-row" data-layer="repro">
+        <span class="layer-name">Половые органы</span>
+        <span class="seg" role="group" aria-label="Половые органы">
+          <button data-mode="off" aria-pressed="true">Нет</button><button data-mode="ghost" aria-pressed="false">Прозрачные</button><button data-mode="on" aria-pressed="false">Да</button>
+        </span>
+      </div>
+    </div>
+    <label class="search">
+      <span class="sr">Поиск по названию</span>
+      <input id="search" type="search" placeholder="Поиск: «бедренная» или «deltoideus»" autocomplete="off">
+    </label>
+    <div class="lang-switch" role="radiogroup" aria-label="Порядок названий в списке">
+      <button class="chip" data-first="la" aria-pressed="true">Сначала латынь</button>
+      <button class="chip" data-first="ru" aria-pressed="false">Сначала русский</button>
+    </div>
+    <div id="regionList" class="regions"></div>
+  </aside>
+
+  <!-- ТРЕНАЖЁР -->
+  <aside class="panel" id="quizPanel" hidden>
+    <h2 class="panel-h">Что тренируем</h2>
+    <div class="quiz-modes">
+      <label class="radio"><input type="radio" name="qmode" value="name" checked>
+        <span><b>Назови</b><small>кость или мышца подсвечена — выберите латинское название</small></span></label>
+      <label class="radio"><input type="radio" name="qmode" value="find">
+        <span><b>Найди на модели</b><small>дано латинское название — нажмите на модели</small></span></label>
+    </div>
+    <h2 class="panel-h">Отделы</h2>
+    <div id="quizRegions" class="quiz-regions"></div>
+    <button class="primary" id="quizStart">Начать</button>
+    <div class="score" id="score" hidden>
+      <div><span class="score-num" id="scoreRight">0</span> верно из <span id="scoreTotal">0</span></div>
+      <div class="score-sub">Осталось вопросов: <span id="scoreLeft">0</span>. Ошибки повторяются в конце.</div>
+    </div>
+  </aside>
+
+  <section class="stage" id="stage">
+    <canvas id="view" aria-label="3D-модель скелета и мышц. Вращение — перетаскивание, масштаб — колесо мыши."></canvas>
+    <div class="loading" id="loading">Загружаю модель скелета…</div>
+    <div class="layer-loading" id="layerLoading" hidden></div>
+
+    <div class="view-tools" id="viewTools">
+      <button id="resetView" title="Показать всю модель">Вся модель</button>
+      <button id="isolateBtn" disabled>Только выбранная</button>
+      <button id="hideBtn" disabled>Скрыть выбранную</button>
+      <button id="showAllBtn">Показать всё</button>
+    </div>
+
+    <!-- Бирка препарата -->
+    <article class="tag" id="tag" hidden aria-live="polite">
+      <span class="tag-hole" aria-hidden="true"></span>
+      <p class="tag-la" id="tagLa"></p>
+      <p class="tag-ru" id="tagRu"></p>
+      <p class="tag-meta" id="tagMeta"></p>
+    </article>
+
+    <!-- Вопрос тренажёра -->
+    <div class="quiz-card" id="quizCard" hidden aria-live="polite">
+      <p class="quiz-q" id="quizQ"></p>
+      <p class="quiz-target" id="quizTarget"></p>
+      <div class="quiz-options" id="quizOptions"></div>
+      <p class="quiz-feedback" id="quizFeedback"></p>
+      <div class="quiz-actions">
+        <button id="quizHint">Подсказка</button>
+        <button id="quizSkip">Не знаю</button>
+        <button class="primary" id="quizNext" hidden>Дальше</button>
+      </div>
+    </div>
+
+    <div class="hover-label" id="hoverLabel" hidden></div>
+    <p class="hint-line">Вращение — перетащить · масштаб — колесо или два пальца · выбрать — нажать на кость или мышцу</p>
+  </section>
+</main>
+
+<dialog id="about">
+  <h2>Источники</h2>
+  <p>3D-модель: <b>Z-Anatomy — The libre 3D atlas of anatomy</b>, лицензия CC BY-SA 4.0, на основе
+    <b>BodyParts3D</b> (© The Database Center for Life Science, CC BY-SA 2.1 Japan).</p>
+  <p>Латинские названия — по Международной анатомической терминологии. Русские названия и латынь
+    для сайта сведены заново; если найдёте ошибку, сообщите составителю.</p>
+  <p>Слой мышц: модель упрощена для быстрой работы в браузере, сухожильные влагалища, синовиальные сумки и фасции не показаны.
+    Названия мышц составлены заново и ждут проверки преподавателем.</p>
+  <p>Женские половые органы и молочные железы: <b>Human Reference Atlas</b> (HuBMAP, NIH; на основе Visible Human Project,
+    National Library of Medicine), лицензия CC BY 4.0. Модели упрощены и перенесены на мужской скелет Z-Anatomy:
+    масштаб подобран по тазу и грудным позвонкам, поэтому положение органов <b>схематичное</b>.</p>
+  <p>Сайт для внутреннего учебного использования. 3D-движок: three.js (MIT).</p>
+  <form method="dialog"><button class="primary">Закрыть</button></form>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
