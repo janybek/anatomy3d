@@ -4,49 +4,57 @@
    "key": "m_head",
    "ru": "Мышцы головы",
    "la": "Musculi capitis",
-   "layer": "muscles"
+   "layer": "muscles",
+   "en": "Muscles of head"
   },
   {
    "key": "m_neck",
    "ru": "Мышцы шеи",
    "la": "Musculi colli",
-   "layer": "muscles"
+   "layer": "muscles",
+   "en": "Muscles of neck"
   },
   {
    "key": "m_back",
    "ru": "Мышцы спины",
    "la": "Musculi dorsi",
-   "layer": "muscles"
+   "layer": "muscles",
+   "en": "Muscles of back"
   },
   {
    "key": "m_thorax",
    "ru": "Мышцы груди",
    "la": "Musculi thoracis",
-   "layer": "muscles"
+   "layer": "muscles",
+   "en": "Muscles of thorax"
   },
   {
    "key": "m_abdomen",
    "ru": "Мышцы живота",
    "la": "Musculi abdominis",
-   "layer": "muscles"
+   "layer": "muscles",
+   "en": "Muscles of abdomen"
   },
   {
    "key": "m_perineum",
    "ru": "Мышцы промежности",
    "la": "Musculi perinei",
-   "layer": "muscles"
+   "layer": "muscles",
+   "en": "Muscles of perineum"
   },
   {
    "key": "m_upper",
    "ru": "Мышцы верхней конечности",
    "la": "Musculi membri superioris",
-   "layer": "muscles"
+   "layer": "muscles",
+   "en": "Muscles of upper limb"
   },
   {
    "key": "m_lower",
    "ru": "Мышцы нижней конечности",
    "la": "Musculi membri inferioris",
-   "layer": "muscles"
+   "layer": "muscles",
+   "en": "Muscles of lower limb"
   }
  ],
  "order": [
@@ -311,7 +319,8 @@
    ],
    "ru": "Латеральная прямая мышца глаза",
    "la": "M. rectus lateralis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lateral rectus muscle"
   },
   "Lateral rectus muscle.r": {
    "key": "Lateral rectus muscle",
@@ -326,7 +335,8 @@
    ],
    "ru": "Латеральная прямая мышца глаза",
    "la": "M. rectus lateralis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lateral rectus muscle"
   },
   "Superior oblique muscle.l": {
    "key": "Superior oblique muscle",
@@ -341,7 +351,8 @@
    ],
    "ru": "Верхняя косая мышца глаза",
    "la": "M. obliquus superior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superior oblique muscle"
   },
   "Superior oblique muscle.r": {
    "key": "Superior oblique muscle",
@@ -356,7 +367,8 @@
    ],
    "ru": "Верхняя косая мышца глаза",
    "la": "M. obliquus superior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superior oblique muscle"
   },
   "Common tendinous ring.r": {
    "key": "Common tendinous ring",
@@ -371,7 +383,8 @@
    ],
    "ru": "Общее сухожильное кольцо",
    "la": "Anulus tendineus communis",
-   "kind": "t"
+   "kind": "t",
+   "en": "Common tendinous ring"
   },
   "Inferior oblique muscle.r": {
    "key": "Inferior oblique muscle",
@@ -386,7 +399,8 @@
    ],
    "ru": "Нижняя косая мышца глаза",
    "la": "M. obliquus inferior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Inferior oblique muscle"
   },
   "Inferior rectus muscle.r": {
    "key": "Inferior rectus muscle",
@@ -401,7 +415,8 @@
    ],
    "ru": "Нижняя прямая мышца глаза",
    "la": "M. rectus inferior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Inferior rectus muscle"
   },
   "Inferior tarsus.r": {
    "key": "Inferior tarsus",
@@ -416,7 +431,8 @@
    ],
    "ru": "Хрящ нижнего века",
    "la": "Tarsus inferior",
-   "kind": "t"
+   "kind": "t",
+   "en": "Inferior tarsus"
   },
   "Levator palpebrae superioris.r": {
    "key": "Levator palpebrae superioris",
@@ -431,7 +447,8 @@
    ],
    "ru": "Мышца, поднимающая верхнее веко",
    "la": "M. levator palpebrae superioris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levator palpebrae superioris"
   },
   "Medial rectus muscle.r": {
    "key": "Medial rectus muscle",
@@ -446,7 +463,8 @@
    ],
    "ru": "Медиальная прямая мышца глаза",
    "la": "M. rectus medialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Medial rectus muscle"
   },
   "Superior rectus muscle.r": {
    "key": "Superior rectus muscle",
@@ -461,7 +479,8 @@
    ],
    "ru": "Верхняя прямая мышца глаза",
    "la": "M. rectus superior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superior rectus muscle"
   },
   "Superior tarsus.r": {
    "key": "Superior tarsus",
@@ -476,7 +495,8 @@
    ],
    "ru": "Хрящ верхнего века",
    "la": "Tarsus superior",
-   "kind": "t"
+   "kind": "t",
+   "en": "Superior tarsus"
   },
   "Trochlea of superior oblique muscle.r": {
    "key": "Trochlea of superior oblique muscle",
@@ -491,7 +511,8 @@
    ],
    "ru": "Блок верхней косой мышцы глаза",
    "la": "Trochlea m. obliqui superioris",
-   "kind": "t"
+   "kind": "t",
+   "en": "Trochlea of superior oblique muscle"
   },
   "Common tendinous ring.l": {
    "key": "Common tendinous ring",
@@ -506,7 +527,8 @@
    ],
    "ru": "Общее сухожильное кольцо",
    "la": "Anulus tendineus communis",
-   "kind": "t"
+   "kind": "t",
+   "en": "Common tendinous ring"
   },
   "Inferior oblique muscle.l": {
    "key": "Inferior oblique muscle",
@@ -521,7 +543,8 @@
    ],
    "ru": "Нижняя косая мышца глаза",
    "la": "M. obliquus inferior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Inferior oblique muscle"
   },
   "Inferior rectus muscle.l": {
    "key": "Inferior rectus muscle",
@@ -536,7 +559,8 @@
    ],
    "ru": "Нижняя прямая мышца глаза",
    "la": "M. rectus inferior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Inferior rectus muscle"
   },
   "Inferior tarsus.l": {
    "key": "Inferior tarsus",
@@ -551,7 +575,8 @@
    ],
    "ru": "Хрящ нижнего века",
    "la": "Tarsus inferior",
-   "kind": "t"
+   "kind": "t",
+   "en": "Inferior tarsus"
   },
   "Levator palpebrae superioris.l": {
    "key": "Levator palpebrae superioris",
@@ -566,7 +591,8 @@
    ],
    "ru": "Мышца, поднимающая верхнее веко",
    "la": "M. levator palpebrae superioris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levator palpebrae superioris"
   },
   "Medial rectus muscle.l": {
    "key": "Medial rectus muscle",
@@ -581,7 +607,8 @@
    ],
    "ru": "Медиальная прямая мышца глаза",
    "la": "M. rectus medialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Medial rectus muscle"
   },
   "Superior rectus muscle.l": {
    "key": "Superior rectus muscle",
@@ -596,7 +623,8 @@
    ],
    "ru": "Верхняя прямая мышца глаза",
    "la": "M. rectus superior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superior rectus muscle"
   },
   "Superior tarsus.l": {
    "key": "Superior tarsus",
@@ -611,7 +639,8 @@
    ],
    "ru": "Хрящ верхнего века",
    "la": "Tarsus superior",
-   "kind": "t"
+   "kind": "t",
+   "en": "Superior tarsus"
   },
   "Trochlea of superior oblique muscle.l": {
    "key": "Trochlea of superior oblique muscle",
@@ -626,7 +655,8 @@
    ],
    "ru": "Блок верхней косой мышцы глаза",
    "la": "Trochlea m. obliqui superioris",
-   "kind": "t"
+   "kind": "t",
+   "en": "Trochlea of superior oblique muscle"
   },
   "Frontalis muscle.r": {
    "key": "Frontalis muscle",
@@ -641,7 +671,8 @@
    ],
    "ru": "Лобное брюшко затылочно-лобной мышцы",
    "la": "Venter frontalis m. occipitofrontalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Frontalis muscle"
   },
   "Occipitalis muscle.r": {
    "key": "Occipitalis muscle",
@@ -656,7 +687,8 @@
    ],
    "ru": "Затылочное брюшко затылочно-лобной мышцы",
    "la": "Venter occipitalis m. occipitofrontalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Occipitalis muscle"
   },
   "Epicranial aponeurosis.r": {
    "key": "Epicranial aponeurosis",
@@ -671,7 +703,8 @@
    ],
    "ru": "Сухожильный шлем (надчерепной апоневроз)",
    "la": "Galea aponeurotica",
-   "kind": "t"
+   "kind": "t",
+   "en": "Epicranial aponeurosis"
   },
   "Frontalis muscle.l": {
    "key": "Frontalis muscle",
@@ -686,7 +719,8 @@
    ],
    "ru": "Лобное брюшко затылочно-лобной мышцы",
    "la": "Venter frontalis m. occipitofrontalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Frontalis muscle"
   },
   "Occipitalis muscle.l": {
    "key": "Occipitalis muscle",
@@ -701,7 +735,8 @@
    ],
    "ru": "Затылочное брюшко затылочно-лобной мышцы",
    "la": "Venter occipitalis m. occipitofrontalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Occipitalis muscle"
   },
   "Epicranial aponeurosis.l": {
    "key": "Epicranial aponeurosis",
@@ -716,7 +751,8 @@
    ],
    "ru": "Сухожильный шлем (надчерепной апоневроз)",
    "la": "Galea aponeurotica",
-   "kind": "t"
+   "kind": "t",
+   "en": "Epicranial aponeurosis"
   },
   "Temporoparietalis muscle.r": {
    "key": "Temporoparietalis muscle",
@@ -731,7 +767,8 @@
    ],
    "ru": "Височно-теменная мышца",
    "la": "M. temporoparietalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Temporoparietalis muscle"
   },
   "Temporoparietalis muscle.l": {
    "key": "Temporoparietalis muscle",
@@ -746,7 +783,8 @@
    ],
    "ru": "Височно-теменная мышца",
    "la": "M. temporoparietalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Temporoparietalis muscle"
   },
   "Nasalis muscle.r": {
    "key": "Nasalis muscle",
@@ -761,7 +799,8 @@
    ],
    "ru": "Носовая мышца",
    "la": "M. nasalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Nasalis muscle"
   },
   "Nasalis muscle.l": {
    "key": "Nasalis muscle",
@@ -776,7 +815,8 @@
    ],
    "ru": "Носовая мышца",
    "la": "M. nasalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Nasalis muscle"
   },
   "Orbital part of orbicularis oculi.r": {
    "key": "Orbital part of orbicularis oculi",
@@ -791,7 +831,8 @@
    ],
    "ru": "Глазничная часть круговой мышцы глаза",
    "la": "Pars orbitalis m. orbicularis oculi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Orbital part of orbicularis oculi"
   },
   "Palpebral part of orbicularis oculi.r": {
    "key": "Palpebral part of orbicularis oculi",
@@ -806,7 +847,8 @@
    ],
    "ru": "Вековая часть круговой мышцы глаза",
    "la": "Pars palpebralis m. orbicularis oculi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Palpebral part of orbicularis oculi"
   },
   "Orbital part of orbicularis oculi.l": {
    "key": "Orbital part of orbicularis oculi",
@@ -821,7 +863,8 @@
    ],
    "ru": "Глазничная часть круговой мышцы глаза",
    "la": "Pars orbitalis m. orbicularis oculi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Orbital part of orbicularis oculi"
   },
   "Palpebral part of orbicularis oculi.l": {
    "key": "Palpebral part of orbicularis oculi",
@@ -836,7 +879,8 @@
    ],
    "ru": "Вековая часть круговой мышцы глаза",
    "la": "Pars palpebralis m. orbicularis oculi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Palpebral part of orbicularis oculi"
   },
   "Orbicularis oris muscle.r": {
    "key": "Orbicularis oris muscle",
@@ -851,7 +895,8 @@
    ],
    "ru": "Круговая мышца рта",
    "la": "M. orbicularis oris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Orbicularis oris muscle"
   },
   "Orbicularis oris muscle.l": {
    "key": "Orbicularis oris muscle",
@@ -866,7 +911,8 @@
    ],
    "ru": "Круговая мышца рта",
    "la": "M. orbicularis oris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Orbicularis oris muscle"
   },
   "Zygomaticus major muscle.r": {
    "key": "Zygomaticus major muscle",
@@ -881,7 +927,8 @@
    ],
    "ru": "Большая скуловая мышца",
    "la": "M. zygomaticus major",
-   "kind": "m"
+   "kind": "m",
+   "en": "Zygomaticus major muscle"
   },
   "Corrugator supercilii.r": {
    "key": "Corrugator supercilii",
@@ -896,7 +943,8 @@
    ],
    "ru": "Мышца, сморщивающая бровь",
    "la": "M. corrugator supercilii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Corrugator supercilii"
   },
   "Depressor anguli oris.r": {
    "key": "Depressor anguli oris",
@@ -911,7 +959,8 @@
    ],
    "ru": "Мышца, опускающая угол рта",
    "la": "M. depressor anguli oris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Depressor anguli oris"
   },
   "Depressor labii inferioris.r": {
    "key": "Depressor labii inferioris",
@@ -926,7 +975,8 @@
    ],
    "ru": "Мышца, опускающая нижнюю губу",
    "la": "M. depressor labii inferioris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Depressor labii inferioris"
   },
   "Levator anguli oris.r": {
    "key": "Levator anguli oris",
@@ -941,7 +991,8 @@
    ],
    "ru": "Мышца, поднимающая угол рта",
    "la": "M. levator anguli oris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levator anguli oris"
   },
   "Procerus muscle.r": {
    "key": "Procerus muscle",
@@ -956,7 +1007,8 @@
    ],
    "ru": "Мышца гордецов",
    "la": "M. procerus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Procerus muscle"
   },
   "Risorius muscle.r": {
    "key": "Risorius muscle",
@@ -971,7 +1023,8 @@
    ],
    "ru": "Мышца смеха",
    "la": "M. risorius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Risorius muscle"
   },
   "Zygomaticus minor muscle.r": {
    "key": "Zygomaticus minor muscle",
@@ -986,7 +1039,8 @@
    ],
    "ru": "Малая скуловая мышца",
    "la": "M. zygomaticus minor",
-   "kind": "m"
+   "kind": "m",
+   "en": "Zygomaticus minor muscle"
   },
   "Levator labii superioris.r": {
    "key": "Levator labii superioris",
@@ -1001,7 +1055,8 @@
    ],
    "ru": "Мышца, поднимающая верхнюю губу",
    "la": "M. levator labii superioris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levator labii superioris"
   },
   "Depressor septi nasi.r": {
    "key": "Depressor septi nasi",
@@ -1016,7 +1071,8 @@
    ],
    "ru": "Мышца, опускающая перегородку носа",
    "la": "M. depressor septi nasi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Depressor septi nasi"
   },
   "Mentalis muscle.r": {
    "key": "Mentalis muscle",
@@ -1031,7 +1087,8 @@
    ],
    "ru": "Подбородочная мышца",
    "la": "M. mentalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Mentalis muscle"
   },
   "Levator nasolabialis.r": {
    "key": "Levator nasolabialis",
@@ -1046,7 +1103,8 @@
    ],
    "ru": "Мышца, поднимающая верхнюю губу и крыло носа",
    "la": "M. levator labii superioris alaeque nasi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levator nasolabialis"
   },
   "Bucinator.r": {
    "key": "Bucinator",
@@ -1061,7 +1119,8 @@
    ],
    "ru": "Щёчная мышца",
    "la": "M. buccinator",
-   "kind": "m"
+   "kind": "m",
+   "en": "Bucinator"
   },
   "Zygomaticus major muscle.l": {
    "key": "Zygomaticus major muscle",
@@ -1076,7 +1135,8 @@
    ],
    "ru": "Большая скуловая мышца",
    "la": "M. zygomaticus major",
-   "kind": "m"
+   "kind": "m",
+   "en": "Zygomaticus major muscle"
   },
   "Corrugator supercilii.l": {
    "key": "Corrugator supercilii",
@@ -1091,7 +1151,8 @@
    ],
    "ru": "Мышца, сморщивающая бровь",
    "la": "M. corrugator supercilii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Corrugator supercilii"
   },
   "Depressor anguli oris.l": {
    "key": "Depressor anguli oris",
@@ -1106,7 +1167,8 @@
    ],
    "ru": "Мышца, опускающая угол рта",
    "la": "M. depressor anguli oris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Depressor anguli oris"
   },
   "Depressor labii inferioris.l": {
    "key": "Depressor labii inferioris",
@@ -1121,7 +1183,8 @@
    ],
    "ru": "Мышца, опускающая нижнюю губу",
    "la": "M. depressor labii inferioris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Depressor labii inferioris"
   },
   "Levator anguli oris.l": {
    "key": "Levator anguli oris",
@@ -1136,7 +1199,8 @@
    ],
    "ru": "Мышца, поднимающая угол рта",
    "la": "M. levator anguli oris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levator anguli oris"
   },
   "Procerus muscle.l": {
    "key": "Procerus muscle",
@@ -1151,7 +1215,8 @@
    ],
    "ru": "Мышца гордецов",
    "la": "M. procerus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Procerus muscle"
   },
   "Risorius muscle.l": {
    "key": "Risorius muscle",
@@ -1166,7 +1231,8 @@
    ],
    "ru": "Мышца смеха",
    "la": "M. risorius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Risorius muscle"
   },
   "Zygomaticus minor muscle.l": {
    "key": "Zygomaticus minor muscle",
@@ -1181,7 +1247,8 @@
    ],
    "ru": "Малая скуловая мышца",
    "la": "M. zygomaticus minor",
-   "kind": "m"
+   "kind": "m",
+   "en": "Zygomaticus minor muscle"
   },
   "Levator labii superioris.l": {
    "key": "Levator labii superioris",
@@ -1196,7 +1263,8 @@
    ],
    "ru": "Мышца, поднимающая верхнюю губу",
    "la": "M. levator labii superioris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levator labii superioris"
   },
   "Depressor septi nasi.l": {
    "key": "Depressor septi nasi",
@@ -1211,7 +1279,8 @@
    ],
    "ru": "Мышца, опускающая перегородку носа",
    "la": "M. depressor septi nasi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Depressor septi nasi"
   },
   "Mentalis muscle.l": {
    "key": "Mentalis muscle",
@@ -1226,7 +1295,8 @@
    ],
    "ru": "Подбородочная мышца",
    "la": "M. mentalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Mentalis muscle"
   },
   "Levator nasolabialis.l": {
    "key": "Levator nasolabialis",
@@ -1241,7 +1311,8 @@
    ],
    "ru": "Мышца, поднимающая верхнюю губу и крыло носа",
    "la": "M. levator labii superioris alaeque nasi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levator nasolabialis"
   },
   "Bucinator.l": {
    "key": "Bucinator",
@@ -1256,7 +1327,8 @@
    ],
    "ru": "Щёчная мышца",
    "la": "M. buccinator",
-   "kind": "m"
+   "kind": "m",
+   "en": "Bucinator"
   },
   "Superficial part of masseter.r": {
    "key": "Superficial part of masseter",
@@ -1271,7 +1343,8 @@
    ],
    "ru": "Поверхностная часть жевательной мышцы",
    "la": "Pars superficialis m. masseteris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superficial part of masseter"
   },
   "Deep part of masseter.r": {
    "key": "Deep part of masseter",
@@ -1286,7 +1359,8 @@
    ],
    "ru": "Глубокая часть жевательной мышцы",
    "la": "Pars profunda m. masseteris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Deep part of masseter"
   },
   "Superficial part of masseter.l": {
    "key": "Superficial part of masseter",
@@ -1301,7 +1375,8 @@
    ],
    "ru": "Поверхностная часть жевательной мышцы",
    "la": "Pars superficialis m. masseteris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superficial part of masseter"
   },
   "Deep part of masseter.l": {
    "key": "Deep part of masseter",
@@ -1316,7 +1391,8 @@
    ],
    "ru": "Глубокая часть жевательной мышцы",
    "la": "Pars profunda m. masseteris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Deep part of masseter"
   },
   "Medial pterygoid muscle.r": {
    "key": "Medial pterygoid muscle",
@@ -1331,7 +1407,8 @@
    ],
    "ru": "Медиальная крыловидная мышца",
    "la": "M. pterygoideus medialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Medial pterygoid muscle"
   },
   "Medial pterygoid muscle.l": {
    "key": "Medial pterygoid muscle",
@@ -1346,7 +1423,8 @@
    ],
    "ru": "Медиальная крыловидная мышца",
    "la": "M. pterygoideus medialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Medial pterygoid muscle"
   },
   "Inferior head of lateral pterygoid muscle.r": {
    "key": "Inferior head of lateral pterygoid muscle",
@@ -1361,7 +1439,8 @@
    ],
    "ru": "Нижняя головка латеральной крыловидной мышцы",
    "la": "Caput inferius m. pterygoidei lateralis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Inferior head of lateral pterygoid muscle"
   },
   "Superior head of lateral pterygoid muscle.r": {
    "key": "Superior head of lateral pterygoid muscle",
@@ -1376,7 +1455,8 @@
    ],
    "ru": "Верхняя головка латеральной крыловидной мышцы",
    "la": "Caput superius m. pterygoidei lateralis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superior head of lateral pterygoid muscle"
   },
   "Inferior head of lateral pterygoid muscle.l": {
    "key": "Inferior head of lateral pterygoid muscle",
@@ -1391,7 +1471,8 @@
    ],
    "ru": "Нижняя головка латеральной крыловидной мышцы",
    "la": "Caput inferius m. pterygoidei lateralis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Inferior head of lateral pterygoid muscle"
   },
   "Superior head of lateral pterygoid muscle.l": {
    "key": "Superior head of lateral pterygoid muscle",
@@ -1406,7 +1487,8 @@
    ],
    "ru": "Верхняя головка латеральной крыловидной мышцы",
    "la": "Caput superius m. pterygoidei lateralis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superior head of lateral pterygoid muscle"
   },
   "Temporalis muscle.r": {
    "key": "Temporalis muscle",
@@ -1421,7 +1503,8 @@
    ],
    "ru": "Височная мышца",
    "la": "M. temporalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Temporalis muscle"
   },
   "Temporalis muscle.l": {
    "key": "Temporalis muscle",
@@ -1436,7 +1519,8 @@
    ],
    "ru": "Височная мышца",
    "la": "M. temporalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Temporalis muscle"
   },
   "Hyoglossus muscle.r": {
    "key": "Hyoglossus muscle",
@@ -1451,7 +1535,8 @@
    ],
    "ru": "Подъязычно-язычная мышца",
    "la": "M. hyoglossus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Hyoglossus muscle"
   },
   "Hyoglossus muscle.l": {
    "key": "Hyoglossus muscle",
@@ -1466,7 +1551,8 @@
    ],
    "ru": "Подъязычно-язычная мышца",
    "la": "M. hyoglossus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Hyoglossus muscle"
   },
   "Genioglossus muscle.r": {
    "key": "Genioglossus muscle",
@@ -1481,7 +1567,8 @@
    ],
    "ru": "Подбородочно-язычная мышца",
    "la": "M. genioglossus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Genioglossus muscle"
   },
   "Genioglossus muscle.l": {
    "key": "Genioglossus muscle",
@@ -1496,7 +1583,8 @@
    ],
    "ru": "Подбородочно-язычная мышца",
    "la": "M. genioglossus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Genioglossus muscle"
   },
   "Palatopharyngeus muscle.r": {
    "key": "Palatopharyngeus muscle",
@@ -1511,7 +1599,8 @@
    ],
    "ru": "Нёбно-глоточная мышца",
    "la": "M. palatopharyngeus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Palatopharyngeus muscle"
   },
   "Palatopharyngeus muscle.l": {
    "key": "Palatopharyngeus muscle",
@@ -1526,7 +1615,8 @@
    ],
    "ru": "Нёбно-глоточная мышца",
    "la": "M. palatopharyngeus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Palatopharyngeus muscle"
   },
   "Sternocleidomastoid muscle.r": {
    "key": "Sternocleidomastoid muscle",
@@ -1541,7 +1631,8 @@
    ],
    "ru": "Грудино-ключично-сосцевидная мышца",
    "la": "M. sternocleidomastoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Sternocleidomastoid muscle"
   },
   "Sternocleidomastoid muscle.l": {
    "key": "Sternocleidomastoid muscle",
@@ -1556,7 +1647,8 @@
    ],
    "ru": "Грудино-ключично-сосцевидная мышца",
    "la": "M. sternocleidomastoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Sternocleidomastoid muscle"
   },
   "Intermediate tendon of digastric muscle.r": {
    "key": "Intermediate tendon of digastric muscle",
@@ -1571,7 +1663,8 @@
    ],
    "ru": "Промежуточное сухожилие двубрюшной мышцы",
    "la": "Tendo intermedius m. digastrici",
-   "kind": "t"
+   "kind": "t",
+   "en": "Intermediate tendon of digastric muscle"
   },
   "Anterior belly of digastric muscle.r": {
    "key": "Anterior belly of digastric muscle",
@@ -1586,7 +1679,8 @@
    ],
    "ru": "Переднее брюшко двубрюшной мышцы",
    "la": "Venter anterior m. digastrici",
-   "kind": "m"
+   "kind": "m",
+   "en": "Anterior belly of digastric muscle"
   },
   "Posterior belly of digastric muscle.r": {
    "key": "Posterior belly of digastric muscle",
@@ -1601,7 +1695,8 @@
    ],
    "ru": "Заднее брюшко двубрюшной мышцы",
    "la": "Venter posterior m. digastrici",
-   "kind": "m"
+   "kind": "m",
+   "en": "Posterior belly of digastric muscle"
   },
   "Intermediate tendon of digastric muscle.l": {
    "key": "Intermediate tendon of digastric muscle",
@@ -1616,7 +1711,8 @@
    ],
    "ru": "Промежуточное сухожилие двубрюшной мышцы",
    "la": "Tendo intermedius m. digastrici",
-   "kind": "t"
+   "kind": "t",
+   "en": "Intermediate tendon of digastric muscle"
   },
   "Anterior belly of digastric muscle.l": {
    "key": "Anterior belly of digastric muscle",
@@ -1631,7 +1727,8 @@
    ],
    "ru": "Переднее брюшко двубрюшной мышцы",
    "la": "Venter anterior m. digastrici",
-   "kind": "m"
+   "kind": "m",
+   "en": "Anterior belly of digastric muscle"
   },
   "Posterior belly of digastric muscle.l": {
    "key": "Posterior belly of digastric muscle",
@@ -1646,7 +1743,8 @@
    ],
    "ru": "Заднее брюшко двубрюшной мышцы",
    "la": "Venter posterior m. digastrici",
-   "kind": "m"
+   "kind": "m",
+   "en": "Posterior belly of digastric muscle"
   },
   "Mylohyoid muscle.r": {
    "key": "Mylohyoid muscle",
@@ -1661,7 +1759,8 @@
    ],
    "ru": "Челюстно-подъязычная мышца",
    "la": "M. mylohyoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Mylohyoid muscle"
   },
   "Stylohyoid muscle.r": {
    "key": "Stylohyoid muscle",
@@ -1676,7 +1775,8 @@
    ],
    "ru": "Шилоподъязычная мышца",
    "la": "M. stylohyoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Stylohyoid muscle"
   },
   "Geniohyoid muscle.r": {
    "key": "Geniohyoid muscle",
@@ -1691,7 +1791,8 @@
    ],
    "ru": "Подбородочно-подъязычная мышца",
    "la": "M. geniohyoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Geniohyoid muscle"
   },
   "Mylohyoid muscle.l": {
    "key": "Mylohyoid muscle",
@@ -1706,7 +1807,8 @@
    ],
    "ru": "Челюстно-подъязычная мышца",
    "la": "M. mylohyoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Mylohyoid muscle"
   },
   "Stylohyoid muscle.l": {
    "key": "Stylohyoid muscle",
@@ -1721,7 +1823,8 @@
    ],
    "ru": "Шилоподъязычная мышца",
    "la": "M. stylohyoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Stylohyoid muscle"
   },
   "Geniohyoid muscle.l": {
    "key": "Geniohyoid muscle",
@@ -1736,7 +1839,8 @@
    ],
    "ru": "Подбородочно-подъязычная мышца",
    "la": "M. geniohyoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Geniohyoid muscle"
   },
   "Omohyoid muscle.r": {
    "key": "Omohyoid muscle",
@@ -1751,7 +1855,8 @@
    ],
    "ru": "Лопаточно-подъязычная мышца",
    "la": "M. omohyoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Omohyoid muscle"
   },
   "Omohyoid muscle.l": {
    "key": "Omohyoid muscle",
@@ -1766,7 +1871,8 @@
    ],
    "ru": "Лопаточно-подъязычная мышца",
    "la": "M. omohyoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Omohyoid muscle"
   },
   "Sternohyoid muscle.r": {
    "key": "Sternohyoid muscle",
@@ -1781,7 +1887,8 @@
    ],
    "ru": "Грудино-подъязычная мышца",
    "la": "M. sternohyoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Sternohyoid muscle"
   },
   "Sternothyroid muscle.r": {
    "key": "Sternothyroid muscle",
@@ -1796,7 +1903,8 @@
    ],
    "ru": "Грудино-щитовидная мышца",
    "la": "M. sternothyroideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Sternothyroid muscle"
   },
   "Thyrohyoid muscle.r": {
    "key": "Thyrohyoid muscle",
@@ -1811,7 +1919,8 @@
    ],
    "ru": "Щитоподъязычная мышца",
    "la": "M. thyrohyoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Thyrohyoid muscle"
   },
   "Sternohyoid muscle.l": {
    "key": "Sternohyoid muscle",
@@ -1826,7 +1935,8 @@
    ],
    "ru": "Грудино-подъязычная мышца",
    "la": "M. sternohyoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Sternohyoid muscle"
   },
   "Sternothyroid muscle.l": {
    "key": "Sternothyroid muscle",
@@ -1841,7 +1951,8 @@
    ],
    "ru": "Грудино-щитовидная мышца",
    "la": "M. sternothyroideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Sternothyroid muscle"
   },
   "Thyrohyoid muscle.l": {
    "key": "Thyrohyoid muscle",
@@ -1856,7 +1967,8 @@
    ],
    "ru": "Щитоподъязычная мышца",
    "la": "M. thyrohyoideus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Thyrohyoid muscle"
   },
   "Superior pharyngeal constrictor.r": {
    "key": "Superior pharyngeal constrictor",
@@ -1871,7 +1983,8 @@
    ],
    "ru": "Верхний констриктор глотки",
    "la": "M. constrictor pharyngis superior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superior pharyngeal constrictor"
   },
   "Superior pharyngeal constrictor.l": {
    "key": "Superior pharyngeal constrictor",
@@ -1886,7 +1999,8 @@
    ],
    "ru": "Верхний констриктор глотки",
    "la": "M. constrictor pharyngis superior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superior pharyngeal constrictor"
   },
   "Middle pharyngeal constrictor.r": {
    "key": "Middle pharyngeal constrictor",
@@ -1901,7 +2015,8 @@
    ],
    "ru": "Средний констриктор глотки",
    "la": "M. constrictor pharyngis medius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Middle pharyngeal constrictor"
   },
   "Middle pharyngeal constrictor.l": {
    "key": "Middle pharyngeal constrictor",
@@ -1916,7 +2031,8 @@
    ],
    "ru": "Средний констриктор глотки",
    "la": "M. constrictor pharyngis medius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Middle pharyngeal constrictor"
   },
   "Inferior pharyngeal constrictor.r": {
    "key": "Inferior pharyngeal constrictor",
@@ -1931,7 +2047,8 @@
    ],
    "ru": "Нижний констриктор глотки",
    "la": "M. constrictor pharyngis inferior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Inferior pharyngeal constrictor"
   },
   "Inferior pharyngeal constrictor.l": {
    "key": "Inferior pharyngeal constrictor",
@@ -1946,7 +2063,8 @@
    ],
    "ru": "Нижний констриктор глотки",
    "la": "M. constrictor pharyngis inferior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Inferior pharyngeal constrictor"
   },
   "Stylopharyngeus muscle.r": {
    "key": "Stylopharyngeus muscle",
@@ -1961,7 +2079,8 @@
    ],
    "ru": "Шилоглоточная мышца",
    "la": "M. stylopharyngeus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Stylopharyngeus muscle"
   },
   "Stylopharyngeus muscle.l": {
    "key": "Stylopharyngeus muscle",
@@ -1976,7 +2095,8 @@
    ],
    "ru": "Шилоглоточная мышца",
    "la": "M. stylopharyngeus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Stylopharyngeus muscle"
   },
   "Oblique part of cricothyroid muscle.r": {
    "key": "Oblique part of cricothyroid muscle",
@@ -1991,7 +2111,8 @@
    ],
    "ru": "Косая часть перстнещитовидной мышцы",
    "la": "Pars obliqua m. cricothyroidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "Oblique part of cricothyroid muscle"
   },
   "Straight part of cricothyroid muscle.r": {
    "key": "Straight part of cricothyroid muscle",
@@ -2006,7 +2127,8 @@
    ],
    "ru": "Прямая часть перстнещитовидной мышцы",
    "la": "Pars recta m. cricothyroidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "Straight part of cricothyroid muscle"
   },
   "Oblique part of cricothyroid muscle.l": {
    "key": "Oblique part of cricothyroid muscle",
@@ -2021,7 +2143,8 @@
    ],
    "ru": "Косая часть перстнещитовидной мышцы",
    "la": "Pars obliqua m. cricothyroidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "Oblique part of cricothyroid muscle"
   },
   "Straight part of cricothyroid muscle.l": {
    "key": "Straight part of cricothyroid muscle",
@@ -2036,7 +2159,8 @@
    ],
    "ru": "Прямая часть перстнещитовидной мышцы",
    "la": "Pars recta m. cricothyroidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "Straight part of cricothyroid muscle"
   },
   "External part of thyro-arytenoid muscle.r": {
    "key": "External part of thyro-arytenoid muscle",
@@ -2051,7 +2175,8 @@
    ],
    "ru": "Наружная часть щиточерпаловидной мышцы",
    "la": "Pars externa m. thyroarytenoidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "External part of thyro-arytenoid muscle"
   },
   "External part of thyro-arytenoid muscle.l": {
    "key": "External part of thyro-arytenoid muscle",
@@ -2066,7 +2191,8 @@
    ],
    "ru": "Наружная часть щиточерпаловидной мышцы",
    "la": "Pars externa m. thyroarytenoidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "External part of thyro-arytenoid muscle"
   },
   "Ary-epiglottic part of oblique arytenoid muscle.r": {
    "key": "Ary-epiglottic part of oblique arytenoid muscle",
@@ -2081,7 +2207,8 @@
    ],
    "ru": "Черпалонадгортанная часть косой черпаловидной мышцы",
    "la": "Pars aryepiglottica m. arytenoidei obliqui",
-   "kind": "m"
+   "kind": "m",
+   "en": "Ary-epiglottic part of oblique arytenoid muscle"
   },
   "Thyro-epiglottic part of thyro-arytenoid muscle.r": {
    "key": "Thyro-epiglottic part of thyro-arytenoid muscle",
@@ -2096,7 +2223,8 @@
    ],
    "ru": "Щитонадгортанная часть щиточерпаловидной мышцы",
    "la": "Pars thyroepiglottica m. thyroarytenoidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "Thyro-epiglottic part of thyro-arytenoid muscle"
   },
   "Ary-epiglottic part of oblique arytenoid muscle.l": {
    "key": "Ary-epiglottic part of oblique arytenoid muscle",
@@ -2111,7 +2239,8 @@
    ],
    "ru": "Черпалонадгортанная часть косой черпаловидной мышцы",
    "la": "Pars aryepiglottica m. arytenoidei obliqui",
-   "kind": "m"
+   "kind": "m",
+   "en": "Ary-epiglottic part of oblique arytenoid muscle"
   },
   "Thyro-epiglottic part of thyro-arytenoid muscle.l": {
    "key": "Thyro-epiglottic part of thyro-arytenoid muscle",
@@ -2126,7 +2255,8 @@
    ],
    "ru": "Щитонадгортанная часть щиточерпаловидной мышцы",
    "la": "Pars thyroepiglottica m. thyroarytenoidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "Thyro-epiglottic part of thyro-arytenoid muscle"
   },
   "Transverse arytenoid muscle": {
    "key": "Transverse arytenoid muscle",
@@ -2141,7 +2271,8 @@
    ],
    "ru": "Поперечная черпаловидная мышца",
    "la": "M. arytenoideus transversus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Transverse arytenoid muscle"
   },
   "Lateral crico-arytenoid muscle.r": {
    "key": "Lateral crico-arytenoid muscle",
@@ -2156,7 +2287,8 @@
    ],
    "ru": "Латеральная перстнечерпаловидная мышца",
    "la": "M. cricoarytenoideus lateralis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lateral crico-arytenoid muscle"
   },
   "Lateral crico-arytenoid muscle.l": {
    "key": "Lateral crico-arytenoid muscle",
@@ -2171,7 +2303,8 @@
    ],
    "ru": "Латеральная перстнечерпаловидная мышца",
    "la": "M. cricoarytenoideus lateralis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lateral crico-arytenoid muscle"
   },
   "Posterior crico-arytenoid muscle.r": {
    "key": "Posterior crico-arytenoid muscle",
@@ -2186,7 +2319,8 @@
    ],
    "ru": "Задняя перстнечерпаловидная мышца",
    "la": "M. cricoarytenoideus posterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Posterior crico-arytenoid muscle"
   },
   "Posterior crico-arytenoid muscle.l": {
    "key": "Posterior crico-arytenoid muscle",
@@ -2201,7 +2335,8 @@
    ],
    "ru": "Задняя перстнечерпаловидная мышца",
    "la": "M. cricoarytenoideus posterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Posterior crico-arytenoid muscle"
   },
   "Platysma.r": {
    "key": "Platysma",
@@ -2216,7 +2351,8 @@
    ],
    "ru": "Подкожная мышца шеи",
    "la": "Platysma",
-   "kind": "m"
+   "kind": "m",
+   "en": "Platysma"
   },
   "Scalenus medius muscle.r": {
    "key": "Scalenus medius muscle",
@@ -2231,7 +2367,8 @@
    ],
    "ru": "Средняя лестничная мышца",
    "la": "M. scalenus medius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Scalenus medius muscle"
   },
   "Scalenus posterior muscle.r": {
    "key": "Scalenus posterior muscle",
@@ -2246,7 +2383,8 @@
    ],
    "ru": "Задняя лестничная мышца",
    "la": "M. scalenus posterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Scalenus posterior muscle"
   },
   "Scalenus anterior muscle.r": {
    "key": "Scalenus anterior muscle",
@@ -2261,7 +2399,8 @@
    ],
    "ru": "Передняя лестничная мышца",
    "la": "M. scalenus anterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Scalenus anterior muscle"
   },
   "Longus capitis muscle.r": {
    "key": "Longus capitis muscle",
@@ -2276,7 +2415,8 @@
    ],
    "ru": "Длинная мышца головы",
    "la": "M. longus capitis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Longus capitis muscle"
   },
   "Longus colli muscle.r": {
    "key": "Longus colli muscle",
@@ -2291,7 +2431,8 @@
    ],
    "ru": "Длинная мышца шеи",
    "la": "M. longus colli",
-   "kind": "m"
+   "kind": "m",
+   "en": "Longus colli muscle"
   },
   "Rectus anterior capitis muscle.r": {
    "key": "Rectus anterior capitis muscle",
@@ -2306,7 +2447,8 @@
    ],
    "ru": "Передняя прямая мышца головы",
    "la": "M. rectus capitis anterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rectus anterior capitis muscle"
   },
   "Rectus lateralis capitis muscle.r": {
    "key": "Rectus lateralis capitis muscle",
@@ -2321,7 +2463,8 @@
    ],
    "ru": "Латеральная прямая мышца головы",
    "la": "M. rectus capitis lateralis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rectus lateralis capitis muscle"
   },
   "Platysma.l": {
    "key": "Platysma",
@@ -2336,7 +2479,8 @@
    ],
    "ru": "Подкожная мышца шеи",
    "la": "Platysma",
-   "kind": "m"
+   "kind": "m",
+   "en": "Platysma"
   },
   "Scalenus medius muscle.l": {
    "key": "Scalenus medius muscle",
@@ -2351,7 +2495,8 @@
    ],
    "ru": "Средняя лестничная мышца",
    "la": "M. scalenus medius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Scalenus medius muscle"
   },
   "Scalenus posterior muscle.l": {
    "key": "Scalenus posterior muscle",
@@ -2366,7 +2511,8 @@
    ],
    "ru": "Задняя лестничная мышца",
    "la": "M. scalenus posterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Scalenus posterior muscle"
   },
   "Scalenus anterior muscle.l": {
    "key": "Scalenus anterior muscle",
@@ -2381,7 +2527,8 @@
    ],
    "ru": "Передняя лестничная мышца",
    "la": "M. scalenus anterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Scalenus anterior muscle"
   },
   "Longus capitis muscle.l": {
    "key": "Longus capitis muscle",
@@ -2396,7 +2543,8 @@
    ],
    "ru": "Длинная мышца головы",
    "la": "M. longus capitis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Longus capitis muscle"
   },
   "Longus colli muscle.l": {
    "key": "Longus colli muscle",
@@ -2411,7 +2559,8 @@
    ],
    "ru": "Длинная мышца шеи",
    "la": "M. longus colli",
-   "kind": "m"
+   "kind": "m",
+   "en": "Longus colli muscle"
   },
   "Rectus anterior capitis muscle.l": {
    "key": "Rectus anterior capitis muscle",
@@ -2426,7 +2575,8 @@
    ],
    "ru": "Передняя прямая мышца головы",
    "la": "M. rectus capitis anterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rectus anterior capitis muscle"
   },
   "Rectus lateralis capitis muscle.l": {
    "key": "Rectus lateralis capitis muscle",
@@ -2441,7 +2591,8 @@
    ],
    "ru": "Латеральная прямая мышца головы",
    "la": "M. rectus capitis lateralis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rectus lateralis capitis muscle"
   },
   "Obliquus inferior capitis muscle.r": {
    "key": "Obliquus inferior capitis muscle",
@@ -2456,7 +2607,8 @@
    ],
    "ru": "Нижняя косая мышца головы",
    "la": "M. obliquus capitis inferior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Obliquus inferior capitis muscle"
   },
   "Obliquus superior capitis muscle.r": {
    "key": "Obliquus superior capitis muscle",
@@ -2471,7 +2623,8 @@
    ],
    "ru": "Верхняя косая мышца головы",
    "la": "M. obliquus capitis superior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Obliquus superior capitis muscle"
   },
   "Rectus posterior major capitis muscle.r": {
    "key": "Rectus posterior major capitis muscle",
@@ -2486,7 +2639,8 @@
    ],
    "ru": "Большая задняя прямая мышца головы",
    "la": "M. rectus capitis posterior major",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rectus posterior major capitis muscle"
   },
   "Rectus posterior minor capitis muscle.r": {
    "key": "Rectus posterior minor capitis muscle",
@@ -2501,7 +2655,8 @@
    ],
    "ru": "Малая задняя прямая мышца головы",
    "la": "M. rectus capitis posterior minor",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rectus posterior minor capitis muscle"
   },
   "Obliquus inferior capitis muscle.l": {
    "key": "Obliquus inferior capitis muscle",
@@ -2516,7 +2671,8 @@
    ],
    "ru": "Нижняя косая мышца головы",
    "la": "M. obliquus capitis inferior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Obliquus inferior capitis muscle"
   },
   "Obliquus superior capitis muscle.l": {
    "key": "Obliquus superior capitis muscle",
@@ -2531,7 +2687,8 @@
    ],
    "ru": "Верхняя косая мышца головы",
    "la": "M. obliquus capitis superior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Obliquus superior capitis muscle"
   },
   "Rectus posterior major capitis muscle.l": {
    "key": "Rectus posterior major capitis muscle",
@@ -2546,7 +2703,8 @@
    ],
    "ru": "Большая задняя прямая мышца головы",
    "la": "M. rectus capitis posterior major",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rectus posterior major capitis muscle"
   },
   "Rectus posterior minor capitis muscle.l": {
    "key": "Rectus posterior minor capitis muscle",
@@ -2561,7 +2719,8 @@
    ],
    "ru": "Малая задняя прямая мышца головы",
    "la": "M. rectus capitis posterior minor",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rectus posterior minor capitis muscle"
   },
   "Iliocostalis lumborum muscle.r": {
    "key": "Iliocostalis lumborum muscle",
@@ -2576,7 +2735,8 @@
    ],
    "ru": "Подвздошно-рёберная мышца поясницы",
    "la": "M. iliocostalis lumborum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Iliocostalis lumborum muscle"
   },
   "Iliocostalis thoracis muscle.r": {
    "key": "Iliocostalis thoracis muscle",
@@ -2591,7 +2751,8 @@
    ],
    "ru": "Подвздошно-рёберная мышца груди",
    "la": "M. iliocostalis thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Iliocostalis thoracis muscle"
   },
   "Iliocostalis colli muscle.r": {
    "key": "Iliocostalis colli muscle",
@@ -2606,7 +2767,8 @@
    ],
    "ru": "Подвздошно-рёберная мышца шеи",
    "la": "M. iliocostalis cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Iliocostalis colli muscle"
   },
   "Iliocostalis lumborum muscle.l": {
    "key": "Iliocostalis lumborum muscle",
@@ -2621,7 +2783,8 @@
    ],
    "ru": "Подвздошно-рёберная мышца поясницы",
    "la": "M. iliocostalis lumborum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Iliocostalis lumborum muscle"
   },
   "Iliocostalis thoracis muscle.l": {
    "key": "Iliocostalis thoracis muscle",
@@ -2636,7 +2799,8 @@
    ],
    "ru": "Подвздошно-рёберная мышца груди",
    "la": "M. iliocostalis thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Iliocostalis thoracis muscle"
   },
   "Iliocostalis colli muscle": {
    "key": "Iliocostalis colli muscle",
@@ -2651,7 +2815,8 @@
    ],
    "ru": "Подвздошно-рёберная мышца шеи",
    "la": "M. iliocostalis cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Iliocostalis colli muscle"
   },
   "Longissimus thoracis muscle.r": {
    "key": "Longissimus thoracis muscle",
@@ -2666,7 +2831,8 @@
    ],
    "ru": "Длиннейшая мышца груди",
    "la": "M. longissimus thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Longissimus thoracis muscle"
   },
   "Longissimus thoracis muscle.l": {
    "key": "Longissimus thoracis muscle",
@@ -2681,7 +2847,8 @@
    ],
    "ru": "Длиннейшая мышца груди",
    "la": "M. longissimus thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Longissimus thoracis muscle"
   },
   "Longissimus capitis muscle.r": {
    "key": "Longissimus capitis muscle",
@@ -2696,7 +2863,8 @@
    ],
    "ru": "Длиннейшая мышца головы",
    "la": "M. longissimus capitis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Longissimus capitis muscle"
   },
   "Longissimus colli muscle.r": {
    "key": "Longissimus colli muscle",
@@ -2711,7 +2879,8 @@
    ],
    "ru": "Длиннейшая мышца шеи",
    "la": "M. longissimus cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Longissimus colli muscle"
   },
   "Longissimus capitis muscle.l": {
    "key": "Longissimus capitis muscle",
@@ -2726,7 +2895,8 @@
    ],
    "ru": "Длиннейшая мышца головы",
    "la": "M. longissimus capitis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Longissimus capitis muscle"
   },
   "Longissimus colli muscle.l": {
    "key": "Longissimus colli muscle",
@@ -2741,7 +2911,8 @@
    ],
    "ru": "Длиннейшая мышца шеи",
    "la": "M. longissimus cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Longissimus colli muscle"
   },
   "Spinalis capitis muscle.r": {
    "key": "Spinalis capitis muscle",
@@ -2756,7 +2927,8 @@
    ],
    "ru": "Остистая мышца головы",
    "la": "M. spinalis capitis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Spinalis capitis muscle"
   },
   "Spinalis colli muscle.r": {
    "key": "Spinalis colli muscle",
@@ -2771,7 +2943,8 @@
    ],
    "ru": "Остистая мышца шеи",
    "la": "M. spinalis cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Spinalis colli muscle"
   },
   "Spinalis thoracis muscle.r": {
    "key": "Spinalis thoracis muscle",
@@ -2786,7 +2959,8 @@
    ],
    "ru": "Остистая мышца груди",
    "la": "M. spinalis thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Spinalis thoracis muscle"
   },
   "Spinalis capitis muscle.l": {
    "key": "Spinalis capitis muscle",
@@ -2801,7 +2975,8 @@
    ],
    "ru": "Остистая мышца головы",
    "la": "M. spinalis capitis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Spinalis capitis muscle"
   },
   "Spinalis colli muscle.l": {
    "key": "Spinalis colli muscle",
@@ -2816,7 +2991,8 @@
    ],
    "ru": "Остистая мышца шеи",
    "la": "M. spinalis cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Spinalis colli muscle"
   },
   "Spinalis thoracis muscle.l": {
    "key": "Spinalis thoracis muscle",
@@ -2831,7 +3007,8 @@
    ],
    "ru": "Остистая мышца груди",
    "la": "M. spinalis thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Spinalis thoracis muscle"
   },
   "Splenius capitis muscle.r": {
    "key": "Splenius capitis muscle",
@@ -2846,7 +3023,8 @@
    ],
    "ru": "Ременная мышца головы",
    "la": "M. splenius capitis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Splenius capitis muscle"
   },
   "Splenius colli muscle.r": {
    "key": "Splenius colli muscle",
@@ -2861,7 +3039,8 @@
    ],
    "ru": "Ременная мышца шеи",
    "la": "M. splenius cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Splenius colli muscle"
   },
   "Splenius capitis muscle.l": {
    "key": "Splenius capitis muscle",
@@ -2876,7 +3055,8 @@
    ],
    "ru": "Ременная мышца головы",
    "la": "M. splenius capitis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Splenius capitis muscle"
   },
   "Splenius colli muscle.l": {
    "key": "Splenius colli muscle",
@@ -2891,7 +3071,8 @@
    ],
    "ru": "Ременная мышца шеи",
    "la": "M. splenius cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Splenius colli muscle"
   },
   "Multifidus colli muscle.r": {
    "key": "Multifidus colli muscle",
@@ -2906,7 +3087,8 @@
    ],
    "ru": "Многораздельная мышца шеи",
    "la": "M. multifidus cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Multifidus colli muscle"
   },
   "Multifidus thoracis muscle.r": {
    "key": "Multifidus thoracis muscle",
@@ -2921,7 +3103,8 @@
    ],
    "ru": "Многораздельная мышца груди",
    "la": "M. multifidus thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Multifidus thoracis muscle"
   },
   "Multifidus lumborum muscle.r": {
    "key": "Multifidus lumborum muscle",
@@ -2936,7 +3119,8 @@
    ],
    "ru": "Многораздельная мышца поясницы",
    "la": "M. multifidus lumborum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Multifidus lumborum muscle"
   },
   "Multifidus colli muscle.l": {
    "key": "Multifidus colli muscle",
@@ -2951,7 +3135,8 @@
    ],
    "ru": "Многораздельная мышца шеи",
    "la": "M. multifidus cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Multifidus colli muscle"
   },
   "Multifidus thoracis muscle.l": {
    "key": "Multifidus thoracis muscle",
@@ -2966,7 +3151,8 @@
    ],
    "ru": "Многораздельная мышца груди",
    "la": "M. multifidus thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Multifidus thoracis muscle"
   },
   "Multifidus lumborum muscle.l": {
    "key": "Multifidus lumborum muscle",
@@ -2981,7 +3167,8 @@
    ],
    "ru": "Многораздельная мышца поясницы",
    "la": "M. multifidus lumborum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Multifidus lumborum muscle"
   },
   "Semispinalis thoracis muscle.r": {
    "key": "Semispinalis thoracis muscle",
@@ -2996,7 +3183,8 @@
    ],
    "ru": "Полуостистая мышца груди",
    "la": "M. semispinalis thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Semispinalis thoracis muscle"
   },
   "Semispinalis colli muscle.r": {
    "key": "Semispinalis colli muscle",
@@ -3011,7 +3199,8 @@
    ],
    "ru": "Полуостистая мышца шеи",
    "la": "M. semispinalis cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Semispinalis colli muscle"
   },
   "Semispinalis thoracis muscle.l": {
    "key": "Semispinalis thoracis muscle",
@@ -3026,7 +3215,8 @@
    ],
    "ru": "Полуостистая мышца груди",
    "la": "M. semispinalis thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Semispinalis thoracis muscle"
   },
   "Semispinalis colli muscle.l": {
    "key": "Semispinalis colli muscle",
@@ -3041,7 +3231,8 @@
    ],
    "ru": "Полуостистая мышца шеи",
    "la": "M. semispinalis cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Semispinalis colli muscle"
   },
   "Rotatores.l": {
    "key": "Rotatores",
@@ -3056,7 +3247,8 @@
    ],
    "ru": "Мышцы-вращатели",
    "la": "Mm. rotatores",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rotatores"
   },
   "Rotatores.r": {
    "key": "Rotatores",
@@ -3071,7 +3263,8 @@
    ],
    "ru": "Мышцы-вращатели",
    "la": "Mm. rotatores",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rotatores"
   },
   "Interspinales colli muscles.r": {
    "key": "Interspinales colli muscles",
@@ -3086,7 +3279,8 @@
    ],
    "ru": "Межостистые мышцы шеи",
    "la": "Mm. interspinales cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Interspinales colli muscles"
   },
   "Interspinales thoracis muscles.r": {
    "key": "Interspinales thoracis muscles",
@@ -3101,7 +3295,8 @@
    ],
    "ru": "Межостистые мышцы груди",
    "la": "Mm. interspinales thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Interspinales thoracis muscles"
   },
   "Interspinales lumborum muscles.r": {
    "key": "Interspinales lumborum muscles",
@@ -3116,7 +3311,8 @@
    ],
    "ru": "Межостистые мышцы поясницы",
    "la": "Mm. interspinales lumborum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Interspinales lumborum muscles"
   },
   "Interspinales colli muscles.l": {
    "key": "Interspinales colli muscles",
@@ -3131,7 +3327,8 @@
    ],
    "ru": "Межостистые мышцы шеи",
    "la": "Mm. interspinales cervicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Interspinales colli muscles"
   },
   "Interspinales thoracis muscles.l": {
    "key": "Interspinales thoracis muscles",
@@ -3146,7 +3343,8 @@
    ],
    "ru": "Межостистые мышцы груди",
    "la": "Mm. interspinales thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Interspinales thoracis muscles"
   },
   "Interspinales lumborum muscles.l": {
    "key": "Interspinales lumborum muscles",
@@ -3161,7 +3359,8 @@
    ],
    "ru": "Межостистые мышцы поясницы",
    "la": "Mm. interspinales lumborum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Interspinales lumborum muscles"
   },
   "Ascending part of trapezius muscle.r": {
    "key": "Ascending part of trapezius muscle",
@@ -3176,7 +3375,8 @@
    ],
    "ru": "Восходящая часть трапециевидной мышцы",
    "la": "Pars ascendens m. trapezii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Ascending part of trapezius muscle"
   },
   "Descending part of trapezius muscle.r": {
    "key": "Descending part of trapezius muscle",
@@ -3191,7 +3391,8 @@
    ],
    "ru": "Нисходящая часть трапециевидной мышцы",
    "la": "Pars descendens m. trapezii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Descending part of trapezius muscle"
   },
   "Transverse part of trapezius muscle.r": {
    "key": "Transverse part of trapezius muscle",
@@ -3206,7 +3407,8 @@
    ],
    "ru": "Поперечная часть трапециевидной мышцы",
    "la": "Pars transversa m. trapezii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Transverse part of trapezius muscle"
   },
   "Ascending part of trapezius muscle.l": {
    "key": "Ascending part of trapezius muscle",
@@ -3221,7 +3423,8 @@
    ],
    "ru": "Восходящая часть трапециевидной мышцы",
    "la": "Pars ascendens m. trapezii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Ascending part of trapezius muscle"
   },
   "Descending part of trapezius muscle.l": {
    "key": "Descending part of trapezius muscle",
@@ -3236,7 +3439,8 @@
    ],
    "ru": "Нисходящая часть трапециевидной мышцы",
    "la": "Pars descendens m. trapezii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Descending part of trapezius muscle"
   },
   "Transverse part of trapezius muscle.l": {
    "key": "Transverse part of trapezius muscle",
@@ -3251,7 +3455,8 @@
    ],
    "ru": "Поперечная часть трапециевидной мышцы",
    "la": "Pars transversa m. trapezii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Transverse part of trapezius muscle"
   },
   "Dorsal parts of lateral intertransversarii lumborum muscles.r": {
    "key": "Dorsal parts of lateral intertransversarii lumborum muscles",
@@ -3266,7 +3471,8 @@
    ],
    "ru": "Задние части латеральных межпоперечных мышц поясницы",
    "la": "Partes dorsales mm. intertransversariorum lateralium lumborum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Dorsal parts of lateral intertransversarii lumborum muscles"
   },
   "Ventral parts of lateral intertransversarii lumborum muscles.r": {
    "key": "Ventral parts of lateral intertransversarii lumborum muscles",
@@ -3281,7 +3487,8 @@
    ],
    "ru": "Передние части латеральных межпоперечных мышц поясницы",
    "la": "Partes ventrales mm. intertransversariorum lateralium lumborum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Ventral parts of lateral intertransversarii lumborum muscles"
   },
   "Dorsal parts of lateral intertransversarii lumborum muscles.l": {
    "key": "Dorsal parts of lateral intertransversarii lumborum muscles",
@@ -3296,7 +3503,8 @@
    ],
    "ru": "Задние части латеральных межпоперечных мышц поясницы",
    "la": "Partes dorsales mm. intertransversariorum lateralium lumborum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Dorsal parts of lateral intertransversarii lumborum muscles"
   },
   "Ventral parts of lateral intertransversarii lumborum muscles.l": {
    "key": "Ventral parts of lateral intertransversarii lumborum muscles",
@@ -3311,7 +3519,8 @@
    ],
    "ru": "Передние части латеральных межпоперечных мышц поясницы",
    "la": "Partes ventrales mm. intertransversariorum lateralium lumborum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Ventral parts of lateral intertransversarii lumborum muscles"
   },
   "Levator scapulae.r": {
    "key": "Levator scapulae",
@@ -3326,7 +3535,8 @@
    ],
    "ru": "Мышца, поднимающая лопатку",
    "la": "M. levator scapulae",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levator scapulae"
   },
   "Rhomboid major muscle.r": {
    "key": "Rhomboid major muscle",
@@ -3341,7 +3551,8 @@
    ],
    "ru": "Большая ромбовидная мышца",
    "la": "M. rhomboideus major",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rhomboid major muscle"
   },
   "Rhomboid minor muscle.r": {
    "key": "Rhomboid minor muscle",
@@ -3356,7 +3567,8 @@
    ],
    "ru": "Малая ромбовидная мышца",
    "la": "M. rhomboideus minor",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rhomboid minor muscle"
   },
   "Latissimus dorsi muscle.r": {
    "key": "Latissimus dorsi muscle",
@@ -3371,7 +3583,8 @@
    ],
    "ru": "Широчайшая мышца спины",
    "la": "M. latissimus dorsi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Latissimus dorsi muscle"
   },
   "Serratus posterior inferior muscle.r": {
    "key": "Serratus posterior inferior muscle",
@@ -3386,7 +3599,8 @@
    ],
    "ru": "Нижняя задняя зубчатая мышца",
    "la": "M. serratus posterior inferior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Serratus posterior inferior muscle"
   },
   "Serratus posterior superior muscle.r": {
    "key": "Serratus posterior superior muscle",
@@ -3401,7 +3615,8 @@
    ],
    "ru": "Верхняя задняя зубчатая мышца",
    "la": "M. serratus posterior superior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Serratus posterior superior muscle"
   },
   "Levator scapulae.l": {
    "key": "Levator scapulae",
@@ -3416,7 +3631,8 @@
    ],
    "ru": "Мышца, поднимающая лопатку",
    "la": "M. levator scapulae",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levator scapulae"
   },
   "Rhomboid major muscle.l": {
    "key": "Rhomboid major muscle",
@@ -3431,7 +3647,8 @@
    ],
    "ru": "Большая ромбовидная мышца",
    "la": "M. rhomboideus major",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rhomboid major muscle"
   },
   "Rhomboid minor muscle.l": {
    "key": "Rhomboid minor muscle",
@@ -3446,7 +3663,8 @@
    ],
    "ru": "Малая ромбовидная мышца",
    "la": "M. rhomboideus minor",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rhomboid minor muscle"
   },
   "Latissimus dorsi muscle.l": {
    "key": "Latissimus dorsi muscle",
@@ -3461,7 +3679,8 @@
    ],
    "ru": "Широчайшая мышца спины",
    "la": "M. latissimus dorsi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Latissimus dorsi muscle"
   },
   "Serratus posterior inferior muscle.l": {
    "key": "Serratus posterior inferior muscle",
@@ -3476,7 +3695,8 @@
    ],
    "ru": "Нижняя задняя зубчатая мышца",
    "la": "M. serratus posterior inferior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Serratus posterior inferior muscle"
   },
   "Serratus posterior superior muscle.l": {
    "key": "Serratus posterior superior muscle",
@@ -3491,7 +3711,8 @@
    ],
    "ru": "Верхняя задняя зубчатая мышца",
    "la": "M. serratus posterior superior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Serratus posterior superior muscle"
   },
   "Clavicular head of pectoralis major muscle.r": {
    "key": "Clavicular head of pectoralis major muscle",
@@ -3506,7 +3727,8 @@
    ],
    "ru": "Ключичная часть большой грудной мышцы",
    "la": "Pars clavicularis m. pectoralis majoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Clavicular head of pectoralis major muscle"
   },
   "Sternocostal head of pectoralis major muscle.r": {
    "key": "Sternocostal head of pectoralis major muscle",
@@ -3521,7 +3743,8 @@
    ],
    "ru": "Грудино-рёберная часть большой грудной мышцы",
    "la": "Pars sternocostalis m. pectoralis majoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Sternocostal head of pectoralis major muscle"
   },
   "(Abdominal part of pectoralis major muscle).r": {
    "key": "(Abdominal part of pectoralis major muscle)",
@@ -3536,7 +3759,8 @@
    ],
    "ru": "Брюшная часть большой грудной мышцы",
    "la": "Pars abdominalis m. pectoralis majoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Abdominal part of pectoralis major muscle"
   },
   "Clavicular head of pectoralis major muscle.l": {
    "key": "Clavicular head of pectoralis major muscle",
@@ -3551,7 +3775,8 @@
    ],
    "ru": "Ключичная часть большой грудной мышцы",
    "la": "Pars clavicularis m. pectoralis majoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Clavicular head of pectoralis major muscle"
   },
   "Sternocostal head of pectoralis major muscle.l": {
    "key": "Sternocostal head of pectoralis major muscle",
@@ -3566,7 +3791,8 @@
    ],
    "ru": "Грудино-рёберная часть большой грудной мышцы",
    "la": "Pars sternocostalis m. pectoralis majoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Sternocostal head of pectoralis major muscle"
   },
   "(Abdominal part of pectoralis major muscle).l": {
    "key": "(Abdominal part of pectoralis major muscle)",
@@ -3581,7 +3807,8 @@
    ],
    "ru": "Брюшная часть большой грудной мышцы",
    "la": "Pars abdominalis m. pectoralis majoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Abdominal part of pectoralis major muscle"
   },
   "Levatores longi costarum.r": {
    "key": "Levatores longi costarum",
@@ -3596,7 +3823,8 @@
    ],
    "ru": "Длинные мышцы, поднимающие рёбра",
    "la": "Mm. levatores costarum longi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levatores longi costarum"
   },
   "Levatores breves costarum.r": {
    "key": "Levatores breves costarum",
@@ -3611,7 +3839,8 @@
    ],
    "ru": "Короткие мышцы, поднимающие рёбра",
    "la": "Mm. levatores costarum breves",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levatores breves costarum"
   },
   "Levatores longi costarum.l": {
    "key": "Levatores longi costarum",
@@ -3626,7 +3855,8 @@
    ],
    "ru": "Длинные мышцы, поднимающие рёбра",
    "la": "Mm. levatores costarum longi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levatores longi costarum"
   },
   "Levatores breves costarum.l": {
    "key": "Levatores breves costarum",
@@ -3641,7 +3871,8 @@
    ],
    "ru": "Короткие мышцы, поднимающие рёбра",
    "la": "Mm. levatores costarum breves",
-   "kind": "m"
+   "kind": "m",
+   "en": "Levatores breves costarum"
   },
   "Pectoralis minor muscle.r": {
    "key": "Pectoralis minor muscle",
@@ -3656,7 +3887,8 @@
    ],
    "ru": "Малая грудная мышца",
    "la": "M. pectoralis minor",
-   "kind": "m"
+   "kind": "m",
+   "en": "Pectoralis minor muscle"
   },
   "External intercostal muscles.r": {
    "key": "External intercostal muscles",
@@ -3671,7 +3903,8 @@
    ],
    "ru": "Наружные межрёберные мышцы",
    "la": "Mm. intercostales externi",
-   "kind": "m"
+   "kind": "m",
+   "en": "External intercostal muscles"
   },
   "Internal intercostal muscles.r": {
    "key": "Internal intercostal muscles",
@@ -3686,7 +3919,8 @@
    ],
    "ru": "Внутренние межрёберные мышцы",
    "la": "Mm. intercostales interni",
-   "kind": "m"
+   "kind": "m",
+   "en": "Internal intercostal muscles"
   },
   "Serratus anterior muscle.r": {
    "key": "Serratus anterior muscle",
@@ -3701,7 +3935,8 @@
    ],
    "ru": "Передняя зубчатая мышца",
    "la": "M. serratus anterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Serratus anterior muscle"
   },
   "Innermost intercostal muscles.r": {
    "key": "Innermost intercostal muscles",
@@ -3716,7 +3951,8 @@
    ],
    "ru": "Самые внутренние межрёберные мышцы",
    "la": "Mm. intercostales intimi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Innermost intercostal muscles"
   },
   "Subclavius muscle.r": {
    "key": "Subclavius muscle",
@@ -3731,7 +3967,8 @@
    ],
    "ru": "Подключичная мышца",
    "la": "M. subclavius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Subclavius muscle"
   },
   "Transversus thoracis muscle.r": {
    "key": "Transversus thoracis muscle",
@@ -3746,7 +3983,8 @@
    ],
    "ru": "Поперечная мышца груди",
    "la": "M. transversus thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Transversus thoracis muscle"
   },
   "Pectoralis minor muscle.l": {
    "key": "Pectoralis minor muscle",
@@ -3761,7 +3999,8 @@
    ],
    "ru": "Малая грудная мышца",
    "la": "M. pectoralis minor",
-   "kind": "m"
+   "kind": "m",
+   "en": "Pectoralis minor muscle"
   },
   "External intercostal muscles.l": {
    "key": "External intercostal muscles",
@@ -3776,7 +4015,8 @@
    ],
    "ru": "Наружные межрёберные мышцы",
    "la": "Mm. intercostales externi",
-   "kind": "m"
+   "kind": "m",
+   "en": "External intercostal muscles"
   },
   "Internal intercostal muscles.l": {
    "key": "Internal intercostal muscles",
@@ -3791,7 +4031,8 @@
    ],
    "ru": "Внутренние межрёберные мышцы",
    "la": "Mm. intercostales interni",
-   "kind": "m"
+   "kind": "m",
+   "en": "Internal intercostal muscles"
   },
   "Serratus anterior muscle.l": {
    "key": "Serratus anterior muscle",
@@ -3806,7 +4047,8 @@
    ],
    "ru": "Передняя зубчатая мышца",
    "la": "M. serratus anterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Serratus anterior muscle"
   },
   "Innermost intercostal muscles.l": {
    "key": "Innermost intercostal muscles",
@@ -3821,7 +4063,8 @@
    ],
    "ru": "Самые внутренние межрёберные мышцы",
    "la": "Mm. intercostales intimi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Innermost intercostal muscles"
   },
   "Subclavius muscle.l": {
    "key": "Subclavius muscle",
@@ -3836,7 +4079,8 @@
    ],
    "ru": "Подключичная мышца",
    "la": "M. subclavius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Subclavius muscle"
   },
   "Transversus thoracis muscle.l": {
    "key": "Transversus thoracis muscle",
@@ -3851,7 +4095,8 @@
    ],
    "ru": "Поперечная мышца груди",
    "la": "M. transversus thoracis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Transversus thoracis muscle"
   },
   "Diaphragm": {
    "key": "Diaphragm",
@@ -3866,7 +4111,8 @@
    ],
    "ru": "Диафрагма",
    "la": "Diaphragma",
-   "kind": "m"
+   "kind": "m",
+   "en": "Diaphragm"
   },
   "Rectus abdominis muscle.r": {
    "key": "Rectus abdominis muscle",
@@ -3881,7 +4127,8 @@
    ],
    "ru": "Прямая мышца живота",
    "la": "M. rectus abdominis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rectus abdominis muscle"
   },
   "Rectus abdominis muscle.l": {
    "key": "Rectus abdominis muscle",
@@ -3896,7 +4143,8 @@
    ],
    "ru": "Прямая мышца живота",
    "la": "M. rectus abdominis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rectus abdominis muscle"
   },
   "Inguinal ligament.l": {
    "key": "Inguinal ligament",
@@ -3911,7 +4159,8 @@
    ],
    "ru": "Паховая связка",
    "la": "Lig. inguinale",
-   "kind": "t"
+   "kind": "t",
+   "en": "Inguinal ligament"
   },
   "Inguinal ligament.r": {
    "key": "Inguinal ligament",
@@ -3926,7 +4175,8 @@
    ],
    "ru": "Паховая связка",
    "la": "Lig. inguinale",
-   "kind": "t"
+   "kind": "t",
+   "en": "Inguinal ligament"
   },
   "External abdominal oblique muscle.r": {
    "key": "External abdominal oblique muscle",
@@ -3941,7 +4191,8 @@
    ],
    "ru": "Наружная косая мышца живота",
    "la": "M. obliquus externus abdominis",
-   "kind": "m"
+   "kind": "m",
+   "en": "External abdominal oblique muscle"
   },
   "External abdominal oblique muscle.l": {
    "key": "External abdominal oblique muscle",
@@ -3956,7 +4207,8 @@
    ],
    "ru": "Наружная косая мышца живота",
    "la": "M. obliquus externus abdominis",
-   "kind": "m"
+   "kind": "m",
+   "en": "External abdominal oblique muscle"
   },
   "Internal abdominal oblique muscle.r": {
    "key": "Internal abdominal oblique muscle",
@@ -3971,7 +4223,8 @@
    ],
    "ru": "Внутренняя косая мышца живота",
    "la": "M. obliquus internus abdominis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Internal abdominal oblique muscle"
   },
   "Internal abdominal oblique muscle.l": {
    "key": "Internal abdominal oblique muscle",
@@ -3986,7 +4239,8 @@
    ],
    "ru": "Внутренняя косая мышца живота",
    "la": "M. obliquus internus abdominis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Internal abdominal oblique muscle"
   },
   "Transversus abdominis muscle.r": {
    "key": "Transversus abdominis muscle",
@@ -4001,7 +4255,8 @@
    ],
    "ru": "Поперечная мышца живота",
    "la": "M. transversus abdominis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Transversus abdominis muscle"
   },
   "Transversus abdominis muscle.l": {
    "key": "Transversus abdominis muscle",
@@ -4016,7 +4271,8 @@
    ],
    "ru": "Поперечная мышца живота",
    "la": "M. transversus abdominis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Transversus abdominis muscle"
   },
   "Linea alba": {
    "key": "Linea alba",
@@ -4031,7 +4287,8 @@
    ],
    "ru": "Белая линия живота",
    "la": "Linea alba",
-   "kind": "t"
+   "kind": "t",
+   "en": "Linea alba"
   },
   "Pyramidalis muscle.r": {
    "key": "Pyramidalis muscle",
@@ -4046,7 +4303,8 @@
    ],
    "ru": "Пирамидальная мышца",
    "la": "M. pyramidalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Pyramidalis muscle"
   },
   "Quadratus lumborum muscle.r": {
    "key": "Quadratus lumborum muscle",
@@ -4061,7 +4319,8 @@
    ],
    "ru": "Квадратная мышца поясницы",
    "la": "M. quadratus lumborum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Quadratus lumborum muscle"
   },
   "Pyramidalis muscle.l": {
    "key": "Pyramidalis muscle",
@@ -4076,7 +4335,8 @@
    ],
    "ru": "Пирамидальная мышца",
    "la": "M. pyramidalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Pyramidalis muscle"
   },
   "Quadratus lumborum muscle.l": {
    "key": "Quadratus lumborum muscle",
@@ -4091,7 +4351,8 @@
    ],
    "ru": "Квадратная мышца поясницы",
    "la": "M. quadratus lumborum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Quadratus lumborum muscle"
   },
   "Coccygeus muscle.r": {
    "key": "Coccygeus muscle",
@@ -4106,7 +4367,8 @@
    ],
    "ru": "Копчиковая мышца",
    "la": "M. coccygeus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Coccygeus muscle"
   },
   "Iliococcygeus muscle.r": {
    "key": "Iliococcygeus muscle",
@@ -4121,7 +4383,8 @@
    ],
    "ru": "Подвздошно-копчиковая мышца",
    "la": "M. iliococcygeus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Iliococcygeus muscle"
   },
   "Pubo-analis muscle.r": {
    "key": "Pubo-analis muscle",
@@ -4136,7 +4399,8 @@
    ],
    "ru": "Лобково-анальная мышца",
    "la": "M. puboanalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Pubo-analis muscle"
   },
   "Pubococcygeus muscle.r": {
    "key": "Pubococcygeus muscle",
@@ -4151,7 +4415,8 @@
    ],
    "ru": "Лобково-копчиковая мышца",
    "la": "M. pubococcygeus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Pubococcygeus muscle"
   },
   "Coccygeus muscle.l": {
    "key": "Coccygeus muscle",
@@ -4166,7 +4431,8 @@
    ],
    "ru": "Копчиковая мышца",
    "la": "M. coccygeus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Coccygeus muscle"
   },
   "Iliococcygeus muscle.l": {
    "key": "Iliococcygeus muscle",
@@ -4181,7 +4447,8 @@
    ],
    "ru": "Подвздошно-копчиковая мышца",
    "la": "M. iliococcygeus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Iliococcygeus muscle"
   },
   "Pubo-analis muscle.l": {
    "key": "Pubo-analis muscle",
@@ -4196,7 +4463,8 @@
    ],
    "ru": "Лобково-анальная мышца",
    "la": "M. puboanalis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Pubo-analis muscle"
   },
   "Pubococcygeus muscle.l": {
    "key": "Pubococcygeus muscle",
@@ -4211,7 +4479,8 @@
    ],
    "ru": "Лобково-копчиковая мышца",
    "la": "M. pubococcygeus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Pubococcygeus muscle"
   },
   "Acromial part of deltoid muscle.r": {
    "key": "Acromial part of deltoid muscle",
@@ -4226,7 +4495,8 @@
    ],
    "ru": "Акромиальная часть дельтовидной мышцы",
    "la": "Pars acromialis m. deltoidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "Acromial part of deltoid muscle"
   },
   "Clavicular part of deltoid muscle.r": {
    "key": "Clavicular part of deltoid muscle",
@@ -4241,7 +4511,8 @@
    ],
    "ru": "Ключичная часть дельтовидной мышцы",
    "la": "Pars clavicularis m. deltoidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "Clavicular part of deltoid muscle"
   },
   "Scapular spinal part of deltoid muscle.r": {
    "key": "Scapular spinal part of deltoid muscle",
@@ -4256,7 +4527,8 @@
    ],
    "ru": "Остистая часть дельтовидной мышцы",
    "la": "Pars spinalis m. deltoidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "Scapular spinal part of deltoid muscle"
   },
   "Acromial part of deltoid muscle.l": {
    "key": "Acromial part of deltoid muscle",
@@ -4271,7 +4543,8 @@
    ],
    "ru": "Акромиальная часть дельтовидной мышцы",
    "la": "Pars acromialis m. deltoidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "Acromial part of deltoid muscle"
   },
   "Clavicular part of deltoid muscle.l": {
    "key": "Clavicular part of deltoid muscle",
@@ -4286,7 +4559,8 @@
    ],
    "ru": "Ключичная часть дельтовидной мышцы",
    "la": "Pars clavicularis m. deltoidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "Clavicular part of deltoid muscle"
   },
   "Scapular spinal part of deltoid muscle.l": {
    "key": "Scapular spinal part of deltoid muscle",
@@ -4301,7 +4575,8 @@
    ],
    "ru": "Остистая часть дельтовидной мышцы",
    "la": "Pars spinalis m. deltoidei",
-   "kind": "m"
+   "kind": "m",
+   "en": "Scapular spinal part of deltoid muscle"
   },
   "Subscapularis muscle.r": {
    "key": "Subscapularis muscle",
@@ -4316,7 +4591,8 @@
    ],
    "ru": "Подлопаточная мышца",
    "la": "M. subscapularis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Subscapularis muscle"
   },
   "Supraspinatus muscle.r": {
    "key": "Supraspinatus muscle",
@@ -4331,7 +4607,8 @@
    ],
    "ru": "Надостная мышца",
    "la": "M. supraspinatus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Supraspinatus muscle"
   },
   "Teres minor muscle.r": {
    "key": "Teres minor muscle",
@@ -4346,7 +4623,8 @@
    ],
    "ru": "Малая круглая мышца",
    "la": "M. teres minor",
-   "kind": "m"
+   "kind": "m",
+   "en": "Teres minor muscle"
   },
   "Infraspinatus muscle.r": {
    "key": "Infraspinatus muscle",
@@ -4361,7 +4639,8 @@
    ],
    "ru": "Подостная мышца",
    "la": "M. infraspinatus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Infraspinatus muscle"
   },
   "Subscapularis muscle.l": {
    "key": "Subscapularis muscle",
@@ -4376,7 +4655,8 @@
    ],
    "ru": "Подлопаточная мышца",
    "la": "M. subscapularis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Subscapularis muscle"
   },
   "Supraspinatus muscle.l": {
    "key": "Supraspinatus muscle",
@@ -4391,7 +4671,8 @@
    ],
    "ru": "Надостная мышца",
    "la": "M. supraspinatus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Supraspinatus muscle"
   },
   "Teres minor muscle.l": {
    "key": "Teres minor muscle",
@@ -4406,7 +4687,8 @@
    ],
    "ru": "Малая круглая мышца",
    "la": "M. teres minor",
-   "kind": "m"
+   "kind": "m",
+   "en": "Teres minor muscle"
   },
   "Infraspinatus muscle.l": {
    "key": "Infraspinatus muscle",
@@ -4421,7 +4703,8 @@
    ],
    "ru": "Подостная мышца",
    "la": "M. infraspinatus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Infraspinatus muscle"
   },
   "Teres major muscle.r": {
    "key": "Teres major muscle",
@@ -4436,7 +4719,8 @@
    ],
    "ru": "Большая круглая мышца",
    "la": "M. teres major",
-   "kind": "m"
+   "kind": "m",
+   "en": "Teres major muscle"
   },
   "Teres major muscle.l": {
    "key": "Teres major muscle",
@@ -4451,7 +4735,8 @@
    ],
    "ru": "Большая круглая мышца",
    "la": "M. teres major",
-   "kind": "m"
+   "kind": "m",
+   "en": "Teres major muscle"
   },
   "Long head of biceps brachii.r": {
    "key": "Long head of biceps brachii",
@@ -4466,7 +4751,8 @@
    ],
    "ru": "Длинная головка двуглавой мышцы плеча",
    "la": "Caput longum m. bicipitis brachii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Long head of biceps brachii"
   },
   "Short head of biceps brachii.r": {
    "key": "Short head of biceps brachii",
@@ -4481,7 +4767,8 @@
    ],
    "ru": "Короткая головка двуглавой мышцы плеча",
    "la": "Caput breve m. bicipitis brachii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Short head of biceps brachii"
   },
   "Long head of biceps brachii.l": {
    "key": "Long head of biceps brachii",
@@ -4496,7 +4783,8 @@
    ],
    "ru": "Длинная головка двуглавой мышцы плеча",
    "la": "Caput longum m. bicipitis brachii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Long head of biceps brachii"
   },
   "Short head of biceps brachii.l": {
    "key": "Short head of biceps brachii",
@@ -4511,7 +4799,8 @@
    ],
    "ru": "Короткая головка двуглавой мышцы плеча",
    "la": "Caput breve m. bicipitis brachii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Short head of biceps brachii"
   },
   "Brachialis muscle.r": {
    "key": "Brachialis muscle",
@@ -4526,7 +4815,8 @@
    ],
    "ru": "Плечевая мышца",
    "la": "M. brachialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Brachialis muscle"
   },
   "Coracobrachialis muscle.r": {
    "key": "Coracobrachialis muscle",
@@ -4541,7 +4831,8 @@
    ],
    "ru": "Клювовидно-плечевая мышца",
    "la": "M. coracobrachialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Coracobrachialis muscle"
   },
   "Brachialis muscle.l": {
    "key": "Brachialis muscle",
@@ -4556,7 +4847,8 @@
    ],
    "ru": "Плечевая мышца",
    "la": "M. brachialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Brachialis muscle"
   },
   "Coracobrachialis muscle.l": {
    "key": "Coracobrachialis muscle",
@@ -4571,7 +4863,8 @@
    ],
    "ru": "Клювовидно-плечевая мышца",
    "la": "M. coracobrachialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Coracobrachialis muscle"
   },
   "Medial head of triceps brachii.r": {
    "key": "Medial head of triceps brachii",
@@ -4586,7 +4879,8 @@
    ],
    "ru": "Медиальная головка трёхглавой мышцы плеча",
    "la": "Caput mediale m. tricipitis brachii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Medial head of triceps brachii"
   },
   "Lateral head of triceps brachii.r": {
    "key": "Lateral head of triceps brachii",
@@ -4601,7 +4895,8 @@
    ],
    "ru": "Латеральная головка трёхглавой мышцы плеча",
    "la": "Caput laterale m. tricipitis brachii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lateral head of triceps brachii"
   },
   "Long head of triceps brachii.r": {
    "key": "Long head of triceps brachii",
@@ -4616,7 +4911,8 @@
    ],
    "ru": "Длинная головка трёхглавой мышцы плеча",
    "la": "Caput longum m. tricipitis brachii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Long head of triceps brachii"
   },
   "Medial head of triceps brachii.l": {
    "key": "Medial head of triceps brachii",
@@ -4631,7 +4927,8 @@
    ],
    "ru": "Медиальная головка трёхглавой мышцы плеча",
    "la": "Caput mediale m. tricipitis brachii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Medial head of triceps brachii"
   },
   "Lateral head of triceps brachii.l": {
    "key": "Lateral head of triceps brachii",
@@ -4646,7 +4943,8 @@
    ],
    "ru": "Латеральная головка трёхглавой мышцы плеча",
    "la": "Caput laterale m. tricipitis brachii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lateral head of triceps brachii"
   },
   "Long head of triceps brachii.l": {
    "key": "Long head of triceps brachii",
@@ -4661,7 +4959,8 @@
    ],
    "ru": "Длинная головка трёхглавой мышцы плеча",
    "la": "Caput longum m. tricipitis brachii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Long head of triceps brachii"
   },
   "Superficial head of pronator teres.r": {
    "key": "Superficial head of pronator teres",
@@ -4676,7 +4975,8 @@
    ],
    "ru": "Плечевая головка круглого пронатора",
    "la": "Caput humerale m. pronatoris teretis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superficial head of pronator teres"
   },
   "Deep head of pronator teres.r": {
    "key": "Deep head of pronator teres",
@@ -4691,7 +4991,8 @@
    ],
    "ru": "Локтевая головка круглого пронатора",
    "la": "Caput ulnare m. pronatoris teretis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Deep head of pronator teres"
   },
   "Superficial head of pronator teres.l": {
    "key": "Superficial head of pronator teres",
@@ -4706,7 +5007,8 @@
    ],
    "ru": "Плечевая головка круглого пронатора",
    "la": "Caput humerale m. pronatoris teretis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superficial head of pronator teres"
   },
   "Deep head of pronator teres.l": {
    "key": "Deep head of pronator teres",
@@ -4721,7 +5023,8 @@
    ],
    "ru": "Локтевая головка круглого пронатора",
    "la": "Caput ulnare m. pronatoris teretis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Deep head of pronator teres"
   },
   "Humeral head of flexor carpi ulnaris.r": {
    "key": "Humeral head of flexor carpi ulnaris",
@@ -4736,7 +5039,8 @@
    ],
    "ru": "Плечевая головка локтевого сгибателя запястья",
    "la": "Caput humerale m. flexoris carpi ulnaris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Humeral head of flexor carpi ulnaris"
   },
   "Ulnar head of flexor carpi ulnaris.r": {
    "key": "Ulnar head of flexor carpi ulnaris",
@@ -4751,7 +5055,8 @@
    ],
    "ru": "Локтевая головка локтевого сгибателя запястья",
    "la": "Caput ulnare m. flexoris carpi ulnaris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Ulnar head of flexor carpi ulnaris"
   },
   "Humeral head of flexor carpi ulnaris.l": {
    "key": "Humeral head of flexor carpi ulnaris",
@@ -4766,7 +5071,8 @@
    ],
    "ru": "Плечевая головка локтевого сгибателя запястья",
    "la": "Caput humerale m. flexoris carpi ulnaris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Humeral head of flexor carpi ulnaris"
   },
   "Ulnar head of flexor carpi ulnaris.l": {
    "key": "Ulnar head of flexor carpi ulnaris",
@@ -4781,7 +5087,8 @@
    ],
    "ru": "Локтевая головка локтевого сгибателя запястья",
    "la": "Caput ulnare m. flexoris carpi ulnaris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Ulnar head of flexor carpi ulnaris"
   },
   "Humero-ulnar head of flexor digitorum superficialis.r": {
    "key": "Humero-ulnar head of flexor digitorum superficialis",
@@ -4796,7 +5103,8 @@
    ],
    "ru": "Плечелоктевая головка поверхностного сгибателя пальцев",
    "la": "Caput humeroulnare m. flexoris digitorum superficialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Humero-ulnar head of flexor digitorum superficialis"
   },
   "Humero-ulnar head of flexor digitorum superficialis.l": {
    "key": "Humero-ulnar head of flexor digitorum superficialis",
@@ -4811,7 +5119,8 @@
    ],
    "ru": "Плечелоктевая головка поверхностного сгибателя пальцев",
    "la": "Caput humeroulnare m. flexoris digitorum superficialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Humero-ulnar head of flexor digitorum superficialis"
   },
   "Flexor carpi radialis.r": {
    "key": "Flexor carpi radialis",
@@ -4826,7 +5135,8 @@
    ],
    "ru": "Лучевой сгибатель запястья",
    "la": "M. flexor carpi radialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor carpi radialis"
   },
   "Palmaris longus muscle.r": {
    "key": "Palmaris longus muscle",
@@ -4841,7 +5151,8 @@
    ],
    "ru": "Длинная ладонная мышца",
    "la": "M. palmaris longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Palmaris longus muscle"
   },
   "Flexor carpi radialis.l": {
    "key": "Flexor carpi radialis",
@@ -4856,7 +5167,8 @@
    ],
    "ru": "Лучевой сгибатель запястья",
    "la": "M. flexor carpi radialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor carpi radialis"
   },
   "Palmaris longus muscle.l": {
    "key": "Palmaris longus muscle",
@@ -4871,7 +5183,8 @@
    ],
    "ru": "Длинная ладонная мышца",
    "la": "M. palmaris longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Palmaris longus muscle"
   },
   "Radial head of flexor digitorum superficialis.r": {
    "key": "Radial head of flexor digitorum superficialis",
@@ -4886,7 +5199,8 @@
    ],
    "ru": "Лучевая головка поверхностного сгибателя пальцев",
    "la": "Caput radiale m. flexoris digitorum superficialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Radial head of flexor digitorum superficialis"
   },
   "Flexor digitorum profundus.r": {
    "key": "Flexor digitorum profundus",
@@ -4901,7 +5215,8 @@
    ],
    "ru": "Глубокий сгибатель пальцев",
    "la": "M. flexor digitorum profundus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor digitorum profundus"
   },
   "Flexor pollicis longus.r": {
    "key": "Flexor pollicis longus",
@@ -4916,7 +5231,8 @@
    ],
    "ru": "Длинный сгибатель большого пальца кисти",
    "la": "M. flexor pollicis longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor pollicis longus"
   },
   "Pronator quadratus.r": {
    "key": "Pronator quadratus",
@@ -4931,7 +5247,8 @@
    ],
    "ru": "Квадратный пронатор",
    "la": "M. pronator quadratus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Pronator quadratus"
   },
   "Radial head of flexor digitorum superficialis.l": {
    "key": "Radial head of flexor digitorum superficialis",
@@ -4946,7 +5263,8 @@
    ],
    "ru": "Лучевая головка поверхностного сгибателя пальцев",
    "la": "Caput radiale m. flexoris digitorum superficialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Radial head of flexor digitorum superficialis"
   },
   "Flexor digitorum profundus.l": {
    "key": "Flexor digitorum profundus",
@@ -4961,7 +5279,8 @@
    ],
    "ru": "Глубокий сгибатель пальцев",
    "la": "M. flexor digitorum profundus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor digitorum profundus"
   },
   "Flexor pollicis longus.l": {
    "key": "Flexor pollicis longus",
@@ -4976,7 +5295,8 @@
    ],
    "ru": "Длинный сгибатель большого пальца кисти",
    "la": "M. flexor pollicis longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor pollicis longus"
   },
   "Pronator quadratus.l": {
    "key": "Pronator quadratus",
@@ -4991,7 +5311,8 @@
    ],
    "ru": "Квадратный пронатор",
    "la": "M. pronator quadratus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Pronator quadratus"
   },
   "Extensor digitorum.r": {
    "key": "Extensor digitorum",
@@ -5006,7 +5327,8 @@
    ],
    "ru": "Разгибатель пальцев",
    "la": "M. extensor digitorum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor digitorum"
   },
   "Extensor digitorum.l": {
    "key": "Extensor digitorum",
@@ -5021,7 +5343,8 @@
    ],
    "ru": "Разгибатель пальцев",
    "la": "M. extensor digitorum",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor digitorum"
   },
   "Ulnar head of extensor carpi ulnaris.r": {
    "key": "Ulnar head of extensor carpi ulnaris",
@@ -5036,7 +5359,8 @@
    ],
    "ru": "Локтевая головка локтевого разгибателя запястья",
    "la": "Caput ulnare m. extensoris carpi ulnaris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Ulnar head of extensor carpi ulnaris"
   },
   "Humeral head of extensor carpi ulnaris.r": {
    "key": "Humeral head of extensor carpi ulnaris",
@@ -5051,7 +5375,8 @@
    ],
    "ru": "Плечевая головка локтевого разгибателя запястья",
    "la": "Caput humerale m. extensoris carpi ulnaris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Humeral head of extensor carpi ulnaris"
   },
   "Ulnar head of extensor carpi ulnaris.l": {
    "key": "Ulnar head of extensor carpi ulnaris",
@@ -5066,7 +5391,8 @@
    ],
    "ru": "Локтевая головка локтевого разгибателя запястья",
    "la": "Caput ulnare m. extensoris carpi ulnaris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Ulnar head of extensor carpi ulnaris"
   },
   "Humeral head of extensor carpi ulnaris.l": {
    "key": "Humeral head of extensor carpi ulnaris",
@@ -5081,7 +5407,8 @@
    ],
    "ru": "Плечевая головка локтевого разгибателя запястья",
    "la": "Caput humerale m. extensoris carpi ulnaris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Humeral head of extensor carpi ulnaris"
   },
   "Brachioradialis muscle.r": {
    "key": "Brachioradialis muscle",
@@ -5096,7 +5423,8 @@
    ],
    "ru": "Плечелучевая мышца",
    "la": "M. brachioradialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Brachioradialis muscle"
   },
   "Extensor carpi radialis longus.r": {
    "key": "Extensor carpi radialis longus",
@@ -5111,7 +5439,8 @@
    ],
    "ru": "Длинный лучевой разгибатель запястья",
    "la": "M. extensor carpi radialis longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor carpi radialis longus"
   },
   "Extensor carpi radialis brevis.r": {
    "key": "Extensor carpi radialis brevis",
@@ -5126,7 +5455,8 @@
    ],
    "ru": "Короткий лучевой разгибатель запястья",
    "la": "M. extensor carpi radialis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor carpi radialis brevis"
   },
   "Anconeus muscle.r": {
    "key": "Anconeus muscle",
@@ -5141,7 +5471,8 @@
    ],
    "ru": "Локтевая мышца",
    "la": "M. anconeus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Anconeus muscle"
   },
   "Extensor digiti minimi.r": {
    "key": "Extensor digiti minimi",
@@ -5156,7 +5487,8 @@
    ],
    "ru": "Разгибатель мизинца",
    "la": "M. extensor digiti minimi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor digiti minimi"
   },
   "Brachioradialis muscle.l": {
    "key": "Brachioradialis muscle",
@@ -5171,7 +5503,8 @@
    ],
    "ru": "Плечелучевая мышца",
    "la": "M. brachioradialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Brachioradialis muscle"
   },
   "Extensor carpi radialis longus.l": {
    "key": "Extensor carpi radialis longus",
@@ -5186,7 +5519,8 @@
    ],
    "ru": "Длинный лучевой разгибатель запястья",
    "la": "M. extensor carpi radialis longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor carpi radialis longus"
   },
   "Extensor carpi radialis brevis.l": {
    "key": "Extensor carpi radialis brevis",
@@ -5201,7 +5535,8 @@
    ],
    "ru": "Короткий лучевой разгибатель запястья",
    "la": "M. extensor carpi radialis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor carpi radialis brevis"
   },
   "Anconeus muscle.l": {
    "key": "Anconeus muscle",
@@ -5216,7 +5551,8 @@
    ],
    "ru": "Локтевая мышца",
    "la": "M. anconeus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Anconeus muscle"
   },
   "Extensor digiti minimi.l": {
    "key": "Extensor digiti minimi",
@@ -5231,7 +5567,8 @@
    ],
    "ru": "Разгибатель мизинца",
    "la": "M. extensor digiti minimi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor digiti minimi"
   },
   "Supinator.r": {
    "key": "Supinator",
@@ -5246,7 +5583,8 @@
    ],
    "ru": "Мышца-супинатор",
    "la": "M. supinator",
-   "kind": "m"
+   "kind": "m",
+   "en": "Supinator"
   },
   "Supinator.l": {
    "key": "Supinator",
@@ -5261,7 +5599,8 @@
    ],
    "ru": "Мышца-супинатор",
    "la": "M. supinator",
-   "kind": "m"
+   "kind": "m",
+   "en": "Supinator"
   },
   "Abductor pollicis longus.r": {
    "key": "Abductor pollicis longus",
@@ -5276,7 +5615,8 @@
    ],
    "ru": "Длинная мышца, отводящая большой палец кисти",
    "la": "M. abductor pollicis longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Abductor pollicis longus"
   },
   "Extensor indicis.r": {
    "key": "Extensor indicis",
@@ -5291,7 +5631,8 @@
    ],
    "ru": "Разгибатель указательного пальца",
    "la": "M. extensor indicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor indicis"
   },
   "Extensor pollicis brevis.r": {
    "key": "Extensor pollicis brevis",
@@ -5306,7 +5647,8 @@
    ],
    "ru": "Короткий разгибатель большого пальца кисти",
    "la": "M. extensor pollicis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor pollicis brevis"
   },
   "Extensor pollicis longus.r": {
    "key": "Extensor pollicis longus",
@@ -5321,7 +5663,8 @@
    ],
    "ru": "Длинный разгибатель большого пальца кисти",
    "la": "M. extensor pollicis longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor pollicis longus"
   },
   "Abductor pollicis longus.l": {
    "key": "Abductor pollicis longus",
@@ -5336,7 +5679,8 @@
    ],
    "ru": "Длинная мышца, отводящая большой палец кисти",
    "la": "M. abductor pollicis longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Abductor pollicis longus"
   },
   "Extensor indicis.l": {
    "key": "Extensor indicis",
@@ -5351,7 +5695,8 @@
    ],
    "ru": "Разгибатель указательного пальца",
    "la": "M. extensor indicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor indicis"
   },
   "Extensor pollicis brevis.l": {
    "key": "Extensor pollicis brevis",
@@ -5366,7 +5711,8 @@
    ],
    "ru": "Короткий разгибатель большого пальца кисти",
    "la": "M. extensor pollicis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor pollicis brevis"
   },
   "Extensor pollicis longus.l": {
    "key": "Extensor pollicis longus",
@@ -5381,7 +5727,8 @@
    ],
    "ru": "Длинный разгибатель большого пальца кисти",
    "la": "M. extensor pollicis longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor pollicis longus"
   },
   "Superficial head of flexor pollicis brevis.r": {
    "key": "Superficial head of flexor pollicis brevis",
@@ -5396,7 +5743,8 @@
    ],
    "ru": "Поверхностная головка короткого сгибателя большого пальца кисти",
    "la": "Caput superficiale m. flexoris pollicis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superficial head of flexor pollicis brevis"
   },
   "Deep head of flexor pollicis brevis.r": {
    "key": "Deep head of flexor pollicis brevis",
@@ -5411,7 +5759,8 @@
    ],
    "ru": "Глубокая головка короткого сгибателя большого пальца кисти",
    "la": "Caput profundum m. flexoris pollicis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Deep head of flexor pollicis brevis"
   },
   "Superficial head of flexor pollicis brevis.l": {
    "key": "Superficial head of flexor pollicis brevis",
@@ -5426,7 +5775,8 @@
    ],
    "ru": "Поверхностная головка короткого сгибателя большого пальца кисти",
    "la": "Caput superficiale m. flexoris pollicis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superficial head of flexor pollicis brevis"
   },
   "Deep head of flexor pollicis brevis.l": {
    "key": "Deep head of flexor pollicis brevis",
@@ -5441,7 +5791,8 @@
    ],
    "ru": "Глубокая головка короткого сгибателя большого пальца кисти",
    "la": "Caput profundum m. flexoris pollicis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Deep head of flexor pollicis brevis"
   },
   "Oblique head of adductor pollicis.r": {
    "key": "Oblique head of adductor pollicis",
@@ -5456,7 +5807,8 @@
    ],
    "ru": "Косая головка мышцы, приводящей большой палец кисти",
    "la": "Caput obliquum m. adductoris pollicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Oblique head of adductor pollicis"
   },
   "Transverse head of adductor pollicis.r": {
    "key": "Transverse head of adductor pollicis",
@@ -5471,7 +5823,8 @@
    ],
    "ru": "Поперечная головка мышцы, приводящей большой палец кисти",
    "la": "Caput transversum m. adductoris pollicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Transverse head of adductor pollicis"
   },
   "Oblique head of adductor pollicis.l": {
    "key": "Oblique head of adductor pollicis",
@@ -5486,7 +5839,8 @@
    ],
    "ru": "Косая головка мышцы, приводящей большой палец кисти",
    "la": "Caput obliquum m. adductoris pollicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Oblique head of adductor pollicis"
   },
   "Transverse head of adductor pollicis.l": {
    "key": "Transverse head of adductor pollicis",
@@ -5501,7 +5855,8 @@
    ],
    "ru": "Поперечная головка мышцы, приводящей большой палец кисти",
    "la": "Caput transversum m. adductoris pollicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Transverse head of adductor pollicis"
   },
   "Abductor pollicis brevis.r": {
    "key": "Abductor pollicis brevis",
@@ -5516,7 +5871,8 @@
    ],
    "ru": "Короткая мышца, отводящая большой палец кисти",
    "la": "M. abductor pollicis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Abductor pollicis brevis"
   },
   "Opponens pollicis muscle.r": {
    "key": "Opponens pollicis muscle",
@@ -5531,7 +5887,8 @@
    ],
    "ru": "Мышца, противопоставляющая большой палец кисти",
    "la": "M. opponens pollicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Opponens pollicis muscle"
   },
   "Abductor digiti minimi of hand.r": {
    "key": "Abductor digiti minimi of hand",
@@ -5546,7 +5903,8 @@
    ],
    "ru": "Мышца, отводящая мизинец кисти",
    "la": "M. abductor digiti minimi manus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Abductor digiti minimi of hand"
   },
   "Flexor digiti minimi of hand.r": {
    "key": "Flexor digiti minimi of hand",
@@ -5561,7 +5919,8 @@
    ],
    "ru": "Короткий сгибатель мизинца кисти",
    "la": "M. flexor digiti minimi brevis manus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor digiti minimi of hand"
   },
   "Opponens digiti minimi muscle of hand.r": {
    "key": "Opponens digiti minimi muscle of hand",
@@ -5576,7 +5935,8 @@
    ],
    "ru": "Мышца, противопоставляющая мизинец кисти",
    "la": "M. opponens digiti minimi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Opponens digiti minimi muscle of hand"
   },
   "Lumbrical muscles of hand.r": {
    "key": "Lumbrical muscles of hand",
@@ -5591,7 +5951,8 @@
    ],
    "ru": "Червеобразные мышцы кисти",
    "la": "Mm. lumbricales manus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lumbrical muscles of hand"
   },
   "Dorsal interossei muscles of hand.r": {
    "key": "Dorsal interossei muscles of hand",
@@ -5606,7 +5967,8 @@
    ],
    "ru": "Тыльные межкостные мышцы кисти",
    "la": "Mm. interossei dorsales manus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Dorsal interossei muscles of hand"
   },
   "Palmar interossei muscles.r": {
    "key": "Palmar interossei muscles",
@@ -5621,7 +5983,8 @@
    ],
    "ru": "Ладонные межкостные мышцы",
    "la": "Mm. interossei palmares",
-   "kind": "m"
+   "kind": "m",
+   "en": "Palmar interossei muscles"
   },
   "Abductor pollicis brevis.l": {
    "key": "Abductor pollicis brevis",
@@ -5636,7 +5999,8 @@
    ],
    "ru": "Короткая мышца, отводящая большой палец кисти",
    "la": "M. abductor pollicis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Abductor pollicis brevis"
   },
   "Opponens pollicis muscle.l": {
    "key": "Opponens pollicis muscle",
@@ -5651,7 +6015,8 @@
    ],
    "ru": "Мышца, противопоставляющая большой палец кисти",
    "la": "M. opponens pollicis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Opponens pollicis muscle"
   },
   "Abductor digiti minimi of hand.l": {
    "key": "Abductor digiti minimi of hand",
@@ -5666,7 +6031,8 @@
    ],
    "ru": "Мышца, отводящая мизинец кисти",
    "la": "M. abductor digiti minimi manus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Abductor digiti minimi of hand"
   },
   "Flexor digiti minimi of hand.l": {
    "key": "Flexor digiti minimi of hand",
@@ -5681,7 +6047,8 @@
    ],
    "ru": "Короткий сгибатель мизинца кисти",
    "la": "M. flexor digiti minimi brevis manus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor digiti minimi of hand"
   },
   "Opponens digiti minimi muscle of hand.l": {
    "key": "Opponens digiti minimi muscle of hand",
@@ -5696,7 +6063,8 @@
    ],
    "ru": "Мышца, противопоставляющая мизинец кисти",
    "la": "M. opponens digiti minimi",
-   "kind": "m"
+   "kind": "m",
+   "en": "Opponens digiti minimi muscle of hand"
   },
   "Lumbrical muscles of hand.l": {
    "key": "Lumbrical muscles of hand",
@@ -5711,7 +6079,8 @@
    ],
    "ru": "Червеобразные мышцы кисти",
    "la": "Mm. lumbricales manus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lumbrical muscles of hand"
   },
   "Dorsal interossei muscles of hand.l": {
    "key": "Dorsal interossei muscles of hand",
@@ -5726,7 +6095,8 @@
    ],
    "ru": "Тыльные межкостные мышцы кисти",
    "la": "Mm. interossei dorsales manus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Dorsal interossei muscles of hand"
   },
   "Palmar interossei muscles.l": {
    "key": "Palmar interossei muscles",
@@ -5741,7 +6111,8 @@
    ],
    "ru": "Ладонные межкостные мышцы",
    "la": "Mm. interossei palmares",
-   "kind": "m"
+   "kind": "m",
+   "en": "Palmar interossei muscles"
   },
   "Iliacus muscle.r": {
    "key": "Iliacus muscle",
@@ -5756,7 +6127,8 @@
    ],
    "ru": "Подвздошная мышца",
    "la": "M. iliacus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Iliacus muscle"
   },
   "Psoas major.r": {
    "key": "Psoas major",
@@ -5771,7 +6143,8 @@
    ],
    "ru": "Большая поясничная мышца",
    "la": "M. psoas major",
-   "kind": "m"
+   "kind": "m",
+   "en": "Psoas major"
   },
   "Iliacus muscle.l": {
    "key": "Iliacus muscle",
@@ -5786,7 +6159,8 @@
    ],
    "ru": "Подвздошная мышца",
    "la": "M. iliacus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Iliacus muscle"
   },
   "Psoas major.l": {
    "key": "Psoas major",
@@ -5801,7 +6175,8 @@
    ],
    "ru": "Большая поясничная мышца",
    "la": "M. psoas major",
-   "kind": "m"
+   "kind": "m",
+   "en": "Psoas major"
   },
   "Gluteus medius muscle.r": {
    "key": "Gluteus medius muscle",
@@ -5816,7 +6191,8 @@
    ],
    "ru": "Средняя ягодичная мышца",
    "la": "M. gluteus medius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Gluteus medius muscle"
   },
   "Gluteus maximus muscle.r": {
    "key": "Gluteus maximus muscle",
@@ -5831,7 +6207,8 @@
    ],
    "ru": "Большая ягодичная мышца",
    "la": "M. gluteus maximus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Gluteus maximus muscle"
   },
   "Gluteus minimus muscle.r": {
    "key": "Gluteus minimus muscle",
@@ -5846,7 +6223,8 @@
    ],
    "ru": "Малая ягодичная мышца",
    "la": "M. gluteus minimus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Gluteus minimus muscle"
   },
   "Tensor fasciae latae.r": {
    "key": "Tensor fasciae latae",
@@ -5861,7 +6239,8 @@
    ],
    "ru": "Мышца, напрягающая широкую фасцию",
    "la": "M. tensor fasciae latae",
-   "kind": "m"
+   "kind": "m",
+   "en": "Tensor fasciae latae"
   },
   "Gluteus medius muscle.l": {
    "key": "Gluteus medius muscle",
@@ -5876,7 +6255,8 @@
    ],
    "ru": "Средняя ягодичная мышца",
    "la": "M. gluteus medius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Gluteus medius muscle"
   },
   "Gluteus maximus muscle.l": {
    "key": "Gluteus maximus muscle",
@@ -5891,7 +6271,8 @@
    ],
    "ru": "Большая ягодичная мышца",
    "la": "M. gluteus maximus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Gluteus maximus muscle"
   },
   "Gluteus minimus muscle.l": {
    "key": "Gluteus minimus muscle",
@@ -5906,7 +6287,8 @@
    ],
    "ru": "Малая ягодичная мышца",
    "la": "M. gluteus minimus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Gluteus minimus muscle"
   },
   "Tensor fasciae latae.l": {
    "key": "Tensor fasciae latae",
@@ -5921,7 +6303,8 @@
    ],
    "ru": "Мышца, напрягающая широкую фасцию",
    "la": "M. tensor fasciae latae",
-   "kind": "m"
+   "kind": "m",
+   "en": "Tensor fasciae latae"
   },
   "Piriformis muscle.r": {
    "key": "Piriformis muscle",
@@ -5936,7 +6319,8 @@
    ],
    "ru": "Грушевидная мышца",
    "la": "M. piriformis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Piriformis muscle"
   },
   "Quadratus femoris muscle.r": {
    "key": "Quadratus femoris muscle",
@@ -5951,7 +6335,8 @@
    ],
    "ru": "Квадратная мышца бедра",
    "la": "M. quadratus femoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Quadratus femoris muscle"
   },
   "Inferior gemellus muscle.r": {
    "key": "Inferior gemellus muscle",
@@ -5966,7 +6351,8 @@
    ],
    "ru": "Нижняя близнецовая мышца",
    "la": "M. gemellus inferior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Inferior gemellus muscle"
   },
   "Obturator internus.r": {
    "key": "Obturator internus",
@@ -5981,7 +6367,8 @@
    ],
    "ru": "Внутренняя запирательная мышца",
    "la": "M. obturatorius internus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Obturator internus"
   },
   "Superior gemellus muscle.r": {
    "key": "Superior gemellus muscle",
@@ -5996,7 +6383,8 @@
    ],
    "ru": "Верхняя близнецовая мышца",
    "la": "M. gemellus superior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superior gemellus muscle"
   },
   "Piriformis muscle.l": {
    "key": "Piriformis muscle",
@@ -6011,7 +6399,8 @@
    ],
    "ru": "Грушевидная мышца",
    "la": "M. piriformis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Piriformis muscle"
   },
   "Quadratus femoris muscle.l": {
    "key": "Quadratus femoris muscle",
@@ -6026,7 +6415,8 @@
    ],
    "ru": "Квадратная мышца бедра",
    "la": "M. quadratus femoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Quadratus femoris muscle"
   },
   "Inferior gemellus muscle.l": {
    "key": "Inferior gemellus muscle",
@@ -6041,7 +6431,8 @@
    ],
    "ru": "Нижняя близнецовая мышца",
    "la": "M. gemellus inferior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Inferior gemellus muscle"
   },
   "Obturator internus.l": {
    "key": "Obturator internus",
@@ -6056,7 +6447,8 @@
    ],
    "ru": "Внутренняя запирательная мышца",
    "la": "M. obturatorius internus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Obturator internus"
   },
   "Superior gemellus muscle.l": {
    "key": "Superior gemellus muscle",
@@ -6071,7 +6463,8 @@
    ],
    "ru": "Верхняя близнецовая мышца",
    "la": "M. gemellus superior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Superior gemellus muscle"
   },
   "Lateral patellar retinaculum.r": {
    "key": "Lateral patellar retinaculum",
@@ -6086,7 +6479,8 @@
    ],
    "ru": "Латеральная поддерживающая связка надколенника",
    "la": "Retinaculum patellae laterale",
-   "kind": "t"
+   "kind": "t",
+   "en": "Lateral patellar retinaculum"
   },
   "Medial patellar retinaculum.r": {
    "key": "Medial patellar retinaculum",
@@ -6101,7 +6495,8 @@
    ],
    "ru": "Медиальная поддерживающая связка надколенника",
    "la": "Retinaculum patellae mediale",
-   "kind": "t"
+   "kind": "t",
+   "en": "Medial patellar retinaculum"
   },
   "Lateral patellar retinaculum.l": {
    "key": "Lateral patellar retinaculum",
@@ -6116,7 +6511,8 @@
    ],
    "ru": "Латеральная поддерживающая связка надколенника",
    "la": "Retinaculum patellae laterale",
-   "kind": "t"
+   "kind": "t",
+   "en": "Lateral patellar retinaculum"
   },
   "Rectus femoris muscle.r": {
    "key": "Rectus femoris muscle",
@@ -6131,7 +6527,8 @@
    ],
    "ru": "Прямая мышца бедра",
    "la": "M. rectus femoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rectus femoris muscle"
   },
   "Vastus lateralis muscle.r": {
    "key": "Vastus lateralis muscle",
@@ -6146,7 +6543,8 @@
    ],
    "ru": "Латеральная широкая мышца бедра",
    "la": "M. vastus lateralis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Vastus lateralis muscle"
   },
   "Vastus medialis muscle.r": {
    "key": "Vastus medialis muscle",
@@ -6161,7 +6559,8 @@
    ],
    "ru": "Медиальная широкая мышца бедра",
    "la": "M. vastus medialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Vastus medialis muscle"
   },
   "Vastus intermedius muscle.r": {
    "key": "Vastus intermedius muscle",
@@ -6176,7 +6575,8 @@
    ],
    "ru": "Промежуточная широкая мышца бедра",
    "la": "M. vastus intermedius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Vastus intermedius muscle"
   },
   "Rectus femoris muscle.l": {
    "key": "Rectus femoris muscle",
@@ -6191,7 +6591,8 @@
    ],
    "ru": "Прямая мышца бедра",
    "la": "M. rectus femoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Rectus femoris muscle"
   },
   "Vastus lateralis muscle.l": {
    "key": "Vastus lateralis muscle",
@@ -6206,7 +6607,8 @@
    ],
    "ru": "Латеральная широкая мышца бедра",
    "la": "M. vastus lateralis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Vastus lateralis muscle"
   },
   "Vastus medialis muscle.l": {
    "key": "Vastus medialis muscle",
@@ -6221,7 +6623,8 @@
    ],
    "ru": "Медиальная широкая мышца бедра",
    "la": "M. vastus medialis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Vastus medialis muscle"
   },
   "Vastus intermedius muscle.l": {
    "key": "Vastus intermedius muscle",
@@ -6236,7 +6639,8 @@
    ],
    "ru": "Промежуточная широкая мышца бедра",
    "la": "M. vastus intermedius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Vastus intermedius muscle"
   },
   "Sartorius muscle.r": {
    "key": "Sartorius muscle",
@@ -6251,7 +6655,8 @@
    ],
    "ru": "Портняжная мышца",
    "la": "M. sartorius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Sartorius muscle"
   },
   "Sartorius muscle.l": {
    "key": "Sartorius muscle",
@@ -6266,7 +6671,8 @@
    ],
    "ru": "Портняжная мышца",
    "la": "M. sartorius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Sartorius muscle"
   },
   "Adductor magnus.r": {
    "key": "Adductor magnus",
@@ -6281,7 +6687,8 @@
    ],
    "ru": "Большая приводящая мышца",
    "la": "M. adductor magnus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Adductor magnus"
   },
   "Adductor longus.r": {
    "key": "Adductor longus",
@@ -6296,7 +6703,8 @@
    ],
    "ru": "Длинная приводящая мышца",
    "la": "M. adductor longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Adductor longus"
   },
   "Pectineus muscle.r": {
    "key": "Pectineus muscle",
@@ -6311,7 +6719,8 @@
    ],
    "ru": "Гребенчатая мышца",
    "la": "M. pectineus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Pectineus muscle"
   },
   "Adductor brevis.r": {
    "key": "Adductor brevis",
@@ -6326,7 +6735,8 @@
    ],
    "ru": "Короткая приводящая мышца",
    "la": "M. adductor brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Adductor brevis"
   },
   "(Adductor minimus).r": {
    "key": "(Adductor minimus)",
@@ -6341,7 +6751,8 @@
    ],
    "ru": "Малая приводящая мышца (непостоянная часть большой приводящей)",
    "la": "M. adductor minimus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Adductor minimus"
   },
   "Gracilis muscle.r": {
    "key": "Gracilis muscle",
@@ -6356,7 +6767,8 @@
    ],
    "ru": "Тонкая мышца",
    "la": "M. gracilis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Gracilis muscle"
   },
   "Obturator externus.r": {
    "key": "Obturator externus",
@@ -6371,7 +6783,8 @@
    ],
    "ru": "Наружная запирательная мышца",
    "la": "M. obturatorius externus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Obturator externus"
   },
   "Adductor magnus.l": {
    "key": "Adductor magnus",
@@ -6386,7 +6799,8 @@
    ],
    "ru": "Большая приводящая мышца",
    "la": "M. adductor magnus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Adductor magnus"
   },
   "Adductor longus.l": {
    "key": "Adductor longus",
@@ -6401,7 +6815,8 @@
    ],
    "ru": "Длинная приводящая мышца",
    "la": "M. adductor longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Adductor longus"
   },
   "Pectineus muscle.l": {
    "key": "Pectineus muscle",
@@ -6416,7 +6831,8 @@
    ],
    "ru": "Гребенчатая мышца",
    "la": "M. pectineus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Pectineus muscle"
   },
   "Adductor brevis.l": {
    "key": "Adductor brevis",
@@ -6431,7 +6847,8 @@
    ],
    "ru": "Короткая приводящая мышца",
    "la": "M. adductor brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Adductor brevis"
   },
   "(Adductor minimus).l": {
    "key": "(Adductor minimus)",
@@ -6446,7 +6863,8 @@
    ],
    "ru": "Малая приводящая мышца (непостоянная часть большой приводящей)",
    "la": "M. adductor minimus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Adductor minimus"
   },
   "Gracilis muscle.l": {
    "key": "Gracilis muscle",
@@ -6461,7 +6879,8 @@
    ],
    "ru": "Тонкая мышца",
    "la": "M. gracilis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Gracilis muscle"
   },
   "Obturator externus.l": {
    "key": "Obturator externus",
@@ -6476,7 +6895,8 @@
    ],
    "ru": "Наружная запирательная мышца",
    "la": "M. obturatorius externus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Obturator externus"
   },
   "Long head of biceps femoris.r": {
    "key": "Long head of biceps femoris",
@@ -6491,7 +6911,8 @@
    ],
    "ru": "Длинная головка двуглавой мышцы бедра",
    "la": "Caput longum m. bicipitis femoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Long head of biceps femoris"
   },
   "Short head of biceps femoris.r": {
    "key": "Short head of biceps femoris",
@@ -6506,7 +6927,8 @@
    ],
    "ru": "Короткая головка двуглавой мышцы бедра",
    "la": "Caput breve m. bicipitis femoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Short head of biceps femoris"
   },
   "Long head of biceps femoris.l": {
    "key": "Long head of biceps femoris",
@@ -6521,7 +6943,8 @@
    ],
    "ru": "Длинная головка двуглавой мышцы бедра",
    "la": "Caput longum m. bicipitis femoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Long head of biceps femoris"
   },
   "Short head of biceps femoris.l": {
    "key": "Short head of biceps femoris",
@@ -6536,7 +6959,8 @@
    ],
    "ru": "Короткая головка двуглавой мышцы бедра",
    "la": "Caput breve m. bicipitis femoris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Short head of biceps femoris"
   },
   "Semimembranosus muscle.r": {
    "key": "Semimembranosus muscle",
@@ -6551,7 +6975,8 @@
    ],
    "ru": "Полуперепончатая мышца",
    "la": "M. semimembranosus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Semimembranosus muscle"
   },
   "Semitendinosus muscle.r": {
    "key": "Semitendinosus muscle",
@@ -6566,7 +6991,8 @@
    ],
    "ru": "Полусухожильная мышца",
    "la": "M. semitendinosus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Semitendinosus muscle"
   },
   "Semimembranosus muscle.l": {
    "key": "Semimembranosus muscle",
@@ -6581,7 +7007,8 @@
    ],
    "ru": "Полуперепончатая мышца",
    "la": "M. semimembranosus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Semimembranosus muscle"
   },
   "Semitendinosus muscle.l": {
    "key": "Semitendinosus muscle",
@@ -6596,7 +7023,8 @@
    ],
    "ru": "Полусухожильная мышца",
    "la": "M. semitendinosus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Semitendinosus muscle"
   },
   "Extensor digitorum longus.r": {
    "key": "Extensor digitorum longus",
@@ -6611,7 +7039,8 @@
    ],
    "ru": "Длинный разгибатель пальцев стопы",
    "la": "M. extensor digitorum longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor digitorum longus"
   },
   "Tendon of extensor digitorum longus.r": {
    "key": "Tendon of extensor digitorum longus",
@@ -6626,7 +7055,8 @@
    ],
    "ru": "Сухожилие длинного разгибателя пальцев стопы",
    "la": "Tendo m. extensoris digitorum longi",
-   "kind": "t"
+   "kind": "t",
+   "en": "Tendon of extensor digitorum longus"
   },
   "Extensor digitorum longus.l": {
    "key": "Extensor digitorum longus",
@@ -6641,7 +7071,8 @@
    ],
    "ru": "Длинный разгибатель пальцев стопы",
    "la": "M. extensor digitorum longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor digitorum longus"
   },
   "Tendon of extensor digitorum longus.l": {
    "key": "Tendon of extensor digitorum longus",
@@ -6656,7 +7087,8 @@
    ],
    "ru": "Сухожилие длинного разгибателя пальцев стопы",
    "la": "Tendo m. extensoris digitorum longi",
-   "kind": "t"
+   "kind": "t",
+   "en": "Tendon of extensor digitorum longus"
   },
   "Tibialis anterior muscle.r": {
    "key": "Tibialis anterior muscle",
@@ -6671,7 +7103,8 @@
    ],
    "ru": "Передняя большеберцовая мышца",
    "la": "M. tibialis anterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Tibialis anterior muscle"
   },
   "Fibularis tertius muscle.r": {
    "key": "Fibularis tertius muscle",
@@ -6686,7 +7119,8 @@
    ],
    "ru": "Третья малоберцовая мышца",
    "la": "M. fibularis (peroneus) tertius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Fibularis tertius muscle"
   },
   "Extensor hallucis longus.r": {
    "key": "Extensor hallucis longus",
@@ -6701,7 +7135,8 @@
    ],
    "ru": "Длинный разгибатель большого пальца стопы",
    "la": "M. extensor hallucis longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor hallucis longus"
   },
   "Tibialis anterior muscle.l": {
    "key": "Tibialis anterior muscle",
@@ -6716,7 +7151,8 @@
    ],
    "ru": "Передняя большеберцовая мышца",
    "la": "M. tibialis anterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Tibialis anterior muscle"
   },
   "Fibularis tertius muscle.l": {
    "key": "Fibularis tertius muscle",
@@ -6731,7 +7167,8 @@
    ],
    "ru": "Третья малоберцовая мышца",
    "la": "M. fibularis (peroneus) tertius",
-   "kind": "m"
+   "kind": "m",
+   "en": "Fibularis tertius muscle"
   },
   "Extensor hallucis longus.l": {
    "key": "Extensor hallucis longus",
@@ -6746,7 +7183,8 @@
    ],
    "ru": "Длинный разгибатель большого пальца стопы",
    "la": "M. extensor hallucis longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor hallucis longus"
   },
   "Fibularis longus muscle.r": {
    "key": "Fibularis longus muscle",
@@ -6761,7 +7199,8 @@
    ],
    "ru": "Длинная малоберцовая мышца",
    "la": "M. fibularis (peroneus) longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Fibularis longus muscle"
   },
   "Fibularis brevis muscle.r": {
    "key": "Fibularis brevis muscle",
@@ -6776,7 +7215,8 @@
    ],
    "ru": "Короткая малоберцовая мышца",
    "la": "M. fibularis (peroneus) brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Fibularis brevis muscle"
   },
   "Fibularis longus muscle.l": {
    "key": "Fibularis longus muscle",
@@ -6791,7 +7231,8 @@
    ],
    "ru": "Длинная малоберцовая мышца",
    "la": "M. fibularis (peroneus) longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Fibularis longus muscle"
   },
   "Fibularis brevis muscle.l": {
    "key": "Fibularis brevis muscle",
@@ -6806,7 +7247,8 @@
    ],
    "ru": "Короткая малоберцовая мышца",
    "la": "M. fibularis (peroneus) brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Fibularis brevis muscle"
   },
   "Lateral head of gastrocnemius.r": {
    "key": "Lateral head of gastrocnemius",
@@ -6821,7 +7263,8 @@
    ],
    "ru": "Латеральная головка икроножной мышцы",
    "la": "Caput laterale m. gastrocnemii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lateral head of gastrocnemius"
   },
   "Medial head of gastrocnemius.r": {
    "key": "Medial head of gastrocnemius",
@@ -6836,7 +7279,8 @@
    ],
    "ru": "Медиальная головка икроножной мышцы",
    "la": "Caput mediale m. gastrocnemii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Medial head of gastrocnemius"
   },
   "Calcaneal tendon.r": {
    "key": "Calcaneal tendon",
@@ -6851,7 +7295,8 @@
    ],
    "ru": "Пяточное (ахиллово) сухожилие",
    "la": "Tendo calcaneus",
-   "kind": "t"
+   "kind": "t",
+   "en": "Calcaneal tendon"
   },
   "Lateral head of gastrocnemius.l": {
    "key": "Lateral head of gastrocnemius",
@@ -6866,7 +7311,8 @@
    ],
    "ru": "Латеральная головка икроножной мышцы",
    "la": "Caput laterale m. gastrocnemii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lateral head of gastrocnemius"
   },
   "Medial head of gastrocnemius.l": {
    "key": "Medial head of gastrocnemius",
@@ -6881,7 +7327,8 @@
    ],
    "ru": "Медиальная головка икроножной мышцы",
    "la": "Caput mediale m. gastrocnemii",
-   "kind": "m"
+   "kind": "m",
+   "en": "Medial head of gastrocnemius"
   },
   "Calcaneal tendon.l": {
    "key": "Calcaneal tendon",
@@ -6896,7 +7343,8 @@
    ],
    "ru": "Пяточное (ахиллово) сухожилие",
    "la": "Tendo calcaneus",
-   "kind": "t"
+   "kind": "t",
+   "en": "Calcaneal tendon"
   },
   "Soleus muscle.r": {
    "key": "Soleus muscle",
@@ -6911,7 +7359,8 @@
    ],
    "ru": "Камбаловидная мышца",
    "la": "M. soleus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Soleus muscle"
   },
   "Soleus muscle.l": {
    "key": "Soleus muscle",
@@ -6926,7 +7375,8 @@
    ],
    "ru": "Камбаловидная мышца",
    "la": "M. soleus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Soleus muscle"
   },
   "Plantaris muscle.r": {
    "key": "Plantaris muscle",
@@ -6941,7 +7391,8 @@
    ],
    "ru": "Подошвенная мышца",
    "la": "M. plantaris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Plantaris muscle"
   },
   "Plantaris muscle.l": {
    "key": "Plantaris muscle",
@@ -6956,7 +7407,8 @@
    ],
    "ru": "Подошвенная мышца",
    "la": "M. plantaris",
-   "kind": "m"
+   "kind": "m",
+   "en": "Plantaris muscle"
   },
   "Flexor digitorum longus.r": {
    "key": "Flexor digitorum longus",
@@ -6971,7 +7423,8 @@
    ],
    "ru": "Длинный сгибатель пальцев стопы",
    "la": "M. flexor digitorum longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor digitorum longus"
   },
   "Popliteus muscle.r": {
    "key": "Popliteus muscle",
@@ -6986,7 +7439,8 @@
    ],
    "ru": "Подколенная мышца",
    "la": "M. popliteus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Popliteus muscle"
   },
   "Tibialis posterior muscle.r": {
    "key": "Tibialis posterior muscle",
@@ -7001,7 +7455,8 @@
    ],
    "ru": "Задняя большеберцовая мышца",
    "la": "M. tibialis posterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Tibialis posterior muscle"
   },
   "Flexor hallucis longus.r": {
    "key": "Flexor hallucis longus",
@@ -7016,7 +7471,8 @@
    ],
    "ru": "Длинный сгибатель большого пальца стопы",
    "la": "M. flexor hallucis longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor hallucis longus"
   },
   "Flexor digitorum longus.l": {
    "key": "Flexor digitorum longus",
@@ -7031,7 +7487,8 @@
    ],
    "ru": "Длинный сгибатель пальцев стопы",
    "la": "M. flexor digitorum longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor digitorum longus"
   },
   "Popliteus muscle.l": {
    "key": "Popliteus muscle",
@@ -7046,7 +7503,8 @@
    ],
    "ru": "Подколенная мышца",
    "la": "M. popliteus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Popliteus muscle"
   },
   "Tibialis posterior muscle.l": {
    "key": "Tibialis posterior muscle",
@@ -7061,7 +7519,8 @@
    ],
    "ru": "Задняя большеберцовая мышца",
    "la": "M. tibialis posterior",
-   "kind": "m"
+   "kind": "m",
+   "en": "Tibialis posterior muscle"
   },
   "Flexor hallucis longus.l": {
    "key": "Flexor hallucis longus",
@@ -7076,7 +7535,8 @@
    ],
    "ru": "Длинный сгибатель большого пальца стопы",
    "la": "M. flexor hallucis longus",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor hallucis longus"
   },
   "Medial head of flexor hallucis brevis.r": {
    "key": "Medial head of flexor hallucis brevis",
@@ -7091,7 +7551,8 @@
    ],
    "ru": "Медиальная головка короткого сгибателя большого пальца стопы",
    "la": "Caput mediale m. flexoris hallucis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Medial head of flexor hallucis brevis"
   },
   "Lateral head of flexor hallucis brevis.r": {
    "key": "Lateral head of flexor hallucis brevis",
@@ -7106,7 +7567,8 @@
    ],
    "ru": "Латеральная головка короткого сгибателя большого пальца стопы",
    "la": "Caput laterale m. flexoris hallucis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lateral head of flexor hallucis brevis"
   },
   "Medial head of flexor hallucis brevis.l": {
    "key": "Medial head of flexor hallucis brevis",
@@ -7121,7 +7583,8 @@
    ],
    "ru": "Медиальная головка короткого сгибателя большого пальца стопы",
    "la": "Caput mediale m. flexoris hallucis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Medial head of flexor hallucis brevis"
   },
   "Lateral head of flexor hallucis brevis.l": {
    "key": "Lateral head of flexor hallucis brevis",
@@ -7136,7 +7599,8 @@
    ],
    "ru": "Латеральная головка короткого сгибателя большого пальца стопы",
    "la": "Caput laterale m. flexoris hallucis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lateral head of flexor hallucis brevis"
   },
   "Oblique head of adductor hallucis.r": {
    "key": "Oblique head of adductor hallucis",
@@ -7151,7 +7615,8 @@
    ],
    "ru": "Косая головка мышцы, приводящей большой палец стопы",
    "la": "Caput obliquum m. adductoris hallucis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Oblique head of adductor hallucis"
   },
   "Transverse head of adductor hallucis.r": {
    "key": "Transverse head of adductor hallucis",
@@ -7166,7 +7631,8 @@
    ],
    "ru": "Поперечная головка мышцы, приводящей большой палец стопы",
    "la": "Caput transversum m. adductoris hallucis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Transverse head of adductor hallucis"
   },
   "Oblique head of adductor hallucis.l": {
    "key": "Oblique head of adductor hallucis",
@@ -7181,7 +7647,8 @@
    ],
    "ru": "Косая головка мышцы, приводящей большой палец стопы",
    "la": "Caput obliquum m. adductoris hallucis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Oblique head of adductor hallucis"
   },
   "Transverse head of adductor hallucis.l": {
    "key": "Transverse head of adductor hallucis",
@@ -7196,7 +7663,8 @@
    ],
    "ru": "Поперечная головка мышцы, приводящей большой палец стопы",
    "la": "Caput transversum m. adductoris hallucis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Transverse head of adductor hallucis"
   },
   "Abductor digiti minimi of foot.r": {
    "key": "Abductor digiti minimi of foot",
@@ -7211,7 +7679,8 @@
    ],
    "ru": "Мышца, отводящая мизинец стопы",
    "la": "M. abductor digiti minimi pedis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Abductor digiti minimi of foot"
   },
   "Abductor digiti minimi of foot.l": {
    "key": "Abductor digiti minimi of foot",
@@ -7226,7 +7695,8 @@
    ],
    "ru": "Мышца, отводящая мизинец стопы",
    "la": "M. abductor digiti minimi pedis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Abductor digiti minimi of foot"
   },
   "Abductor hallucis.r": {
    "key": "Abductor hallucis",
@@ -7241,7 +7711,8 @@
    ],
    "ru": "Мышца, отводящая большой палец стопы",
    "la": "M. abductor hallucis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Abductor hallucis"
   },
   "Extensor digitorum brevis.r": {
    "key": "Extensor digitorum brevis",
@@ -7256,7 +7727,8 @@
    ],
    "ru": "Короткий разгибатель пальцев стопы",
    "la": "M. extensor digitorum brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor digitorum brevis"
   },
   "Extensor hallucis brevis.r": {
    "key": "Extensor hallucis brevis",
@@ -7271,7 +7743,8 @@
    ],
    "ru": "Короткий разгибатель большого пальца стопы",
    "la": "M. extensor hallucis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor hallucis brevis"
   },
   "Dorsal interossei muscles of foot.r": {
    "key": "Dorsal interossei muscles of foot",
@@ -7286,7 +7759,8 @@
    ],
    "ru": "Тыльные межкостные мышцы стопы",
    "la": "Mm. interossei dorsales pedis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Dorsal interossei muscles of foot"
   },
   "Flexor digitorum brevis.r": {
    "key": "Flexor digitorum brevis",
@@ -7301,7 +7775,8 @@
    ],
    "ru": "Короткий сгибатель пальцев стопы",
    "la": "M. flexor digitorum brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor digitorum brevis"
   },
   "Flexor digiti minimi of foot.r": {
    "key": "Flexor digiti minimi of foot",
@@ -7316,7 +7791,8 @@
    ],
    "ru": "Короткий сгибатель мизинца стопы",
    "la": "M. flexor digiti minimi brevis pedis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor digiti minimi of foot"
   },
   "Lumbrical muscles of foot.r": {
    "key": "Lumbrical muscles of foot",
@@ -7331,7 +7807,8 @@
    ],
    "ru": "Червеобразные мышцы стопы",
    "la": "Mm. lumbricales pedis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lumbrical muscles of foot"
   },
   "(Opponens digiti minimi muscle of foot).r": {
    "key": "(Opponens digiti minimi muscle of foot)",
@@ -7346,7 +7823,8 @@
    ],
    "ru": "Мышца, противопоставляющая мизинец стопы (непостоянная)",
    "la": "M. opponens digiti minimi pedis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Opponens digiti minimi muscle of foot"
   },
   "Plantar interossei muscles.r": {
    "key": "Plantar interossei muscles",
@@ -7361,7 +7839,8 @@
    ],
    "ru": "Подошвенные межкостные мышцы",
    "la": "Mm. interossei plantares",
-   "kind": "m"
+   "kind": "m",
+   "en": "Plantar interossei muscles"
   },
   "Quadratus plantae muscle.r": {
    "key": "Quadratus plantae muscle",
@@ -7376,7 +7855,8 @@
    ],
    "ru": "Квадратная мышца подошвы",
    "la": "M. quadratus plantae",
-   "kind": "m"
+   "kind": "m",
+   "en": "Quadratus plantae muscle"
   },
   "Abductor hallucis.l": {
    "key": "Abductor hallucis",
@@ -7391,7 +7871,8 @@
    ],
    "ru": "Мышца, отводящая большой палец стопы",
    "la": "M. abductor hallucis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Abductor hallucis"
   },
   "Extensor digitorum brevis.l": {
    "key": "Extensor digitorum brevis",
@@ -7406,7 +7887,8 @@
    ],
    "ru": "Короткий разгибатель пальцев стопы",
    "la": "M. extensor digitorum brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor digitorum brevis"
   },
   "Extensor hallucis brevis.l": {
    "key": "Extensor hallucis brevis",
@@ -7421,7 +7903,8 @@
    ],
    "ru": "Короткий разгибатель большого пальца стопы",
    "la": "M. extensor hallucis brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Extensor hallucis brevis"
   },
   "Dorsal interossei muscles of foot.l": {
    "key": "Dorsal interossei muscles of foot",
@@ -7436,7 +7919,8 @@
    ],
    "ru": "Тыльные межкостные мышцы стопы",
    "la": "Mm. interossei dorsales pedis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Dorsal interossei muscles of foot"
   },
   "Flexor digitorum brevis.l": {
    "key": "Flexor digitorum brevis",
@@ -7451,7 +7935,8 @@
    ],
    "ru": "Короткий сгибатель пальцев стопы",
    "la": "M. flexor digitorum brevis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor digitorum brevis"
   },
   "Flexor digiti minimi of foot.l": {
    "key": "Flexor digiti minimi of foot",
@@ -7466,7 +7951,8 @@
    ],
    "ru": "Короткий сгибатель мизинца стопы",
    "la": "M. flexor digiti minimi brevis pedis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Flexor digiti minimi of foot"
   },
   "Lumbrical muscles of foot.l": {
    "key": "Lumbrical muscles of foot",
@@ -7481,7 +7967,8 @@
    ],
    "ru": "Червеобразные мышцы стопы",
    "la": "Mm. lumbricales pedis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Lumbrical muscles of foot"
   },
   "(Opponens digiti minimi muscle of foot).l": {
    "key": "(Opponens digiti minimi muscle of foot)",
@@ -7496,7 +7983,8 @@
    ],
    "ru": "Мышца, противопоставляющая мизинец стопы (непостоянная)",
    "la": "M. opponens digiti minimi pedis",
-   "kind": "m"
+   "kind": "m",
+   "en": "Opponens digiti minimi muscle of foot"
   },
   "Plantar interossei muscles.l": {
    "key": "Plantar interossei muscles",
@@ -7511,7 +7999,8 @@
    ],
    "ru": "Подошвенные межкостные мышцы",
    "la": "Mm. interossei plantares",
-   "kind": "m"
+   "kind": "m",
+   "en": "Plantar interossei muscles"
   },
   "Quadratus plantae muscle.l": {
    "key": "Quadratus plantae muscle",
@@ -7526,7 +8015,8 @@
    ],
    "ru": "Квадратная мышца подошвы",
    "la": "M. quadratus plantae",
-   "kind": "m"
+   "kind": "m",
+   "en": "Quadratus plantae muscle"
   },
   "Iliotibial tract.r": {
    "key": "Iliotibial tract",
@@ -7541,7 +8031,8 @@
    ],
    "ru": "Подвздошно-большеберцовый тракт",
    "la": "Tractus iliotibialis",
-   "kind": "t"
+   "kind": "t",
+   "en": "Iliotibial tract"
   },
   "Iliotibial tract.l": {
    "key": "Iliotibial tract",
@@ -7556,7 +8047,8 @@
    ],
    "ru": "Подвздошно-большеберцовый тракт",
    "la": "Tractus iliotibialis",
-   "kind": "t"
+   "kind": "t",
+   "en": "Iliotibial tract"
   },
   "External anal sphincter.r": {
    "key": "External anal sphincter",
@@ -7571,7 +8063,8 @@
    ],
    "ru": "Наружный сфинктер заднего прохода",
    "la": "M. sphincter ani externus",
-   "kind": "m"
+   "kind": "m",
+   "en": "External anal sphincter"
   },
   "External anal sphincter.l": {
    "key": "External anal sphincter",
@@ -7586,7 +8079,8 @@
    ],
    "ru": "Наружный сфинктер заднего прохода",
    "la": "M. sphincter ani externus",
-   "kind": "m"
+   "kind": "m",
+   "en": "External anal sphincter"
   },
   "Tendinous arch of levator ani.r": {
    "key": "Tendinous arch of levator ani",
@@ -7601,7 +8095,8 @@
    ],
    "ru": "Сухожильная дуга мышцы, поднимающей задний проход",
    "la": "Arcus tendineus m. levatoris ani",
-   "kind": "t"
+   "kind": "t",
+   "en": "Tendinous arch of levator ani"
   },
   "Tendinous arch of levator ani.l": {
    "key": "Tendinous arch of levator ani",
@@ -7616,7 +8111,8 @@
    ],
    "ru": "Сухожильная дуга мышцы, поднимающей задний проход",
    "la": "Arcus tendineus m. levatoris ani",
-   "kind": "t"
+   "kind": "t",
+   "en": "Tendinous arch of levator ani"
   },
   "Medial patellar retinaculum.l": {
    "key": "Medial patellar retinaculum",
@@ -7631,7 +8127,8 @@
    ],
    "ru": "Медиальная поддерживающая связка надколенника",
    "la": "Retinaculum patellae mediale",
-   "kind": "t"
+   "kind": "t",
+   "en": "Medial patellar retinaculum"
   }
  }
 }

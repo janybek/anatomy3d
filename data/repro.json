@@ -5,21 +5,24 @@
    "ru": "Мужские половые органы",
    "la": "Organa genitalia masculina",
    "layer": "repro",
-   "sex": "m"
+   "sex": "m",
+   "en": "Male genital organs"
   },
   {
    "key": "g_female",
    "ru": "Женские половые органы",
    "la": "Organa genitalia feminina",
    "layer": "repro",
-   "sex": "f"
+   "sex": "f",
+   "en": "Female genital organs"
   },
   {
    "key": "mamma",
    "ru": "Молочная железа",
    "la": "Mamma",
    "layer": "repro",
-   "sex": "f"
+   "sex": "f",
+   "en": "Breast"
   }
  ],
  "order": [
@@ -69,7 +72,8 @@
    ],
    "ru": "Яичко",
    "la": "Testis",
-   "kind": "o"
+   "kind": "o",
+   "en": "Testis"
   },
   "Testis.l": {
    "key": "Testis",
@@ -85,7 +89,8 @@
    ],
    "ru": "Яичко",
    "la": "Testis",
-   "kind": "o"
+   "kind": "o",
+   "en": "Testis"
   },
   "Epididymis.r": {
    "key": "Epididymis",
@@ -101,7 +106,8 @@
    ],
    "ru": "Придаток яичка",
    "la": "Epididymis",
-   "kind": "o"
+   "kind": "o",
+   "en": "Epididymis"
   },
   "Epididymis.l": {
    "key": "Epididymis",
@@ -117,7 +123,8 @@
    ],
    "ru": "Придаток яичка",
    "la": "Epididymis",
-   "kind": "o"
+   "kind": "o",
+   "en": "Epididymis"
   },
   "Ductus deferens.l": {
    "key": "Ductus deferens",
@@ -133,7 +140,8 @@
    ],
    "ru": "Семявыносящий проток",
    "la": "Ductus deferens",
-   "kind": "d"
+   "kind": "d",
+   "en": "Ductus deferens"
   },
   "Ductus deferens.r": {
    "key": "Ductus deferens",
@@ -149,7 +157,8 @@
    ],
    "ru": "Семявыносящий проток",
    "la": "Ductus deferens",
-   "kind": "d"
+   "kind": "d",
+   "en": "Ductus deferens"
   },
   "Seminal gland.r": {
    "key": "Seminal gland",
@@ -165,7 +174,8 @@
    ],
    "ru": "Семенной пузырёк",
    "la": "Vesicula seminalis",
-   "kind": "o"
+   "kind": "o",
+   "en": "Seminal gland"
   },
   "Seminal gland.l": {
    "key": "Seminal gland",
@@ -181,7 +191,8 @@
    ],
    "ru": "Семенной пузырёк",
    "la": "Vesicula seminalis",
-   "kind": "o"
+   "kind": "o",
+   "en": "Seminal gland"
   },
   "Prostate": {
    "key": "Prostate",
@@ -197,7 +208,8 @@
    ],
    "ru": "Предстательная железа",
    "la": "Prostata",
-   "kind": "o"
+   "kind": "o",
+   "en": "Prostate"
   },
   "Ejaculatory duct.l": {
    "key": "Ejaculatory duct",
@@ -213,7 +225,8 @@
    ],
    "ru": "Семявыбрасывающий проток",
    "la": "Ductus ejaculatorius",
-   "kind": "d"
+   "kind": "d",
+   "en": "Ejaculatory duct"
   },
   "Ejaculatory duct.r": {
    "key": "Ejaculatory duct",
@@ -229,7 +242,8 @@
    ],
    "ru": "Семявыбрасывающий проток",
    "la": "Ductus ejaculatorius",
-   "kind": "d"
+   "kind": "d",
+   "en": "Ejaculatory duct"
   },
   "Glans penis": {
    "key": "Glans penis",
@@ -245,7 +259,8 @@
    ],
    "ru": "Головка полового члена",
    "la": "Glans penis",
-   "kind": "o"
+   "kind": "o",
+   "en": "Glans penis"
   },
   "Corpus cavernosum of penis": {
    "key": "Corpus cavernosum of penis",
@@ -261,7 +276,8 @@
    ],
    "ru": "Пещеристое тело полового члена",
    "la": "Corpus cavernosum penis",
-   "kind": "o"
+   "kind": "o",
+   "en": "Corpus cavernosum of penis"
   },
   "Corpus spongiosum of penis": {
    "key": "Corpus spongiosum of penis",
@@ -277,7 +293,8 @@
    ],
    "ru": "Губчатое тело полового члена",
    "la": "Corpus spongiosum penis",
-   "kind": "o"
+   "kind": "o",
+   "en": "Corpus spongiosum of penis"
   },
   "Uterus": {
    "key": "Uterus",
@@ -293,7 +310,8 @@
    ],
    "ru": "Матка",
    "la": "Uterus",
-   "kind": "o"
+   "kind": "o",
+   "en": "Uterus"
   },
   "Cervix of uterus": {
    "key": "Cervix of uterus",
@@ -309,7 +327,8 @@
    ],
    "ru": "Шейка матки",
    "la": "Cervix uteri",
-   "kind": "o"
+   "kind": "o",
+   "en": "Cervix of uterus"
   },
   "Vagina": {
    "key": "Vagina",
@@ -325,7 +344,8 @@
    ],
    "ru": "Влагалище",
    "la": "Vagina",
-   "kind": "o"
+   "kind": "o",
+   "en": "Vagina"
   },
   "Ovary.r": {
    "key": "Ovary",
@@ -341,7 +361,8 @@
    ],
    "ru": "Яичник",
    "la": "Ovarium",
-   "kind": "o"
+   "kind": "o",
+   "en": "Ovary"
   },
   "Ovary.l": {
    "key": "Ovary",
@@ -357,7 +378,8 @@
    ],
    "ru": "Яичник",
    "la": "Ovarium",
-   "kind": "o"
+   "kind": "o",
+   "en": "Ovary"
   },
   "Infundibulum of uterine tube.r": {
    "key": "Infundibulum of uterine tube",
@@ -373,7 +395,8 @@
    ],
    "ru": "Воронка маточной трубы",
    "la": "Infundibulum tubae uterinae",
-   "kind": "o"
+   "kind": "o",
+   "en": "Infundibulum of uterine tube"
   },
   "Infundibulum of uterine tube.l": {
    "key": "Infundibulum of uterine tube",
@@ -389,7 +412,8 @@
    ],
    "ru": "Воронка маточной трубы",
    "la": "Infundibulum tubae uterinae",
-   "kind": "o"
+   "kind": "o",
+   "en": "Infundibulum of uterine tube"
   },
   "Fimbriae of uterine tube.r": {
    "key": "Fimbriae of uterine tube",
@@ -405,7 +429,8 @@
    ],
    "ru": "Бахромки маточной трубы",
    "la": "Fimbriae tubae uterinae",
-   "kind": "o"
+   "kind": "o",
+   "en": "Fimbriae of uterine tube"
   },
   "Fimbriae of uterine tube.l": {
    "key": "Fimbriae of uterine tube",
@@ -421,7 +446,8 @@
    ],
    "ru": "Бахромки маточной трубы",
    "la": "Fimbriae tubae uterinae",
-   "kind": "o"
+   "kind": "o",
+   "en": "Fimbriae of uterine tube"
   },
   "Ampulla of uterine tube.r": {
    "key": "Ampulla of uterine tube",
@@ -437,7 +463,8 @@
    ],
    "ru": "Ампула маточной трубы",
    "la": "Ampulla tubae uterinae",
-   "kind": "o"
+   "kind": "o",
+   "en": "Ampulla of uterine tube"
   },
   "Ampulla of uterine tube.l": {
    "key": "Ampulla of uterine tube",
@@ -453,7 +480,8 @@
    ],
    "ru": "Ампула маточной трубы",
    "la": "Ampulla tubae uterinae",
-   "kind": "o"
+   "kind": "o",
+   "en": "Ampulla of uterine tube"
   },
   "Isthmus of uterine tube.r": {
    "key": "Isthmus of uterine tube",
@@ -469,7 +497,8 @@
    ],
    "ru": "Перешеек маточной трубы",
    "la": "Isthmus tubae uterinae",
-   "kind": "o"
+   "kind": "o",
+   "en": "Isthmus of uterine tube"
   },
   "Isthmus of uterine tube.l": {
    "key": "Isthmus of uterine tube",
@@ -485,7 +514,8 @@
    ],
    "ru": "Перешеек маточной трубы",
    "la": "Isthmus tubae uterinae",
-   "kind": "o"
+   "kind": "o",
+   "en": "Isthmus of uterine tube"
   },
   "Broad ligament of uterus": {
    "key": "Broad ligament of uterus",
@@ -501,7 +531,8 @@
    ],
    "ru": "Широкая связка матки",
    "la": "Lig. latum uteri",
-   "kind": "p"
+   "kind": "p",
+   "en": "Broad ligament of uterus"
   },
   "Round ligament of uterus.l": {
    "key": "Round ligament of uterus",
@@ -517,7 +548,8 @@
    ],
    "ru": "Круглая связка матки",
    "la": "Lig. teres uteri",
-   "kind": "l"
+   "kind": "l",
+   "en": "Round ligament of uterus"
   },
   "Round ligament of uterus.r": {
    "key": "Round ligament of uterus",
@@ -533,7 +565,8 @@
    ],
    "ru": "Круглая связка матки",
    "la": "Lig. teres uteri",
-   "kind": "l"
+   "kind": "l",
+   "en": "Round ligament of uterus"
   },
   "Ligament of ovary.r": {
    "key": "Ligament of ovary",
@@ -549,7 +582,8 @@
    ],
    "ru": "Собственная связка яичника",
    "la": "Lig. ovarii proprium",
-   "kind": "l"
+   "kind": "l",
+   "en": "Ligament of ovary"
   },
   "Ligament of ovary.l": {
    "key": "Ligament of ovary",
@@ -565,7 +599,8 @@
    ],
    "ru": "Собственная связка яичника",
    "la": "Lig. ovarii proprium",
-   "kind": "l"
+   "kind": "l",
+   "en": "Ligament of ovary"
   },
   "Suspensory ligament of ovary.r": {
    "key": "Suspensory ligament of ovary",
@@ -581,7 +616,8 @@
    ],
    "ru": "Связка, подвешивающая яичник",
    "la": "Lig. suspensorium ovarii",
-   "kind": "l"
+   "kind": "l",
+   "en": "Suspensory ligament of ovary"
   },
   "Suspensory ligament of ovary.l": {
    "key": "Suspensory ligament of ovary",
@@ -597,7 +633,8 @@
    ],
    "ru": "Связка, подвешивающая яичник",
    "la": "Lig. suspensorium ovarii",
-   "kind": "l"
+   "kind": "l",
+   "en": "Suspensory ligament of ovary"
   },
   "Cardinal ligament.r": {
    "key": "Cardinal ligament",
@@ -613,7 +650,8 @@
    ],
    "ru": "Кардинальная связка матки",
    "la": "Lig. cardinale",
-   "kind": "l"
+   "kind": "l",
+   "en": "Cardinal ligament"
   },
   "Cardinal ligament.l": {
    "key": "Cardinal ligament",
@@ -629,7 +667,8 @@
    ],
    "ru": "Кардинальная связка матки",
    "la": "Lig. cardinale",
-   "kind": "l"
+   "kind": "l",
+   "en": "Cardinal ligament"
   },
   "Uterosacral ligament.r": {
    "key": "Uterosacral ligament",
@@ -645,7 +684,8 @@
    ],
    "ru": "Крестцово-маточная связка",
    "la": "Lig. uterosacrale",
-   "kind": "l"
+   "kind": "l",
+   "en": "Uterosacral ligament"
   },
   "Uterosacral ligament.l": {
    "key": "Uterosacral ligament",
@@ -661,7 +701,8 @@
    ],
    "ru": "Крестцово-маточная связка",
    "la": "Lig. uterosacrale",
-   "kind": "l"
+   "kind": "l",
+   "en": "Uterosacral ligament"
   },
   "Mesovarium.r": {
    "key": "Mesovarium",
@@ -677,7 +718,8 @@
    ],
    "ru": "Брыжейка яичника",
    "la": "Mesovarium",
-   "kind": "p"
+   "kind": "p",
+   "en": "Mesovarium"
   },
   "Mesovarium.l": {
    "key": "Mesovarium",
@@ -693,7 +735,8 @@
    ],
    "ru": "Брыжейка яичника",
    "la": "Mesovarium",
-   "kind": "p"
+   "kind": "p",
+   "en": "Mesovarium"
   },
   "Adipose body of breast.r": {
    "key": "Adipose body of breast",
@@ -709,7 +752,8 @@
    ],
    "ru": "Жировая ткань молочной железы",
    "la": "Textus adiposus mammae",
-   "kind": "f"
+   "kind": "f",
+   "en": "Adipose body of breast"
   },
   "Adipose body of breast.l": {
    "key": "Adipose body of breast",
@@ -725,7 +769,8 @@
    ],
    "ru": "Жировая ткань молочной железы",
    "la": "Textus adiposus mammae",
-   "kind": "f"
+   "kind": "f",
+   "en": "Adipose body of breast"
   },
   "Lobes of mammary gland.r": {
    "key": "Lobes of mammary gland",
@@ -741,7 +786,8 @@
    ],
    "ru": "Доли молочной железы",
    "la": "Lobi glandulae mammariae",
-   "kind": "g"
+   "kind": "g",
+   "en": "Lobes of mammary gland"
   },
   "Lobes of mammary gland.l": {
    "key": "Lobes of mammary gland",
@@ -757,7 +803,8 @@
    ],
    "ru": "Доли молочной железы",
    "la": "Lobi glandulae mammariae",
-   "kind": "g"
+   "kind": "g",
+   "en": "Lobes of mammary gland"
   },
   "Lactiferous ducts.r": {
    "key": "Lactiferous ducts",
@@ -773,7 +820,8 @@
    ],
    "ru": "Млечные протоки",
    "la": "Ductus lactiferi",
-   "kind": "d"
+   "kind": "d",
+   "en": "Lactiferous ducts"
   },
   "Lactiferous ducts.l": {
    "key": "Lactiferous ducts",
@@ -789,7 +837,8 @@
    ],
    "ru": "Млечные протоки",
    "la": "Ductus lactiferi",
-   "kind": "d"
+   "kind": "d",
+   "en": "Lactiferous ducts"
   },
   "Lactiferous sinuses.r": {
    "key": "Lactiferous sinuses",
@@ -805,7 +854,8 @@
    ],
    "ru": "Млечные синусы",
    "la": "Sinus lactiferi",
-   "kind": "d"
+   "kind": "d",
+   "en": "Lactiferous sinuses"
   },
   "Lactiferous sinuses.l": {
    "key": "Lactiferous sinuses",
@@ -821,7 +871,8 @@
    ],
    "ru": "Млечные синусы",
    "la": "Sinus lactiferi",
-   "kind": "d"
+   "kind": "d",
+   "en": "Lactiferous sinuses"
   },
   "Nipple.r": {
    "key": "Nipple",
@@ -837,7 +888,8 @@
    ],
    "ru": "Сосок молочной железы",
    "la": "Papilla mammaria",
-   "kind": "n"
+   "kind": "n",
+   "en": "Nipple"
   },
   "Nipple.l": {
    "key": "Nipple",
@@ -853,7 +905,8 @@
    ],
    "ru": "Сосок молочной железы",
    "la": "Papilla mammaria",
-   "kind": "n"
+   "kind": "n",
+   "en": "Nipple"
   },
   "Areola.r": {
    "key": "Areola",
@@ -869,7 +922,8 @@
    ],
    "ru": "Околососковый кружок",
    "la": "Areola mammae",
-   "kind": "n"
+   "kind": "n",
+   "en": "Areola"
   },
   "Areola.l": {
    "key": "Areola",
@@ -885,7 +939,8 @@
    ],
    "ru": "Околососковый кружок",
    "la": "Areola mammae",
-   "kind": "n"
+   "kind": "n",
+   "en": "Areola"
   }
  }
 }

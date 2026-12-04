@@ -4,6 +4,95 @@ import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 
 const $ = (id) => document.getElementById(id);
+
+/* ---------- Язык интерфейса: русский / английский ---------- */
+// Английский текст интерфейса и английские названия (data/en.csv) составил Claude — ждут проверки преподавателем.
+const STR = {
+  ru: {
+    title: 'Тренажёр для студентов — анатомия 3D',
+    brand: 'Тренажёр для студентов', brandSub: 'анатомия 3D: кости, мышцы, латынь',
+    tabAtlas: 'Атлас', tabQuiz: 'Тренажёр латыни', about: 'Об источниках',
+    sheetAtlas: 'Слои и список', sheetQuiz: 'Настройки тренажёра',
+    layersH: 'Модель и слои', model: 'Модель', male: 'Мужская', female: 'Женская',
+    sexNote: 'Скелет и мышцы — мужские. Женские органы и молочные железы взяты из другого атласа и подогнаны по размеру: их положение схематично.',
+    L_bones: 'Кости', L_muscles: 'Мышцы', L_repro: 'Половые органы',
+    off: 'Нет', ghost: 'Прозрачные', on: 'Да',
+    searchLabel: 'Поиск по названию', searchPh: 'Поиск: «бедренная» или «deltoideus»',
+    orderLabel: 'Порядок названий в списке', firstLa: 'Сначала латынь', firstLoc: 'Сначала русский',
+    quizWhat: 'Что тренируем', qName: 'Назови', qNameSub: 'структура подсвечена — выберите латинское название',
+    qFind: 'Найди на модели', qFindSub: 'дано латинское название — нажмите на модели',
+    quizRegions: 'Отделы', start: 'Начать', restart: 'Начать заново', rightOf: 'верно из',
+    left: 'Осталось вопросов:', repeat: 'Ошибки повторяются в конце.',
+    canvasAria: '3D-модель. Вращение — перетаскивание или стрелки, масштаб — колесо мыши или клавиши + и −.',
+    loading: 'Загружаю модель скелета…', hidePanel: '◂ Скрыть панель', showPanel: '▸ Панель',
+    undo: 'Отменить', showHidden: 'Показать скрытые',
+    zoomIn: 'Приблизить (+)', zoomOut: 'Отдалить (−)', rotL: 'Повернуть влево (←)', rotR: 'Повернуть вправо (→)',
+    home: 'Вся модель (Home)', viewBtn: 'Вид',
+    vFront: 'Спереди', vBack: 'Сзади', vRight: 'Справа', vLeft: 'Слева', vTop: 'Сверху', vBottom: 'Снизу',
+    clear: 'Снять выбор (Esc)', focus: 'Приблизить', isolate: 'Только это', isolateBack: 'Вернуть остальные', hide: 'Скрыть',
+    hint: 'Подсказка', skip: 'Не знаю', next: 'Дальше', close: 'Закрыть',
+    hintLine: 'Вращение — перетащить или ← → · масштаб — колесо или + − · двойной щелчок — приблизить · Esc — снять выбор · Ctrl+Z — отменить',
+    layerAcc: { bones: 'кости', muscles: 'мышцы', repro: 'половые органы' },
+    loadingLayer: 'Загружаю {x}…', loadFail: 'Не удалось загрузить {x}',
+    side: 'Сторона: {x}', r: 'правая', l: 'левая', pairedBone: 'Парная кость', paired: 'Парная', unpaired: 'Непарная',
+    showRegion: 'Показывать отдел «{x}»', listRegion: 'Список отдела «{x}»', hideItem: 'Скрыть «{x}»', showItem: 'Показать «{x}»',
+    pickRegion: 'Отметьте хотя бы один отдел.', noQ: 'В выбранных отделах нет вопросов для этого режима.',
+    noun: { bone: 'кость', muscle: 'мышца', structure: 'структура' },
+    nameQ: 'Как называется выделенная {x}? Выберите латинское название.',
+    findQ: 'Найдите на модели и нажмите:', correct: 'Верно:', rightIs: 'Правильно:', answer: 'Ответ:',
+    wrongPick: 'Это <i>{la}</i> — {loc}. Правильный ответ подсвечен зелёным.',
+    hintText: 'Подсказка: по-русски — «{x}».', done: 'Все вопросы пройдены.',
+    result: 'Верных ответов: {r} из {t}. Вопросы с ошибками вы повторили в конце.',
+    fileErr: 'Откройте сайт через «Запустить сайт.cmd»: из файла напрямую браузер модель не загрузит.',
+    loadErr: 'Не удалось загрузить модель: {x}',
+  },
+  en: {
+    title: 'Student Trainer — 3D anatomy',
+    brand: 'Student Trainer', brandSub: '3D anatomy: bones, muscles, Latin',
+    tabAtlas: 'Atlas', tabQuiz: 'Latin trainer', about: 'Sources',
+    sheetAtlas: 'Layers and list', sheetQuiz: 'Trainer settings',
+    layersH: 'Model and layers', model: 'Model', male: 'Male', female: 'Female',
+    sexNote: 'The skeleton and muscles are male. Female organs and breasts come from another atlas and were fitted by size: their position is schematic.',
+    L_bones: 'Bones', L_muscles: 'Muscles', L_repro: 'Genital organs',
+    off: 'Off', ghost: 'See-through', on: 'On',
+    searchLabel: 'Search by name', searchPh: 'Search: “femur” or “deltoideus”',
+    orderLabel: 'Name order in the list', firstLa: 'Latin first', firstLoc: 'English first',
+    quizWhat: 'What to practise', qName: 'Name it', qNameSub: 'a structure is highlighted — choose its Latin name',
+    qFind: 'Find on the model', qFindSub: 'a Latin name is given — tap it on the model',
+    quizRegions: 'Regions', start: 'Start', restart: 'Start again', rightOf: 'correct of',
+    left: 'Questions left:', repeat: 'Mistakes are repeated at the end.',
+    canvasAria: '3D model. Rotate — drag or arrow keys, zoom — mouse wheel or the + and − keys.',
+    loading: 'Loading the skeleton model…', hidePanel: '◂ Hide panel', showPanel: '▸ Panel',
+    undo: 'Undo', showHidden: 'Show hidden',
+    zoomIn: 'Zoom in (+)', zoomOut: 'Zoom out (−)', rotL: 'Rotate left (←)', rotR: 'Rotate right (→)',
+    home: 'Whole model (Home)', viewBtn: 'View',
+    vFront: 'Front', vBack: 'Back', vRight: 'Right side', vLeft: 'Left side', vTop: 'Top', vBottom: 'Bottom',
+    clear: 'Clear selection (Esc)', focus: 'Zoom to it', isolate: 'Only this', isolateBack: 'Show the rest', hide: 'Hide',
+    hint: 'Hint', skip: 'I don’t know', next: 'Next', close: 'Close',
+    hintLine: 'Rotate — drag or ← → · zoom — wheel or + − · double-click — zoom to part · Esc — clear selection · Ctrl+Z — undo',
+    layerAcc: { bones: 'bones', muscles: 'muscles', repro: 'genital organs' },
+    loadingLayer: 'Loading {x}…', loadFail: 'Could not load {x}',
+    side: 'Side: {x}', r: 'right', l: 'left', pairedBone: 'Paired bone', paired: 'Paired', unpaired: 'Unpaired',
+    showRegion: 'Show region “{x}”', listRegion: 'List of region “{x}”', hideItem: 'Hide “{x}”', showItem: 'Show “{x}”',
+    pickRegion: 'Tick at least one region.', noQ: 'The chosen regions have no questions for this mode.',
+    noun: { bone: 'bone', muscle: 'muscle', structure: 'structure' },
+    nameQ: 'What is the highlighted {x}? Choose the Latin name.',
+    findQ: 'Find it on the model and tap:', correct: 'Correct:', rightIs: 'The answer:', answer: 'Answer:',
+    wrongPick: 'That is <i>{la}</i> — {loc}. The right answer is shown in green.',
+    hintText: 'Hint: in English — “{x}”.', done: 'All questions done.',
+    result: 'Correct answers: {r} of {t}. Questions you missed were repeated at the end.',
+    fileErr: 'Open the site with “Запустить сайт.cmd”: the browser cannot load the model straight from a file.',
+    loadErr: 'Could not load the model: {x}',
+  },
+};
+const LANGS = ['ru', 'en'];
+const urlLang = new URLSearchParams(location.search).get('lang');
+let lang = LANGS.includes(urlLang) ? urlLang : (LANGS.includes(localStorage.getItem('lang')) ? localStorage.getItem('lang') : 'ru');
+const t = (k, vars = {}) => String(STR[lang][k] ?? STR.ru[k] ?? k).replace(/\{(\w+)\}/g, (_, v) => vars[v] ?? '');
+const nm = (o) => o[lang] ?? o.ru;          // название на языке интерфейса (у части или отдела)
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function setT(el, k) { if (el.dataset.i18n === k && el.textContent === t(k)) return; el.dataset.i18n = k; el.textContent = t(k); }
+
 const COLOR = {
   bone: new THREE.Color(0xE9DFC9),
   teeth: new THREE.Color(0xF6F2EA),
@@ -23,14 +112,12 @@ const COLOR = {
   markMuscle: new THREE.Color(0xF2C14E), // выбор мышцы: красный на красной мышце не виден
   ok: new THREE.Color(0x2E7D4F),
 };
-const SIDE_RU = { r: 'правая', l: 'левая' };
-// Слои модели: данные и 3D-файл. Мышцы грузятся только когда нужны.
+// Слои модели: данные и 3D-файл. Мышцы и органы грузятся только когда нужны.
 const LAYERS = {
-  bones: { json: 'data/skeleton.json', glb: 'models/skeleton.glb', ru: 'кости' },
-  muscles: { json: 'data/muscles.json', glb: 'models/muscles.glb', ru: 'мышцы' },
-  repro: { json: 'data/repro.json', glb: 'models/repro.glb', ru: 'половые органы' },
+  bones: { json: 'data/skeleton.json', glb: 'models/skeleton.glb' },
+  muscles: { json: 'data/muscles.json', glb: 'models/muscles.glb' },
+  repro: { json: 'data/repro.json', glb: 'models/repro.glb' },
 };
-const LAYER_TITLE = { bones: 'Кости', muscles: 'Мышцы', repro: 'Половые органы' };
 // Внутренние кости: на модели их не нажать, в режиме «Найди» не спрашиваем.
 const HIDDEN_INSIDE = new Set(['Malleus', 'Incus', 'Stapes', 'Sinus of frontal bone', 'Sinus of sphenoid bone']);
 // Мышцы, у которых снаружи видно меньше этой доли поверхности, в «Найди» не спрашиваем (считает export_muscles.py).
@@ -38,7 +125,13 @@ const MIN_EXPOSURE_FIND = 0.03;
 // Если выбрана мышца глубже этого порога, остальные мышцы становятся прозрачными.
 const DEEP_EXPOSURE = 0.2;
 const GHOST_OPACITY = 0.3;
+// Направления камеры для кнопки «Вид». Правая сторона тела в модели — по −x, лицо — по +z.
+const VIEW_DIR = {
+  front: [0, 0.08, 1], back: [0, 0.08, -1], right: [-1, 0.08, 0], left: [1, 0.08, 0],
+  top: [0, 1, 0.03], bottom: [0, -1, 0.03],
+};
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const phone = matchMedia('(max-width: 860px)');
 
 const state = {
   data: null,
@@ -49,12 +142,13 @@ const state = {
   sex: 'm',                 // m | f — какие половые органы показывать
   loading: {},              // слой -> Promise загрузки 3D
   mode: 'atlas',
-  first: 'la',
+  first: 'la',              // la | loc — что первым в списке
   selected: new Set(),      // выбранные меши (атлас)
   hovered: null,
   hiddenRegions: new Set(),
   hiddenMeshes: new Set(),
   isolate: false,
+  history: [],              // для «Отменить»: что было скрыто до действия
   quiz: null,
 };
 
@@ -70,6 +164,9 @@ const controls = new OrbitControls(camera, canvas);
 controls.enableDamping = true;
 controls.dampingFactor = 0.08;
 controls.screenSpacePanning = true;
+controls.minDistance = 0.05;
+controls.maxDistance = 12;
+controls.zoomToCursor = true;   // колесо приближает к тому, что под курсором
 
 scene.add(new THREE.HemisphereLight(0xffffff, 0x7d8d96, 1.6));
 const key = new THREE.DirectionalLight(0xfff6e8, 2.2);
@@ -91,6 +188,10 @@ function resize() {
 new ResizeObserver(resize).observe(stage);
 
 let camAnim = null;
+function animateTo(toPos, toTarget, dur = 650) {
+  if (reduceMotion) { camera.position.copy(toPos); controls.target.copy(toTarget); camAnim = null; return; }
+  camAnim = { t0: performance.now(), dur, fromPos: camera.position.clone(), fromTarget: controls.target.clone(), toPos, toTarget };
+}
 // drop — на какую долю высоты экрана опустить модель (чтобы её не закрывала карточка сверху).
 // viewDir — откуда смотреть (если не задано, камера сохраняет свой угол).
 function frameBox(box, pad = 1.15, animate = true, drop = 0, viewDir = null) {
@@ -108,11 +209,8 @@ function frameBox(box, pad = 1.15, animate = true, drop = 0, viewDir = null) {
     const shift = up.multiplyScalar(2 * dist * Math.tan(fov / 2) * drop);
     toPos.add(shift); toTarget.add(shift);
   }
-  if (!animate || reduceMotion) {
-    camera.position.copy(toPos); controls.target.copy(toTarget); camAnim = null; return;
-  }
-  camAnim = { t0: performance.now(), dur: 650,
-    fromPos: camera.position.clone(), fromTarget: controls.target.clone(), toPos, toTarget };
+  if (!animate) { camera.position.copy(toPos); controls.target.copy(toTarget); camAnim = null; return; }
+  animateTo(toPos, toTarget);
 }
 function boxOf(meshes) {
   const box = new THREE.Box3();
@@ -120,6 +218,7 @@ function boxOf(meshes) {
   return box;
 }
 function visibleMeshes() { return state.meshes.filter((m) => m.visible); }
+const selectedVisible = () => [...state.selected].filter((m) => m.visible);
 
 function loop(now) {
   if (camAnim) {
@@ -133,6 +232,35 @@ function loop(now) {
   if (canvas.width && canvas.height) renderer.render(scene, camera);
   requestAnimationFrame(loop);
 }
+
+/* ---------- Кнопки камеры ---------- */
+function homeView() { frameBox(boxOf(visibleMeshes().length ? visibleMeshes() : state.meshes), state.quiz?.mode === 'find' ? 1.3 : 1.05); }
+function zoom(f) {
+  const off = camera.position.clone().sub(controls.target);
+  const d = THREE.MathUtils.clamp(off.length() * f, controls.minDistance, controls.maxDistance);
+  animateTo(controls.target.clone().add(off.setLength(d)), controls.target.clone(), 280);
+}
+function rotate(deg) {
+  const off = camera.position.clone().sub(controls.target).applyAxisAngle(new THREE.Vector3(0, 1, 0), THREE.MathUtils.degToRad(deg));
+  animateTo(controls.target.clone().add(off), controls.target.clone(), 320);
+}
+function setView(name) {
+  const sel = selectedVisible();
+  const meshes = sel.length && state.mode === 'atlas' ? sel : visibleMeshes();
+  frameBox(boxOf(meshes), sel.length && state.mode === 'atlas' ? 2.2 : 1.05, true, 0, new THREE.Vector3(...VIEW_DIR[name]));
+}
+$('zoomIn').addEventListener('click', () => zoom(0.75));
+$('zoomOut').addEventListener('click', () => zoom(1 / 0.75));
+$('rotL').addEventListener('click', () => rotate(-30));
+$('rotR').addEventListener('click', () => rotate(30));
+$('homeBtn').addEventListener('click', homeView);
+$('viewBtn').addEventListener('click', () => toggleViewMenu());
+function toggleViewMenu(open = $('viewMenu').hidden) {
+  $('viewMenu').hidden = !open;
+  $('viewBtn').setAttribute('aria-expanded', String(open));
+}
+$('viewMenu').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { setView(b.dataset.view); toggleViewMenu(false); }));
+document.addEventListener('pointerdown', (e) => { if (!$('navPad').contains(e.target)) toggleViewMenu(false); });
 
 /* ---------- Загрузка ---------- */
 const draco = new DRACOLoader().setDecoderPath('vendor/three/addons/libs/draco/gltf/');
@@ -153,6 +281,7 @@ async function load() {
   }
   buildAtlasList();
   buildQuizRegions();
+  relabelLists();
   await ensureLayer('bones');
   resize();
   camera.position.set(0, 1, 4);
@@ -164,7 +293,8 @@ async function load() {
 function ensureLayer(layer) {
   if (state.loading[layer]) return state.loading[layer];
   const pill = $('layerLoading');
-  if (layer !== 'bones') { pill.textContent = `Загружаю ${LAYERS[layer].ru}…`; pill.hidden = false; }
+  const acc = () => STR[lang].layerAcc[layer];
+  if (layer !== 'bones') { pill.textContent = t('loadingLayer', { x: acc() }); pill.hidden = false; }
   state.loading[layer] = loader.loadAsync(LAYERS[layer].glb).then((gltf) => {
     const parts = state.data.parts;
     const ids = Object.keys(parts).filter((id) => parts[id].layer === layer);
@@ -173,8 +303,8 @@ function ensureLayer(layer) {
       if (!o.isMesh) return;
       let n = o, id = null;
       while (n && !id) {
-        const nm = n.userData?.name ?? n.name;
-        id = parts[nm]?.layer === layer ? nm : sanitized.get(n.name) ?? null;
+        const nm0 = n.userData?.name ?? n.name;
+        id = parts[nm0]?.layer === layer ? nm0 : sanitized.get(n.name) ?? null;
         n = n.parent;
       }
       if (!id) return;
@@ -191,7 +321,7 @@ function ensureLayer(layer) {
     pill.hidden = true;
     paint();
   }).catch((err) => {
-    pill.textContent = `Не удалось загрузить ${LAYERS[layer].ru}: ${err.message}`;
+    pill.textContent = `${t('loadFail', { x: acc() })}: ${err.message}`;
     delete state.loading[layer];
     throw err;
   });
@@ -213,8 +343,8 @@ const hlColor = (part) => (part.layer === 'bones' ? COLOR.mark : COLOR.markMuscl
 const partOf = (k) => state.info.get(k);
 const sexOk = (p) => !p.sex || p.sex === state.sex;
 function noun(part) {
-  if (part.layer === 'bones') return 'кость';
-  return part.layer === 'muscles' && part.kind !== 't' ? 'мышца' : 'структура';
+  if (part.layer === 'bones') return STR[lang].noun.bone;
+  return part.layer === 'muscles' && part.kind !== 't' ? STR[lang].noun.muscle : STR[lang].noun.structure;
 }
 
 /* ---------- Раскраска и видимость ---------- */
@@ -226,7 +356,7 @@ function ghostRule() {
   for (const m of state.selected) {
     const p = m.userData.part;
     if (p.layer === 'bones') continue;
-    // Части органов из HuBMAP частично перекрывают друг друга (дно и тело матки) — для органов всегда «глубоко».
+    // Части органов из HuBMAP частично перекрывают друг друга — для органов всегда «глубоко».
     return { layer: p.layer, deep: p.layer === 'repro' || (partOf(p.key).exposure ?? 1) < DEEP_EXPOSURE };
   }
   return null;
@@ -275,11 +405,10 @@ function paint() {
     mat.opacity = opacity;
     mat.depthWrite = opacity === 1;
   }
-  $('isolateBtn').disabled = $('hideBtn').disabled = state.selected.size === 0;
-  $('isolateBtn').textContent = state.isolate ? 'Вернуть остальные' : 'Только выбранная';
+  setT($('isolateBtn'), state.isolate ? 'isolateBack' : 'isolate');
 }
 
-/* ---------- Выбор мышью ---------- */
+/* ---------- Выбор мышью и пальцем ---------- */
 const ray = new THREE.Raycaster();
 const ndc = new THREE.Vector2();
 function pick(ev) {
@@ -291,19 +420,27 @@ function pick(ev) {
 }
 
 let down = null, hoverQueued = null;
-canvas.addEventListener('pointerdown', (e) => { down = { x: e.clientX, y: e.clientY }; });
+canvas.addEventListener('pointerdown', (e) => { down = { x: e.clientX, y: e.clientY }; camAnim = null; });
+// Один щелчок (касание) — выбрать часть. Двойной — выбрать, приблизить и вращать вокруг неё;
+// двойной по пустому месту — вся модель. Двойное касание считаем сами: на телефонах dblclick ненадёжен.
+let lastTap = null;
 canvas.addEventListener('pointerup', (e) => {
-  if (!down || Math.hypot(e.clientX - down.x, e.clientY - down.y) > 5) return;
+  if (!down || Math.hypot(e.clientX - down.x, e.clientY - down.y) > 6) return;
   down = null;
   const m = pick(e);
+  const now = performance.now();
+  const dbl = lastTap && now - lastTap.t < 450 && Math.hypot(e.clientX - lastTap.x, e.clientY - lastTap.y) < 30;
+  lastTap = dbl ? null : { t: now, x: e.clientX, y: e.clientY };
   if (state.mode === 'atlas') {
-    if (m) selectMeshes([m]); else clearSelection();
+    if (m) { if (!state.selected.has(m) || state.selected.size !== 1) selectMeshes([m]); if (dbl) focusSelection(); }
+    else if (dbl) homeView();
+    else clearSelection();
   } else if (state.quiz?.mode === 'find' && !state.quiz.answered && m) {
     answerFind(m);
   }
 });
 canvas.addEventListener('pointermove', (e) => {
-  if (e.buttons) return;
+  if (e.buttons || e.pointerType === 'touch') return;
   hoverQueued = e;
   requestAnimationFrame(() => {
     if (!hoverQueued) return;
@@ -326,6 +463,21 @@ canvas.addEventListener('pointerleave', () => {
   state.hovered = null; $('hoverLabel').hidden = true; paint();
 });
 
+/* ---------- Клавиатура ---------- */
+window.addEventListener('keydown', (e) => {
+  if (e.target.closest('input, textarea, select') || $('about').open) return;
+  if ((e.ctrlKey || e.metaKey) && e.code === 'KeyZ') { e.preventDefault(); undo(); return; }
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const act = {
+    ArrowLeft: () => rotate(-20), ArrowRight: () => rotate(20),
+    '+': () => zoom(0.8), '=': () => zoom(0.8), '-': () => zoom(1.25), Home: homeView,
+    Escape: () => { if (!$('viewMenu').hidden) toggleViewMenu(false); else if (state.mode === 'atlas') clearSelection(); },
+  }[e.key];
+  if (!act) return;
+  if (e.key.startsWith('Arrow') && e.target.closest('button, .regions')) return;   // стрелки в списке не перехватываем
+  e.preventDefault(); act();
+});
+
 /* ---------- Слои ---------- */
 document.querySelectorAll('.layer-row').forEach((row) => {
   row.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => setLayer(row.dataset.layer, b.dataset.mode)));
@@ -341,7 +493,51 @@ async function setLayer(layer, mode) {
     }
   }
   paint();
-  if (mode !== 'off') await ensureLayer(layer);
+  if (mode !== 'off') { await ensureLayer(layer); syncHiddenUI(); }
+}
+
+/* ---------- Скрытые части и «Отменить» ---------- */
+function remember() {
+  state.history.push({ hm: new Set(state.hiddenMeshes), hr: new Set(state.hiddenRegions), iso: state.isolate });
+  if (state.history.length > 60) state.history.shift();
+}
+function undo() {
+  const s = state.history.pop();
+  if (!s || state.mode !== 'atlas') { syncHiddenUI(); return; }
+  state.hiddenMeshes = s.hm; state.hiddenRegions = s.hr; state.isolate = s.iso && state.selected.size > 0;
+  document.querySelectorAll('.region').forEach((sec) => { sec.querySelector('input').checked = !state.hiddenRegions.has(sec.dataset.region); });
+  paint(); syncHiddenUI();
+}
+const keyHidden = (k) => { const ms = state.byKey.get(k); return !!ms?.length && ms.every((m) => state.hiddenMeshes.has(m)); };
+function syncHiddenUI() {
+  const keys = new Set([...state.hiddenMeshes].map((m) => m.userData.part.key));
+  const n = keys.size + state.hiddenRegions.size;
+  $('hiddenCount').textContent = n ? `(${n})` : '';
+  $('showAllBtn').disabled = !n && !state.isolate;
+  $('undoBtn').disabled = !state.history.length;
+  document.querySelectorAll('.bones li').forEach((li) => {
+    const hid = keys.has(li.dataset.key) && keyHidden(li.dataset.key);
+    li.classList.toggle('is-hidden', hid);
+    const eye = li.querySelector('.eye');
+    const name = nm(partOf(li.dataset.key));
+    eye.setAttribute('aria-pressed', String(hid));
+    eye.setAttribute('aria-label', t(hid ? 'showItem' : 'hideItem', { x: name }));
+    eye.title = eye.getAttribute('aria-label');
+  });
+}
+async function toggleKeyHidden(k) {
+  const p = partOf(k);
+  if (state.layer[p.layer] === 'off') await setLayer(p.layer, 'on');
+  await ensureLayer(p.layer);
+  const ms = state.byKey.get(k) ?? [];
+  const wasHidden = keyHidden(k);
+  remember();
+  ms.forEach((m) => (wasHidden ? state.hiddenMeshes.delete(m) : state.hiddenMeshes.add(m)));
+  if (!wasHidden) {
+    const keep = [...state.selected].filter((m) => !ms.includes(m));
+    if (keep.length !== state.selected.size) { if (keep.length) selectMeshes(keep); else clearSelection(); }
+  }
+  paint(); syncHiddenUI();
 }
 
 /* ---------- Атлас ---------- */
@@ -354,7 +550,13 @@ function selectMeshes(meshes, focus = false) {
   paint();
   showTag(meshes);
   markList(part?.key);
-  if (focus && meshes.length) frameBox(boxOf(meshes), 2.4, true, 0, bestView(meshes));
+  syncHiddenUI();
+  if (focus && meshes.length) focusSelection();
+}
+function focusSelection() {
+  const meshes = selectedVisible();
+  // На телефоне бирка закрывает низ экрана — поднимаем структуру выше.
+  if (meshes.length) frameBox(boxOf(meshes), 2.4, true, phone.matches ? -0.12 : 0, bestView(meshes));
 }
 // Сторона, с которой мышцу лучше видно (посчитано при выгрузке). Для полностью скрытых —
 // со стороны, где мышца лежит относительно оси тела. Немного сверху, чтобы вид был естественнее.
@@ -380,10 +582,11 @@ async function selectKey(k) {
   if (state.layer[p.layer] !== 'on') await setLayer(p.layer, 'on');
   else await ensureLayer(p.layer);
   selectMeshes(state.byKey.get(k) ?? [], true);
+  if (phone.matches) setSheet(false);   // на телефоне убираем список, чтобы было видно модель
 }
 function clearSelection() {
   state.selected.clear(); state.isolate = false;
-  paint(); $('tag').hidden = true; markList(null);
+  paint(); $('tag').hidden = true; markList(null); syncHiddenUI();
 }
 function regionOf(keyName) { return state.data.regions.find((r) => r.key === keyName); }
 const keysOfRegion = (regKey) => state.data.order.filter((k) => partOf(k).region === regKey);
@@ -395,15 +598,14 @@ function showTag(meshes) {
   const all = state.byKey.get(part.key);
   const reg = regionOf(part.region);
   let side;
-  if (meshes.length === 1 && part.side) side = `Сторона: ${SIDE_RU[part.side]}`;
-  else if (part.layer === 'bones') side = all.length > 1 ? 'Парная кость' : 'Непарная';
-  else side = all.length > 1 ? 'Парная' : 'Непарная';
+  if (meshes.length === 1 && part.side) side = t('side', { x: t(part.side) });
+  else if (part.layer === 'bones') side = all.length > 1 ? t('pairedBone') : t('unpaired');
+  else side = all.length > 1 ? t('paired') : t('unpaired');
   $('tagLa').textContent = part.la;
-  $('tagRu').textContent = part.ru;
-  $('tagMeta').innerHTML = `${side} · ${reg.ru} <i>(${reg.la})</i>`;
+  $('tagRu').textContent = nm(part);
+  $('tagMeta').innerHTML = `${side} · ${esc(nm(reg))} <i>(${esc(reg.la)})</i>`;
   tag.classList.toggle('is-muscle', part.layer === 'muscles');
-  tag.hidden = false;
-  tag.style.animation = 'none'; void tag.offsetWidth; tag.style.animation = '';
+  if (tag.hidden) { tag.hidden = false; tag.style.animation = 'none'; void tag.offsetWidth; tag.style.animation = ''; }
 }
 
 function buildAtlasList() {
@@ -414,7 +616,7 @@ function buildAtlasList() {
     group.className = 'layer-group';
     group.dataset.layer = layer;
     group.hidden = state.layer[layer] === 'off';
-    group.innerHTML = `<h3 class="layer-h">${LAYER_TITLE[layer]}</h3>`;
+    group.innerHTML = `<h3 class="layer-h" data-i18n="L_${layer}">${t(`L_${layer}`)}</h3>`;
     for (const reg of state.data.regions.filter((r) => r.layer === layer)) {
       const keys = keysOfRegion(reg.key);
       const sec = document.createElement('section');
@@ -423,10 +625,10 @@ function buildAtlasList() {
       if (reg.sex) { sec.dataset.sex = reg.sex; sec.classList.toggle('other-sex', reg.sex !== state.sex); }
       sec.innerHTML = `
         <div class="region-head">
-          <input type="checkbox" checked aria-label="Показывать отдел «${reg.ru}»">
-          <span class="region-title">${reg.ru}<i>${reg.la}</i></span>
+          <input type="checkbox" checked>
+          <button class="region-title" aria-expanded="false"><span class="rt-loc"></span><i>${esc(reg.la)}</i></button>
           <span class="region-count">${keys.length}</span>
-          <button class="region-toggle" aria-expanded="false" aria-label="Список отдела «${reg.ru}»">▾</button>
+          <button class="region-toggle" aria-hidden="true" tabindex="-1">▾</button>
         </div>
         <ul class="bones" hidden></ul>`;
       const ul = sec.querySelector('ul');
@@ -434,22 +636,26 @@ function buildAtlasList() {
         const p = partOf(k);
         const li = document.createElement('li');
         li.dataset.key = k;
-        li.dataset.search = `${p.ru} ${p.la}`.toLowerCase();
-        li.innerHTML = `<button><span class="b-first"></span><span class="b-second"></span></button>`;
-        li.querySelector('button').addEventListener('click', () => selectKey(k));
+        li.dataset.search = `${p.ru} ${p.la} ${p.en ?? ''}`.toLowerCase();
+        li.innerHTML = `<button class="item"><span class="b-first"></span><span class="b-second"></span></button><button class="eye" aria-pressed="false"></button>`;
+        li.querySelector('.item').addEventListener('click', () => selectKey(k));
+        li.querySelector('.eye').addEventListener('click', () => toggleKeyHidden(k));
         ul.append(li);
       }
-      sec.querySelector('input').addEventListener('change', (e) => toggleRegion(reg.key, e.target.checked));
-      const tbtn = sec.querySelector('.region-toggle');
-      tbtn.addEventListener('click', () => {
-        const open = ul.hidden;
-        ul.hidden = !open; tbtn.setAttribute('aria-expanded', String(open)); tbtn.textContent = open ? '▴' : '▾';
-      });
+      sec.querySelector('input').addEventListener('change', (e) => { remember(); toggleRegion(reg.key, e.target.checked); syncHiddenUI(); });
+      const open = () => {
+        const o = ul.hidden;
+        ul.hidden = !o;
+        sec.querySelector('.region-title').setAttribute('aria-expanded', String(o));
+        sec.querySelector('.region-toggle').textContent = o ? '▴' : '▾';
+      };
+      sec.querySelector('.region-title').addEventListener('click', open);
+      sec.querySelector('.region-toggle').addEventListener('click', open);
       group.append(sec);
     }
     wrap.append(group);
   }
-  setFirst(state.first);
+  relabelLists();
 }
 function toggleRegion(regKey, on) {
   if (on) state.hiddenRegions.delete(regKey); else state.hiddenRegions.add(regKey);
@@ -458,26 +664,40 @@ function toggleRegion(regKey, on) {
   paint();
 }
 function markList(keyName) {
-  document.querySelectorAll('.bones button[aria-current]').forEach((b) => b.removeAttribute('aria-current'));
+  document.querySelectorAll('.bones .item[aria-current]').forEach((b) => b.removeAttribute('aria-current'));
   if (!keyName) return;
   const li = document.querySelector(`.bones li[data-key="${CSS.escape(keyName)}"]`);
   if (!li) return;
   const ul = li.parentElement;
-  if (ul.hidden) ul.parentElement.querySelector('.region-toggle').click();
-  li.querySelector('button').setAttribute('aria-current', 'true');
+  if (ul.hidden) ul.parentElement.querySelector('.region-title').click();
+  li.querySelector('.item').setAttribute('aria-current', 'true');
   li.scrollIntoView({ block: 'nearest', behavior: reduceMotion ? 'auto' : 'smooth' });
 }
-function setFirst(lang) {
-  state.first = lang;
-  $('regionList').className = `regions first-${lang}`;
-  document.querySelectorAll('.lang-switch .chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.first === lang)));
+function setFirst(first) {
+  state.first = first;
+  $('regionList').className = `regions first-${first}`;
+  document.querySelectorAll('.lang-switch .chip').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.first === first)));
   document.querySelectorAll('.bones li').forEach((li) => {
     const p = partOf(li.dataset.key);
-    li.querySelector('.b-first').textContent = lang === 'la' ? p.la : p.ru;
-    li.querySelector('.b-second').textContent = lang === 'la' ? p.ru : p.la;
+    li.querySelector('.b-first').textContent = first === 'la' ? p.la : nm(p);
+    li.querySelector('.b-second').textContent = first === 'la' ? nm(p) : p.la;
   });
 }
 document.querySelectorAll('.lang-switch .chip').forEach((c) => c.addEventListener('click', () => setFirst(c.dataset.first)));
+// Названия отделов и частей на языке интерфейса (вызывается при смене языка).
+function relabelLists() {
+  document.querySelectorAll('.region').forEach((sec) => {
+    const reg = regionOf(sec.dataset.region);
+    sec.querySelector('.rt-loc').textContent = nm(reg);
+    sec.querySelector('input').setAttribute('aria-label', t('showRegion', { x: nm(reg) }));
+  });
+  document.querySelectorAll('#quizRegions label').forEach((lab) => {
+    lab.querySelector('span').textContent = nm(regionOf(lab.querySelector('input').value));
+  });
+  document.querySelectorAll('.layer-h, .quiz-layer-h').forEach((h) => { h.textContent = t(h.dataset.i18n); });
+  setFirst(state.first);
+  syncHiddenUI();
+}
 
 $('search').addEventListener('input', (e) => {
   const q = e.target.value.trim().toLowerCase();
@@ -488,32 +708,49 @@ $('search').addEventListener('input', (e) => {
       li.hidden = !hit; hits += hit;
     });
     const ul = sec.querySelector('ul');
-    const btn = sec.querySelector('.region-toggle');
-    if (q) { ul.hidden = hits === 0; sec.hidden = hits === 0; }
-    else { sec.hidden = false; ul.hidden = true; btn.textContent = '▾'; btn.setAttribute('aria-expanded', 'false'); }
+    const tb = sec.querySelector('.region-title');
+    if (q) { ul.hidden = hits === 0; sec.hidden = hits === 0; tb.setAttribute('aria-expanded', String(hits > 0)); }
+    else { sec.hidden = false; ul.hidden = true; sec.querySelector('.region-toggle').textContent = '▾'; tb.setAttribute('aria-expanded', 'false'); }
   });
 });
 
-$('resetView').addEventListener('click', () => frameBox(boxOf(visibleMeshes().length ? visibleMeshes() : state.meshes), 1.05));
+$('tagClose').addEventListener('click', clearSelection);
+$('focusBtn').addEventListener('click', focusSelection);
 $('hideBtn').addEventListener('click', () => {
+  remember();
   state.selected.forEach((m) => state.hiddenMeshes.add(m));
   state.isolate = false; clearSelection();
 });
 $('isolateBtn').addEventListener('click', () => {
-  state.isolate = !state.isolate; paint();
+  remember();
+  state.isolate = !state.isolate; paint(); syncHiddenUI();
   if (state.isolate) frameBox(boxOf([...state.selected]), 1.6);
 });
 $('showAllBtn').addEventListener('click', () => {
+  remember();
   state.hiddenMeshes.clear(); state.isolate = false;
   state.data.regions.forEach((r) => toggleRegion(r.key, true));
-  paint();
+  paint(); syncHiddenUI();
+});
+$('undoBtn').addEventListener('click', undo);
+
+/* ---------- Панель: скрыть на компьютере, выдвижная шторка на телефоне ---------- */
+function setSheet(open) {
+  $('layout').classList.toggle('sheet-open', open);
+  document.querySelectorAll('[data-sheet]').forEach((b) => b.setAttribute('aria-expanded', String(open)));
+}
+document.querySelectorAll('[data-sheet]').forEach((b) => b.addEventListener('click', () => setSheet(!$('layout').classList.contains('sheet-open'))));
+$('panelToggle').addEventListener('click', () => {
+  const off = $('layout').classList.toggle('panel-off');
+  $('panelToggle').setAttribute('aria-expanded', String(!off));
+  setT($('panelToggle'), off ? 'showPanel' : 'hidePanel');
 });
 
 /* ---------- Вкладки ---------- */
-document.querySelectorAll('.tab').forEach((t) => t.addEventListener('click', () => setMode(t.dataset.mode)));
+document.querySelectorAll('.tab').forEach((tb) => tb.addEventListener('click', () => setMode(tb.dataset.mode)));
 function setMode(mode) {
   state.mode = mode;
-  document.querySelectorAll('.tab').forEach((t) => t.setAttribute('aria-selected', String(t.dataset.mode === mode)));
+  document.querySelectorAll('.tab').forEach((tb) => tb.setAttribute('aria-selected', String(tb.dataset.mode === mode)));
   $('atlasPanel').hidden = mode !== 'atlas';
   $('quizPanel').hidden = mode !== 'quiz';
   $('viewTools').hidden = mode !== 'atlas';
@@ -521,6 +758,7 @@ function setMode(mode) {
   $('hoverLabel').hidden = true;
   if (mode === 'atlas') {
     state.quiz = null; $('quizCard').hidden = true; $('score').hidden = true;
+    setT($('quizStart'), 'start');
     state.selected.clear(); markList(null);
   }
   paint();
@@ -534,14 +772,14 @@ function buildQuizRegions() {
   for (const layer of Object.keys(LAYERS)) {
     const h = document.createElement('p');
     h.className = 'quiz-layer-h';
-    h.textContent = LAYER_TITLE[layer];
+    h.dataset.i18n = `L_${layer}`;
     wrap.append(h);
     for (const reg of state.data.regions.filter((r) => r.layer === layer)) {
       const n = keysOfRegion(reg.key).length;
       const lab = document.createElement('label');
       if (reg.sex) { lab.dataset.sex = reg.sex; lab.classList.toggle('other-sex', reg.sex !== state.sex); }
       lab.innerHTML = `<input type="checkbox" value="${reg.key}" ${['skull', 'upper', 'lower'].includes(reg.key) ? 'checked' : ''}>
-        <span>${reg.ru}</span><small>${n}</small>`;
+        <span></span><small>${n}</small>`;
       wrap.append(lab);
     }
   }
@@ -574,20 +812,21 @@ const canFind = (k) => {
 $('quizStart').addEventListener('click', startQuiz);
 async function startQuiz() {
   const regions = new Set([...document.querySelectorAll('#quizRegions input:checked')].map((i) => i.value));
-  if (!regions.size) { alertLine('Отметьте хотя бы один отдел.'); return; }
+  if (!regions.size) { alertLine(t('pickRegion')); return; }
   const mode = document.querySelector('input[name="qmode"]:checked').value;
   let keys = state.data.order.filter((k) => regions.has(partOf(k).region) && sexOk(partOf(k)));
   if (mode === 'find') keys = keys.filter(canFind);
-  if (!keys.length) { alertLine('В выбранных отделах нет вопросов для этого режима.'); return; }
+  if (!keys.length) { alertLine(t('noQ')); return; }
   const layers = new Set(keys.map((k) => partOf(k).layer));
   const hasSoft = [...layers].some((l) => l !== 'bones');
   for (const l of layers) {
-    if (!state.loading[l]) alertLine(`Загружаю ${LAYERS[l].ru}…`);
-    try { await ensureLayer(l); } catch { alertLine(`Не удалось загрузить ${LAYERS[l].ru}.`); return; }
+    if (!state.loading[l]) alertLine(t('loadingLayer', { x: STR[lang].layerAcc[l] }));
+    try { await ensureLayer(l); } catch { alertLine(t('loadFail', { x: STR[lang].layerAcc[l] })); return; }
   }
   state.quiz = { mode, regions, hasSoft, queue: shuffle(keys), right: 0, total: 0, current: null, answered: false, missed: new Set() };
-  $('quizStart').textContent = 'Начать заново';
+  setT($('quizStart'), 'restart');
   $('score').hidden = false;
+  if (phone.matches) setSheet(false);
   paint();
   frameQuizAll();
   nextQuestion();
@@ -609,6 +848,11 @@ function updateScore() {
   $('scoreTotal').textContent = q.total;
   $('scoreLeft').textContent = q.queue.length + (q.current && !q.answered ? 1 : 0);
 }
+function questionText() {
+  const q = state.quiz;
+  if (!q?.current) return;
+  $('quizQ').textContent = q.mode === 'name' ? t('nameQ', { x: noun(partOf(q.current)) }) : t('findQ');
+}
 function nextQuestion() {
   const q = state.quiz;
   q.reveal = null; q.wrongPick = null; q.answered = false;
@@ -621,8 +865,8 @@ function nextQuestion() {
   $('quizHint').disabled = false;
 
   $('quizCard').classList.toggle('at-top', q.mode === 'find');
+  questionText();
   if (q.mode === 'name') {
-    $('quizQ').textContent = `Как называется выделенная ${noun(p)}? Выберите латинское название.`;
     $('quizTarget').textContent = '';
     const options = shuffle([q.current, ...pickDistractors(q.current, 3)]);
     const box = $('quizOptions');
@@ -637,10 +881,9 @@ function nextQuestion() {
     // У парной структуры приближаем одну сторону (правую), подсвечены обе.
     const meshes = state.byKey.get(q.current);
     const one = [meshes.find((m) => m.userData.part.side === 'r') ?? meshes[0]];
-    frameBox(boxOf(one), 3.2, true, 0, bestView(one));
+    frameBox(boxOf(one), 3.2, true, phone.matches ? -0.24 : 0, bestView(one));   // на телефоне карточка вопроса внизу
     box.querySelector('button').focus({ preventScroll: true });
   } else {
-    $('quizQ').textContent = 'Найдите на модели и нажмите:';
     $('quizTarget').textContent = p.la;
     $('quizOptions').innerHTML = '';
     paint();
@@ -663,11 +906,11 @@ function settle(correct) {
   $('quizNext').focus({ preventScroll: true });
   updateScore();
 }
-function feedback(ok, k, prefix) {
+function feedback(ok, k, prefixKey) {
   const p = partOf(k);
   const f = $('quizFeedback');
   f.className = `quiz-feedback ${ok ? 'ok' : 'bad'}`;
-  f.innerHTML = `${prefix} <i>${p.la}</i> — ${p.ru}.`;
+  f.innerHTML = `${t(prefixKey)} <i>${esc(p.la)}</i> — ${esc(nm(p))}.`;
 }
 function answerName(k, btn) {
   const q = state.quiz;
@@ -678,7 +921,7 @@ function answerName(k, btn) {
     if (b.dataset.key === q.current) b.classList.add('right');
   });
   if (!ok) btn.classList.add('wrong');
-  feedback(ok, q.current, ok ? 'Верно:' : 'Правильно:');
+  feedback(ok, q.current, ok ? 'correct' : 'rightIs');
   settle(ok);
 }
 function answerFind(m) {
@@ -689,10 +932,10 @@ function answerFind(m) {
     q.wrongPick = m;
     const picked = m.userData.part;
     $('quizFeedback').className = 'quiz-feedback bad';
-    $('quizFeedback').innerHTML = `Это <i>${picked.la}</i> — ${picked.ru}. Правильный ответ подсвечен зелёным.`;
+    $('quizFeedback').innerHTML = t('wrongPick', { la: esc(picked.la), loc: esc(nm(picked)) });
     frameBox(boxOf([...q.reveal, m]), 1.8);
   } else {
-    feedback(true, q.current, 'Верно:');
+    feedback(true, q.current, 'correct');
   }
   paint();
   settle(ok);
@@ -712,14 +955,14 @@ $('quizSkip').addEventListener('click', () => {
     paint();
     frameBox(boxOf([...q.reveal]), 2.6);
   }
-  feedback(false, q.current, 'Ответ:');
+  feedback(false, q.current, 'answer');
   settle(false);
 });
 $('quizHint').addEventListener('click', () => {
   const p = partOf(state.quiz.current);
   const f = $('quizFeedback');
   f.className = 'quiz-feedback';
-  f.textContent = `Подсказка: по-русски — «${p.ru}».`;
+  f.textContent = t('hintText', { x: nm(p) });
   $('quizHint').disabled = true;
 });
 function finishQuiz() {
@@ -727,24 +970,44 @@ function finishQuiz() {
   q.current = null;
   paint();
   frameBox(boxOf(visibleMeshes()), 1.05);
-  $('quizQ').textContent = 'Все вопросы пройдены.';
+  $('quizQ').textContent = t('done');
   $('quizTarget').textContent = '';
   $('quizOptions').innerHTML = '';
   const f = $('quizFeedback');
   f.className = 'quiz-feedback ok';
-  f.textContent = `Верных ответов: ${q.right} из ${q.total}. Вопросы с ошибками вы повторили в конце.`;
+  f.textContent = t('result', { r: q.right, t: q.total });
   $('quizHint').hidden = true; $('quizSkip').hidden = true; $('quizNext').hidden = true;
   updateScore();
 }
 
+/* ---------- Смена языка ---------- */
+function applyLang(next) {
+  lang = next;
+  localStorage.setItem('lang', lang);
+  document.documentElement.lang = lang;
+  document.title = t('title');
+  document.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll('[data-i18n-ph]').forEach((el) => { el.placeholder = t(el.dataset.i18nPh); });
+  document.querySelectorAll('[data-i18n-aria]').forEach((el) => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
+  document.querySelectorAll('[data-i18n-title]').forEach((el) => { el.title = t(el.dataset.i18nTitle); el.setAttribute('aria-label', el.title); });
+  document.querySelectorAll('.lang-ui button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+  document.querySelectorAll('#about > div[lang]').forEach((d) => { d.hidden = d.lang !== lang; });
+  if (state.data) {
+    relabelLists();
+    if (state.selected.size && !$('tag').hidden) showTag([...state.selected]);
+    if (state.quiz?.current) questionText();
+  }
+  $('search').dispatchEvent(new Event('input'));
+}
+document.querySelectorAll('.lang-ui button').forEach((b) => b.addEventListener('click', () => applyLang(b.dataset.lang)));
+
 /* ---------- Прочее ---------- */
 $('aboutBtn').addEventListener('click', () => $('about').showModal());
-window.__anatomy = state; state.camera = camera; state.setLayer = setLayer; state.setSex = setSex; // для отладки и тестов
+window.__anatomy = state; state.camera = camera; state.setLayer = setLayer; state.setSex = setSex; state.setLang = applyLang; state.pickAt = (x, y) => pick({ clientX: x, clientY: y })?.userData.id ?? null; // для отладки и тестов
 
+applyLang(lang);
 load().catch((err) => {
   console.error(err);
-  $('loading').textContent = location.protocol === 'file:'
-    ? 'Откройте сайт через «Запустить сайт.cmd»: из файла напрямую браузер модель не загрузит.'
-    : `Не удалось загрузить модель: ${err.message}`;
+  $('loading').textContent = location.protocol === 'file:' ? t('fileErr') : t('loadErr', { x: err.message });
 });
 requestAnimationFrame(loop);
