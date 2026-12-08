@@ -1,0 +1,155 @@
+/* IHSM Тренажёр — общая оболочка. Исходник: D:\MedLessons\shell\shell.css (в сайты копирует shell/sync.py).
+   Шрифты: Manrope (интерфейс), Lora Italic (латынь) — SIL OFL, лежат в shell/fonts. */
+@font-face { font-family: "Manrope"; src: url("fonts/Manrope.ttf") format("truetype"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Lora"; src: url("fonts/Lora-Italic.ttf") format("truetype"); font-weight: 400 700; font-style: italic; font-display: swap; }
+/* Прямого начертания Lora нет: прямой текст «латинским» шрифтом остаётся Palatino, как было на сайтах */
+@font-face { font-family: "Lora"; src: local("Palatino Linotype"), local("Palatino"), local("Book Antiqua"), local("Georgia"); font-style: normal; font-weight: 400 700; }
+
+:root {
+  --ih-ui: "Manrope", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --ih-la: "Lora", "Palatino Linotype", Palatino, Georgia, serif;
+  --ih-ink: #16202C;
+  --ih-soft: #7A8494;
+  --ih-line: #E8ECF2;
+  --ih-bg: #F4F6FA;
+  --ih-blue: #1F6FEB;
+  --ih-orange: #FF8A1F;
+  --ih-green: #10C98F;
+  --ih-radius: 16px;
+}
+
+/* ---------- Поиск (общий для портала и сайтов) ---------- */
+.ih-search-wrap { position: relative; }
+.ih-results { position: absolute; top: calc(100% + 6px); left: 0; right: 0; min-width: 300px; z-index: 60; background: #fff;
+  border: 1px solid var(--ih-line); border-radius: 14px; box-shadow: 0 12px 32px rgba(20, 30, 50, .14); padding: 6px; max-height: 60vh; overflow-y: auto;
+  font-family: var(--ih-ui); color: var(--ih-ink); text-align: left; }
+.ih-results a { display: flex; gap: 10px; align-items: center; padding: 8px 10px; border-radius: 10px; color: inherit; text-decoration: none; }
+.ih-results a:hover, .ih-results a:focus { background: #F1F5FB; outline: none; }
+.ih-results img { width: 26px; height: 26px; flex: none; }
+.ih-results b { display: block; font-weight: 600; font-size: 14px; }
+.ih-results small { display: block; color: var(--ih-soft); font-size: 12px; }
+.ih-results .ih-none { margin: 0; padding: 10px; color: var(--ih-soft); }
+.ih-la { font-family: var(--ih-la); font-style: italic; }
+
+/* ---------- Нижняя панель на телефоне (портал и сайты) ---------- */
+.ih-bottom { display: none; }
+@media (max-width: 899.98px) {
+  .ih-bottom { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 70; background: #fff; border-top: 1px solid var(--ih-line);
+    justify-content: space-around; padding: 6px 4px calc(8px + env(safe-area-inset-bottom)); font: 600 11px/1.2 var(--ih-ui);
+    box-shadow: 0 -6px 20px rgba(20, 30, 50, .06); }
+  .ih-bottom > a, .ih-bottom > span, .ih-bottom > button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; color: var(--ih-soft);
+    text-decoration: none; padding: 4px 2px; border: 0; background: none; font: inherit; min-width: 0; }
+  .ih-bottom [aria-current="page"], .ih-bottom .on { color: var(--ih-blue); }
+  .ih-bottom [aria-disabled="true"] { color: #C3C9D2; }
+  .ih-bottom span span, .ih-bottom a span:last-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+  .ih-bottom .lu { width: 22px; height: 22px; display: inline-block; background: currentColor;
+    -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+}
+
+/* =====================================================================
+   Шапка сайта предмета (body.ih-site). Тренажёры (страницы под шапкой) не трогаем.
+   ===================================================================== */
+/* Шрифты сайтов: их переменные --ui / --la переназначаются на Manrope / Lora */
+:root { --ui: var(--ih-ui); --la: var(--ih-la); }
+.ih-lu { width: 20px; height: 20px; display: inline-block; flex: none; background: currentColor;
+  -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+
+/* ---- Полоса значков ---- */
+.ih-rail { display: none; }
+@media (min-width: 900px) {
+  body.ih-site { padding-left: 68px; }
+  .ih-rail { position: fixed; left: 0; top: 0; bottom: 0; width: 68px; z-index: 40; background: #fff; border-right: 1px solid var(--ih-line);
+    display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px 0; font-family: var(--ih-ui); }
+  .ih-rail > a, .ih-rail > span { width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; color: #5B6472; position: relative; text-decoration: none; }
+  .ih-rail > a:hover { background: #F1F4F8; color: var(--ih-ink); }
+  .ih-rail .ih-logo { margin-bottom: 8px; } .ih-rail .ih-logo img { width: 32px; height: 32px; }
+  .ih-rail [aria-current="page"] { background: color-mix(in srgb, var(--c) 13%, #fff); color: var(--c); }
+  .ih-rail [aria-disabled="true"] { color: #C3C9D2; cursor: default; }
+  .ih-rail .ih-rail-end { margin-top: auto; }
+  .ih-sep { width: 28px; height: 1px; background: var(--ih-line); margin: 6px 0; }
+  .ih-tip { position: absolute; left: 54px; top: 50%; transform: translateY(-50%); white-space: nowrap; background: var(--ih-ink); color: #fff;
+    font: 600 12px var(--ih-ui); padding: 5px 9px; border-radius: 8px; pointer-events: none; opacity: 0; transition: opacity .12s; z-index: 5; }
+  .ih-rail > :hover .ih-tip, .ih-rail > :focus-visible .ih-tip { opacity: 1; }
+}
+
+/* ---- Верх: название + инструменты, ниже — разделы ---- */
+.ih-site header.top { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "brand tools" "tabs tabs";
+  align-items: center; gap: 4px 16px; padding: 8px 22px 0; background: #fff; border-bottom: 1px solid var(--ih-line); position: relative; font-family: var(--ih-ui); }
+.ih-site header.top > :not(.ih-brand):not(.ih-tools):not(nav.tabs) { display: none !important; }
+.ih-brand { grid-area: brand; min-width: 0; }
+.ih-crumb { font-size: 12px; color: var(--ih-soft); display: flex; gap: 6px; align-items: center; }
+.ih-crumb a { color: var(--ih-soft); text-decoration: none; } .ih-crumb a:hover { color: var(--ih-blue); text-decoration: underline; }
+.ih-title { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.ih-title .ih-fx { width: 30px; height: 30px; flex: none; }
+.ih-title b { font-size: 23px; line-height: 1.2; font-weight: 500; white-space: nowrap; color: var(--ih-ink); }
+.ih-title .ih-sub { color: var(--ih-soft); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ih-back { display: none; }
+.ih-tools { grid-area: tools; display: flex; align-items: center; gap: 8px; }
+.ih-search-btn, .ih-tools .ih-about { height: 38px; min-width: 38px; border-radius: 999px; border: 1px solid var(--ih-line); background: #fff;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 0 12px; color: #4B5563; font: 600 13px var(--ih-ui); text-decoration: none; }
+.ih-search-btn { padding: 0; width: 38px; }
+.ih-search-btn:hover, .ih-tools .ih-about:hover { border-color: #C9D2DE; color: var(--ih-ink); }
+.ih-search-box { display: none; }
+.ih-tools.ih-searching .ih-search-box { display: block; }
+.ih-search-box input { width: 240px; height: 38px; border: 1px solid var(--ih-line); border-radius: 999px; padding: 0 14px; font: 14px var(--ih-ui);
+  background: #F6F8FB; color: var(--ih-ink); outline: none; }
+.ih-search-box input:focus { border-color: var(--ih-blue); background: #fff; }
+.ih-tools .ih-langs { display: flex; border: 1px solid var(--ih-line); border-radius: 999px; padding: 3px; background: #F6F8FB; overflow: visible; }
+.ih-tools .ih-langs button { border: 0; background: none; border-radius: 999px; padding: 5px 10px; font: 700 12px var(--ih-ui); color: var(--ih-soft); }
+.ih-tools .ih-langs button[aria-pressed="true"] { background: #fff; color: var(--ih-ink); box-shadow: 0 2px 6px rgba(20, 30, 50, .1); }
+
+/* ---- Кнопки разделов ---- */
+.ih-site header.top nav.tabs { grid-area: tabs; display: flex; gap: 6px; margin: 0 -22px; padding: 2px 22px 8px; overflow-x: auto; scrollbar-width: none; }
+.ih-site header.top nav.tabs::-webkit-scrollbar { display: none; }
+.ih-site .tab { display: inline-flex; align-items: center; gap: 8px; border: 0; background: none; padding: 7px 13px; border-radius: 12px;
+  color: #4B5563; font: 600 14px var(--ih-ui); white-space: nowrap; flex: none; }
+.ih-site .tab::before { content: ""; width: 20px; height: 20px; flex: none; background: var(--ih-tab-icon) center / contain no-repeat; }
+.ih-site .tab:hover { background: #F1F4F8; color: var(--ih-ink); }
+.ih-site .tab[aria-selected="true"] { background: var(--ih-accent); color: #fff; box-shadow: 0 6px 14px color-mix(in srgb, var(--ih-accent) 30%, transparent); }
+
+/* ---- Подразделы (физиология, биология) ---- */
+.ih-site .subtabs { font-family: var(--ih-ui); }
+.ih-site .subtabs button { border-radius: 999px; border: 1px solid var(--ih-line); background: #fff; color: #4B5563; font-weight: 600; }
+.ih-site .subtabs button[aria-selected="true"] { background: var(--ih-accent-soft); border-color: var(--ih-accent); color: var(--ih-accent); }
+
+/* ---- Телефон ---- */
+@media (max-width: 899.98px) {
+  body.ih-site { padding-bottom: 76px; }
+  .ih-site header.top { padding: 8px 12px 0; gap: 4px 8px; }
+  .ih-crumb { display: none; }
+  .ih-back { display: grid; place-items: center; width: 32px; height: 32px; margin-left: -6px; color: #4B5563; border-radius: 10px; }
+  .ih-title b { font-size: 19px; } .ih-title .ih-fx { display: none; } .ih-title .ih-sub { display: none; }
+  .ih-tools { gap: 6px; }
+  .ih-tools .ih-about { font-size: 0; width: 38px; padding: 0; }
+  .ih-tools .ih-about::before { content: "i"; font: italic 700 16px Georgia, serif; }
+  .ih-tools.ih-searching .ih-search-box { position: absolute; left: 12px; right: 12px; top: 54px; z-index: 65; }
+  .ih-tools.ih-searching .ih-search-box input { width: 100%; box-shadow: 0 8px 22px rgba(20, 30, 50, .12); background: #fff; }
+  .ih-site header.top nav.tabs { margin: 0 -12px; padding: 4px 12px 8px; }
+  .ih-site .tab { padding: 7px 11px; font-size: 13px; }
+  .ih-bottom .ih-mode { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; color: var(--ih-soft); border: 0; background: none; font: inherit; padding: 4px 2px; min-width: 0; }
+  .ih-bottom .ih-mode img { width: 22px; height: 22px; }
+  .ih-bottom .ih-mode span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+  .ih-bottom .ih-mode.on { color: var(--ih-accent); }
+  /* Микробиология, окраска: внизу уже закреплена полка реактивов (часть тренажёра) — панель оболочки прячем */
+  body.ih-site-microlab[data-page="lab"] .ih-bottom { display: none; }
+  body.ih-site-microlab[data-page="lab"] { padding-bottom: 76px; }
+  /* Биология, «Производные зародышевых листков»: открыта своя панель «Положить в…» */
+  body:has(.onto-putbar:not([hidden])) .ih-bottom { display: none; }
+  .ih-title { flex: 1; } .ih-title b { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+}
+
+/* ---- Компактная шапка (анатомия: 3D-модель на весь экран) ---- */
+.ih-compact header.top { grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "brand tabs tools"; padding: 8px 22px; gap: 8px 22px; }
+.ih-compact header.top nav.tabs { margin: 0; padding: 0; }
+@media (max-width: 899.98px) {
+  .ih-compact header.top { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "brand tools"; padding: 6px 12px; }
+  .ih-compact header.top nav.tabs { display: none; }
+}
+
+/* ---- «Об источниках» ---- */
+.ih-credits { font: 13px/1.5 var(--ih-ui); color: var(--ih-soft); border-top: 1px solid var(--ih-line); padding-top: 10px; margin: 12px 0; }
+.ih-credits code { font-size: 12px; }
+.ih-about-dlg { border: 0; border-radius: 18px; padding: 20px 22px; max-width: 520px; box-shadow: 0 20px 50px rgba(20, 30, 50, .25); font-family: var(--ih-ui); }
+.ih-about-dlg::backdrop { background: rgba(16, 22, 32, .45); }
+.ih-about-dlg .ih-credits { border: 0; padding: 0; margin: 0 0 14px; color: var(--ih-ink); }
+.ih-close { border: 0; background: var(--ih-blue); color: #fff; border-radius: 10px; padding: 8px 16px; font: 600 14px var(--ih-ui); cursor: pointer; }

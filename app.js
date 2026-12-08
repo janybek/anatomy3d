@@ -314,7 +314,9 @@ async function load() {
   frameBox(boxOf(state.meshes), 1.05, false);
   controls.saveState();
   $('loading').hidden = true;
+  if (location.hash.slice(1) === 'quiz') setMode('quiz');
 }
+addEventListener('hashchange', () => { if (state.data) setMode(location.hash.slice(1) === 'quiz' ? 'quiz' : 'atlas'); });
 
 function ensureLayer(layer) {
   if (state.loading[layer]) return state.loading[layer];
@@ -789,6 +791,8 @@ $('panelToggle').addEventListener('click', () => {
 document.querySelectorAll('.tab').forEach((tb) => tb.addEventListener('click', () => setMode(tb.dataset.mode)));
 function setMode(mode) {
   state.mode = mode;
+  // режим в адресе (#atlas / #quiz): на него ведут ссылки с начальной страницы IHSM
+  if (location.hash.slice(1) !== mode) history.replaceState(null, '', `#${mode}`);
   document.querySelectorAll('.tab').forEach((tb) => tb.setAttribute('aria-selected', String(tb.dataset.mode === mode)));
   $('atlasPanel').hidden = mode !== 'atlas';
   $('quizPanel').hidden = mode !== 'quiz';
