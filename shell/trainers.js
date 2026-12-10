@@ -20,6 +20,8 @@
     ['microlab', 'lab', 'Окраска по Граму', 'Gram stain', 'Микробиология', 'Microbiology', 'грам мазок генциановый фуксин люголь gram'],
     ['microlab', 'cat', 'Каталазный тест', 'Catalase test', 'Микробиология', 'Microbiology', 'каталаза перекись стафилококк стрептококк catalase'],
     ['microlab', 'media', 'Среды и тесты', 'Culture media & tests', 'Микробиология', 'Microbiology', 'среды macconkey эндо emb msa маннит гемолиз кровяной агар коагулаза оксидаза цитрат подвижность тиогликолевая ftm бацитрацин новобиоцин гисс сахара hemolysis coagulase oxidase citrate motility неизвестная культура определи возбудителя unknown identification поставь тест методика ошибки set up'],
+    ['microlab', 'pcr', 'ПЦР', 'PCR', 'Микробиология', 'Microbiology', 'пцр полимеразная цепная реакция праймеры taq амплификатор электрофорез гель днк pcr polymerase gel'],
+    ['microlab', 'elisa', 'ИФА', 'ELISA', 'Микробиология', 'Microbiology', 'ифа иммуноферментный анализ антитела igg планшет cut-off оптическая плотность elisa'],
     ['microlab', 'quiz', 'Определи по мазку', 'Identify the smear', 'Микробиология', 'Microbiology', 'возбудитель мазок бактерии микроскопия'],
     ['medbio', 'cell/scope', 'Устройство микроскопа', 'Microscope parts', 'Клетка', 'Cell', 'микроскоп окуляр объектив'],
     ['medbio', 'cell/cell3d', 'Строение клетки 3D', 'Cell structure 3D', 'Клетка', 'Cell', 'органоиды ядро митохондрия'],
