@@ -19,6 +19,7 @@
     ['anatomy3d', 'quiz', 'Тренажёр латыни', 'Latin trainer', 'Анатомия 3D', 'Anatomy 3D', 'латынь назови найди на модели latin'],
     ['microlab', 'lab', 'Окраска по Граму', 'Gram stain', 'Микробиология', 'Microbiology', 'грам мазок генциановый фуксин люголь gram'],
     ['microlab', 'cat', 'Каталазный тест', 'Catalase test', 'Микробиология', 'Microbiology', 'каталаза перекись стафилококк стрептококк catalase'],
+    ['microlab', 'media', 'Среды и тесты', 'Culture media & tests', 'Микробиология', 'Microbiology', 'среды macconkey эндо emb msa маннит гемолиз кровяной агар коагулаза оксидаза цитрат подвижность тиогликолевая ftm бацитрацин новобиоцин гисс сахара hemolysis coagulase oxidase citrate motility'],
     ['microlab', 'quiz', 'Определи по мазку', 'Identify the smear', 'Микробиология', 'Microbiology', 'возбудитель мазок бактерии микроскопия'],
     ['medbio', 'cell/scope', 'Устройство микроскопа', 'Microscope parts', 'Клетка', 'Cell', 'микроскоп окуляр объектив'],
     ['medbio', 'cell/cell3d', 'Строение клетки 3D', 'Cell structure 3D', 'Клетка', 'Cell', 'органоиды ядро митохондрия'],

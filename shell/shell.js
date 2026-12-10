@@ -184,7 +184,7 @@
   // Цветные иконки разделов (Fluent Emoji): ключ — data-page / data-mode вкладки.
   var SECTION_ICONS = {
     anatomy3d: { atlas: 'bone', quiz: 'books' },
-    microlab: { lab: 'tube', cat: 'bubbles', quiz: 'micro' },
+    microlab: { lab: 'tube', cat: 'bubbles', media: 'petri', quiz: 'micro' },
     medbio: { cell: 'micro', division: 'seed', genetics: 'dna', parasites: 'bug', onto: 'baby' },
     physiology: { heart: 'heart', excit: 'volt', neuro: 'brain', resp: 'lungs', blood: 'blood', circ: 'stopwatch' },
   };
