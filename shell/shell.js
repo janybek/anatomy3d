@@ -1,6 +1,6 @@
 /* IHSM Тренажёр — общая оболочка сайтов (классический скрипт, подключается в <head> до модулей сайта).
    Исходник: D:\MedLessons\shell\shell.js; в сайты копирует shell/sync.py.
-   Атрибуты тега <script>: data-site — slug сайта (ihsm, anatomy3d, microlab, medbio, physiology);
+   Атрибуты тега <script>: data-site — slug сайта (ihsm, anatomy3d, microlab, medbio, physiology, biochem);
    data-lang-key — ключ localStorage, из которого сайт читает язык; data-no-chrome — не строить шапку (тесты);
    data-compact — компактная шапка (анатомия). */
 (function () {
@@ -187,6 +187,7 @@
     microlab: { lab: 'tube', cat: 'bubbles', media: 'petri', pcr: 'dna', elisa: 'blood', quiz: 'micro' },
     medbio: { cell: 'micro', division: 'seed', genetics: 'dna', parasites: 'bug', onto: 'baby' },
     physiology: { heart: 'heart', excit: 'volt', neuro: 'brain', resp: 'lungs', blood: 'blood', circ: 'stopwatch' },
+    biochem: { enzymes: 'gear', carbs: 'fire', energy: 'volt', proteins: 'dna', lab: 'tube' },
   };
   function fxUrl(n) { return BASE + 'icons/fx/fx_' + n + '.svg'; }
   function luSpan(n) { return '<span class="ih-lu" style="--i:url(' + BASE + 'icons/lu/lu_' + n + '.svg)" aria-hidden="true"></span>'; }

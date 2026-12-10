@@ -12,6 +12,8 @@
       ru: 'Мед. биология', en: 'Medical biology', descRu: 'Клетка, деление, генетика, паразиты', descEn: 'Cell, division, genetics, parasites' },
     { slug: 'physiology', port: 8768, color: '#1F6FEB', soft: '#E5EFFF', fx: 'heart', lu: 'heart-pulse', la: 'Physiologia',
       ru: 'Физиология', en: 'Physiology', descRu: 'Сердце и ЭКГ, дыхание, кровь, почки', descEn: 'Heart & ECG, breathing, blood, kidney' },
+    { slug: 'biochem', port: 8770, color: '#D97706', soft: '#FEF1DD', fx: 'tube', lu: 'flask-conical', la: 'Biochemia',
+      ru: 'Биохимия', en: 'Biochemistry', descRu: 'Ферменты, обмен веществ, анализы', descEn: 'Enzymes, metabolism, lab tests' },
   ];
   // [subject, path, ru, en, разделRu, разделEn, kw]
   var T = [
@@ -62,12 +64,26 @@
     ['physiology', 'circ/hemodyn', 'Гемодинамика и барорефлекс', 'Haemodynamics & baroreflex', 'Давление и почки', 'Blood pressure & kidney', 'гемодинамика барорефлекс'],
     ['physiology', 'circ/nephron', 'Нефрон и мочеобразование', 'Nephron & urine formation', 'Давление и почки', 'Blood pressure & kidney', 'почка нефрон моча фильтрация'],
     ['physiology', 'circ/quiz', 'Тест: давление и почки', 'Quiz: blood pressure & kidney', 'Давление и почки', 'Blood pressure & kidney', 'тест'],
+    ['biochem', 'enzymes/kinetics', 'Кинетика и ингибиторы', 'Kinetics & inhibitors', 'Ферменты', 'Enzymes', 'михаэлис ментен км vmax лайнуивер берк ингибирование конкурентное michaelis lineweaver inhibition'],
+    ['biochem', 'enzymes/classes', 'Классы ферментов', 'Enzyme classes', 'Ферменты', 'Enzymes', 'оксидоредуктазы трансферазы гидролазы лиазы изомеразы лигазы транслоказы ec классификация'],
+    ['biochem', 'enzymes/clinical', 'Ферменты в диагностике', 'Enzymes in diagnosis', 'Ферменты', 'Enzymes', 'алт аст кк-mb креатинкиназа амилаза щелочная фосфатаза ггт лдг инфаркт гепатит панкреатит alt ast'],
+    ['biochem', 'carbs/glycolysis', 'Гликолиз по шагам', 'Glycolysis step by step', 'Углеводы', 'Carbohydrates', 'гликолиз гексокиназа фосфофруктокиназа пируваткиназа лактат glycolysis'],
+    ['biochem', 'carbs/ogtt', 'Сахарная кривая (ГТТ)', 'Glucose tolerance test', 'Углеводы', 'Carbohydrates', 'глюкоза гтт сахарный диабет нарушенная толерантность гликемия инсулин ogtt diabetes'],
+    ['biochem', 'energy/tca', 'Цикл Кребса', 'Krebs cycle', 'Энергетический обмен', 'Energy metabolism', 'цтк трикарбоновых кислот цитрат оксалоацетат nadh tca citric acid'],
+    ['biochem', 'energy/etc', 'Дыхательная цепь', 'Electron transport chain', 'Энергетический обмен', 'Energy metabolism', 'окислительное фосфорилирование комплексы атф-синтаза разобщители ингибиторы цианид oxidative phosphorylation'],
+    ['biochem', 'energy/atp', 'Подсчёт АТФ', 'ATP yield', 'Энергетический обмен', 'Energy metabolism', 'атф выход бета-окисление пальмитат глюкоза энергетический баланс beta oxidation'],
+    ['biochem', 'proteins/aa', 'Аминокислоты', 'Amino acids', 'Белки и аминокислоты', 'Proteins & amino acids', 'аминокислоты радикал незаменимые полярные заряженные структура amino acids'],
+    ['biochem', 'proteins/electro', 'Электрофорез белков сыворотки', 'Serum protein electrophoresis', 'Белки и аминокислоты', 'Proteins & amino acids', 'протеинограмма альбумин глобулины миеломная болезнь нефротический синдром цирроз electrophoresis'],
+    ['biochem', 'lab/photo', 'Фотометрия', 'Photometry', 'Клиническая биохимия', 'Clinical biochemistry', 'фотометр оптическая плотность калибровочный график бугера ламберта бера спектрофотометр beer lambert'],
+    ['biochem', 'lab/jaundice', 'Желтухи', 'Jaundice', 'Клиническая биохимия', 'Clinical biochemistry', 'билирубин прямой непрямой уробилиноген гемолитическая печёночная механическая желтуха bilirubin'],
+    ['biochem', 'lab/cases', 'Разбор анализов', 'Lab result cases', 'Клиническая биохимия', 'Clinical biochemistry', 'биохимический анализ крови креатинин мочевина мочевая кислота кетоацидоз холестерин случаи cases'],
   ];
   var TRAINERS = T.map(function (r) {
     return { id: r[0] + '/' + r[1], subject: r[0], path: r[1], ru: r[2], en: r[3], secRu: r[4], secEn: r[5], kw: r[6] };
   });
   // «Что нового» (колокольчик на начальной странице). Новые — сверху.
   var NEWS = [
+    { date: '2026-12-10', ru: 'Новый предмет: биохимия — ферменты, обмен веществ, анализы', en: 'New subject: biochemistry — enzymes, metabolism, lab tests' },
     { date: '2026-12-08', ru: 'Новая начальная страница и единый вид всех сайтов', en: 'New home page and a common look for all sites' },
     { date: '2026-12-08', ru: 'Физиология: сердце и ЭКГ, дыхание, кровь, давление и почки', en: 'Physiology: heart & ECG, breathing, blood, pressure & kidney' },
     { date: '2026-12-04', ru: 'Микробиология и медицинская биология выложены в интернет', en: 'Microbiology and medical biology are online' },
